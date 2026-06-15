@@ -1,0 +1,2839 @@
+location,price,bedrooms,bathrooms,property_type,postcode,price_per_bed
+Harefield,1200,1,1.0,Apartment,UB9,1200.0
+Dolphin Square,1983,1,1.0,Apartment,SW1V,1983.0
+Holloway,1800,1,1.0,Apartment,N7,1800.0
+Uxbridge,1650,2,1.0,Apartment,UNKNOWN,825.0
+Harrow,2700,3,2.0,End of Terrace,HA3,900.0
+Fitzroy Street,3500,2,1.0,Flat,W1T,1750.0
+Watermans Quay,4000,2,2.0,Flat,SW6,2000.0
+Phoenix Court Gasholder Place SE11,2990,1,1.0,Apartment,SE11,2990.0
+Barandon Walk,2700,2,1.0,Maisonette,W11,1350.0
+Gasholder Place London SE11,3467,2,2.0,Apartment,SE11,1733.5
+West Hampstead,4333,4,2.0,Flat,NW6,1083.25
+Battersea Riverside,3500,2,2.0,Apartment,UNKNOWN,1750.0
+Marylebone,2817,2,1.0,Flat,W1H,1408.5
+Wood Green,3000,4,2.0,Maisonette,N22,750.0
+Covent Garden,6067,2,2.0,Flat,WC2E,3033.5
+Covent Garden,4984,2,2.0,Flat,WC2E,2492.0
+Ashford,930,1,1.0,House Share,TW15,930.0
+Soho,6500,2,2.0,Flat,W1F,3250.0
+Covent Garden,6067,2,1.0,Flat,WC2E,3033.5
+Chelsea,8233,2,2.0,Flat,SW10,4116.5
+Park Avenue North,1746,1,,Apartment,NW10,1746.0
+Chelsea,4312,2,2.0,Flat,SW10,2156.0
+Islington,2150,1,1.0,Apartment,N7,2150.0
+Chelsea,3294,2,1.0,Flat,SW3,1647.0
+Victoria Road,2578,2,1.0,Apartment,NW6,1289.0
+Palace Court,2708,1,1.0,Apartment,W2,2708.0
+Lexham Gardens,4225,2,2.0,Apartment,W8,2112.5
+Worlds End Estate,3497,3,1.0,Apartment,SW10,1165.67
+Union Wharf,3100,1,1.0,Flat,N1,3100.0
+Hampden Road,1000,1,1.0,House Share,N8,1000.0
+Glenthorne Road,2150,1,1.0,Flat,W6,2150.0
+Colindale,1750,1,1.0,Flat,NW9,1750.0
+East Putney,2950,2,2.0,Flat,SW15,1475.0
+Thornes House,4680,2,2.0,Flat,SW11,2340.0
+5 New Union Square,3142,1,1.0,Apartment,SW8,3142.0
+Notting Hill,2817,1,1.0,Flat,W2,2817.0
+Holland Park,3879,1,1.0,Flat,W14,3879.0
+East Finchley,2175,2,1.0,Flat,N2,1087.5
+East Finchley,3900,2,1.0,Flat,N2,1950.0
+Thornes House,6873,3,2.0,Flat,SW11,2291.0
+Thornes House,4290,2,2.0,Flat,SW11,2145.0
+Swiss Cottage,3250,2,2.0,Apartment,NW3,1625.0
+Welbeck Street,2535,1,1.0,Apartment,W1G,2535.0
+Crawford Street,2297,1,1.0,Apartment,W1H,2297.0
+Harrowby Street,2427,1,1.0,Apartment,W1H,2427.0
+Alma Square,2492,1,1.0,Apartment,NW8,2492.0
+Islington N7,1668,1,1.0,Flat,N7,1668.0
+Buckingham Palace Road,7150,3,2.0,Apartment,SW1W,2383.33
+Waterloo,3463,2,2.0,Flat,SE1,1731.5
+Barnet,2700,1,1.0,Flat,EN5,2700.0
+Barnet,1700,1,1.0,Flat,EN5,1700.0
+Marylebone,5200,3,3.0,Flat,W1H,1733.33
+Marylebone,3502,3,1.0,Flat,W1H,1167.33
+Southwark,3640,2,2.0,Flat,SE1,1820.0
+Southall,1550,1,1.0,Apartment,UB2,1550.0
+Maida Vale,3033,2,2.0,Flat,W9,1516.5
+Chelsea,4117,2,2.0,Flat,SW10,2058.5
+Maida Vale,3250,2,2.0,Apartment,W9,1625.0
+Ealing,3700,3,1.0,Semi-Detached,W7,1233.33
+Park Royal,2300,2,1.0,Flat,NW10,1150.0
+Park Royal,2300,2,1.0,Flat,NW10,1150.0
+Ealing,2197,2,1.0,Flat,UNKNOWN,1098.5
+Pimlico,2403,1,1.0,Apartment,SW1,2403.0
+Chiswick,8502,4,3.0,Terraced,W4,2125.5
+South Bank,3250,2,2.0,Flat,UNKNOWN,1625.0
+1 Albert Embankment,3597,2,2.0,Flat,UNKNOWN,1798.5
+Pimlico,3135,1,1.0,Apartment,SW1,3135.0
+Pimlico,3135,2,1.0,Apartment,SW1,1567.5
+Prince of Wales Drive,2200,1,1.0,Flat,SW11,2200.0
+Teddington,2595,3,2.0,Flat,UNKNOWN,865.0
+Kensington,2350,1,1.0,Flat,SW7,2350.0
+Clarendon Gardens,3500,6,3.0,Semi-Detached,HA9,583.33
+Kensington,3358,2,2.0,Flat,UNKNOWN,1679.0
+Southall,1900,2,2.0,Apartment,UB2,950.0
+Maida Vale,2000,1,1.0,Flat,W9,2000.0
+Duncan House,5308,3,2.0,Apartment,SW1V,1769.33
+Chelsea Harbour,4312,2,2.0,Flat,UNKNOWN,2156.0
+Curzon Street,3497,1,1.0,Flat,UNKNOWN,3497.0
+Coster Avenue,3380,2,,Flat,N4,1690.0
+Shepherds Bush,5200,5,3.0,Flat,UNKNOWN,1040.0
+Union Street London SE1,2200,2,1.0,Apartment,SE1,1100.0
+Crouch Hall Road London N8,2200,2,1.0,Flat,N8,1100.0
+Old Street London EC2A,2025,1,1.0,Apartment,EC2A,2025.0
+Wootton Street London SE1,1950,2,1.0,Apartment,SE1,975.0
+Hayles Street,4000,4,1.0,House,UNKNOWN,1000.0
+Wellington Road,2850,2,1.0,Flat,NW8,1425.0
+Shoreditch,2200,1,1.0,Apartment,EC2A,2200.0
+Fulham,10833,5,4.0,House,UNKNOWN,2166.6
+Ashley Road,1900,1,1.0,Flat,N17,1900.0
+Palmer Road,4225,2,2.0,Flat,SW11,2112.5
+Imperial Wharf,2700,1,1.0,Apartment,SW6,2700.0
+Twickenham,2950,3,2.0,House,TW1,983.33
+Grange Grove,2499,2,1.0,Ground Flat,UNKNOWN,1249.5
+The Dumont,2899,1,1.0,Flat,UNKNOWN,2899.0
+Parsons Green,5300,3,2.0,Maisonette,SW6,1766.67
+St Johns Wood Road,2200,1,1.0,Apartment,NW8,2200.0
+Elmfield Way,2300,3,1.0,Apartment,UNKNOWN,766.67
+Station Road New Barnet,1700,1,1.0,Flat,UNKNOWN,1700.0
+Wales Farm Road,2900,3,2.0,House,UNKNOWN,966.67
+UXBRIDGE,1900,4,1.0,Semi-Detached,UNKNOWN,475.0
+Borough,4996,2,1.0,Flat,UNKNOWN,2498.0
+Southwark Bridge Road,4000,2,2.0,Flat,UNKNOWN,2000.0
+Double En-Suite,1500,1,20.0,House Share,N4,1500.0
+Southgate,1378,1,1.0,Flat,N14,1378.0
+Hounslow,1400,1,1.0,Flat,UNKNOWN,1400.0
+Highview Gardens,2200,3,2.0,Maisonette,N11,733.33
+Highbury N5,1712,1,,Flat,N5,1712.0
+Whitehall,3467,1,1.0,Flat,SW1A,3467.0
+Watford,2700,4,2.0,Bungalow,WD19,675.0
+Kingsland Road,1600,1,1.0,Flat,E8,1600.0
+Slough,1500,1,1.0,Flat,SL3,1500.0
+WC2A 1LG,4140,1,1.0,Apartment,WC2A,4140.0
+Newfield Rise,1395,1,1.0,Flat,NW2,1395.0
+Richmond,1750,1,1.0,Flat,UNKNOWN,1750.0
+Mapesbury Road NW2,3500,3,2.0,Flat,NW2,1166.67
+Harbut Road London SW11,4750,4,2.0,House,SW11,1187.5
+Chiswick Village,2500,3,,Apartment,W4,833.33
+London Bridge,1972,1,1.0,Flat,UNKNOWN,1972.0
+Pimlico,2700,1,1.0,Flat,UNKNOWN,2700.0
+Prince of Wales Terrace W8,17333,3,3.0,Apartment,W8,5777.67
+Camden Town,2999,2,2.0,Flat,UNKNOWN,1499.5
+Oakley Street,2450,1,1.0,Flat,SW3,2450.0
+Ashford,930,1,1.0,House Share,TW15,930.0
+Doulton House,3033,2,2.0,Flat,SW6,1516.5
+be:here Hayes,1185,1,1.0,Apartment,UNKNOWN,1185.0
+Methuen Park Muswell Hill N10,2300,2,1.0,Flat,N10,1150.0
+Annex Available in Slough,1200,1,1.0,Flat,UNKNOWN,1200.0
+King's Cross,3150,2,1.0,Flat,UNKNOWN,1575.0
+Southampton Row,8000,3,3.0,Apartment,WC1B,2666.67
+Brentford,2200,2,1.0,Flat,UNKNOWN,1100.0
+Archway Road,2799,2,2.0,Terraced,N6,1399.5
+Hatch End,1675,2,2.0,Apartment,UNKNOWN,837.5
+CLAPTON,1650,1,1.0,Apartment,E5,1650.0
+West Drayton,1450,1,1.0,Apartment,UB7,1450.0
+Battersea,8880,3,3.0,Flat,SW11,2960.0
+Luke Street,2201,1,1.0,Apartment,EC2A,2201.0
+Marylebone,2500,2,1.0,Apartment,NW1,1250.0
+Knightsbridge,14950,4,3.0,Terraced,UNKNOWN,3737.5
+Cornwall Gardens,5499,3,2.0,Flat,SW7,1833.0
+Novello Street,7000,5,4.0,Terraced,SW6,1400.0
+SOUTHALL,1450,1,1.0,Apartment,UB1,1450.0
+York Way,4465,2,2.0,Flat,N1,2232.5
+Hertfordshire,2350,3,2.0,Apartment,AL9,783.33
+Minories,4500,2,2.0,Flat,EC3N,2250.0
+Beresford Avenue,2500,2,2.0,Apartment,HA0,1250.0
+Gerrards Cross,4990,5,3.0,Detached,SL9,998.0
+New Union Square,4247,2,2.0,Flat,SW11,2123.5
+Hertfordshire,3500,3,3.0,Apartment,EN4,1166.67
+Hertfordshire,2500,3,2.0,Semi-Detached,WD3,833.33
+Putney,2000,2,1.0,Flat,UNKNOWN,1000.0
+Collingham Road,2652,1,1.0,Flat,SW5,2652.0
+Tantallon Road,3000,2,1.0,Apartment,SW12,1500.0
+St. Johns Wood,2300,1,1.0,Apartment,NW8,2300.0
+Cotswold Gardens,2535,4,1.0,Semi-Detached,UNKNOWN,633.75
+London SE1,4117,1,1.0,Apartment,SE1,4117.0
+Belgravia,13628,3,2.0,Flat,UNKNOWN,4542.67
+Chesfield Road Kingston upon Thames KT2,3790,3,2.0,Detached,KT2,1263.33
+Dorset Mews London SW1X,23833,3,3.0,Town House,SW1X,7944.33
+Westbourne Park,2650,1,1.0,Flat,W11,2650.0
+South Kensington,3000,1,1.0,Flat,SW7,3000.0
+Nine Elms SW11,3683,1,1.0,Apartment,SW11,3683.0
+Spitlafields,4000,2,2.0,Flat,UNKNOWN,2000.0
+Watford,930,1,1.0,House Share,WD18,930.0
+Hampstead NW3,3878,3,2.0,Flat,NW3,1292.67
+St. Albans,1350,2,1.0,Apartment,UNKNOWN,675.0
+Hammersmith W6,2015,1,1.0,Apartment,W6,2015.0
+Stoke Poges,4500,5,3.0,Detached,SL2,900.0
+Abbey Orchard Street,4745,2,2.0,Flat,SW1P,2372.5
+Gloucester Place,7000,3,2.0,Flat,NW1,2333.33
+Parkhurst Court,2950,3,1.0,Flat,N7,983.33
+St George's Wharf,6500,3,2.0,Apartment,SW8,2166.67
+Acton Lane,1798,1,1.0,Apartment,W4,1798.0
+John Archer Way,2000,2,2.0,Apartment,UNKNOWN,1000.0
+DAMAC TOWER 71 Bondway,4500,2,,Flat,UNKNOWN,2250.0
+Greenford,1800,2,1.0,Ground Flat,UNKNOWN,900.0
+Abbey Orchard Street,4550,2,2.0,Flat,SW1P,2275.0
+Amelia Street,1842,1,1.0,Apartment,SE17,1842.0
+South Kensington,2999,2,1.0,Flat,UNKNOWN,1499.5
+Hertfordshire,2300,2,1.0,Terraced,EN4,1150.0
+Fulham,2817,1,1.0,Apartment,SW6,2817.0
+Cascade Way,3800,2,2.0,Apartment,W12,1900.0
+High Street,2300,2,2.0,Apartment,N8,1150.0
+Glenhurst Road London N12,1900,2,1.0,Apartment,N12,950.0
+Hounslow,2800,3,1.0,Detached,UNKNOWN,933.33
+Randolph Avenue,2851,2,1.0,Apartment,UNKNOWN,1425.5
+1 Thrawl Street,2920,1,1.0,Flat,E1,2920.0
+Staines,1650,2,,End of Terrace,TW18,825.0
+2 Gatliff Road,4199,2,2.0,Flat,SW1W,2099.5
+Bracewell Road,2600,2,2.0,Apartment,W10,1300.0
+Church Lane,1495,2,,Cottage,EN6,747.5
+Greenford,1782,1,1.0,Apartment,UB6,1782.0
+Brentford,3250,3,3.0,Apartment,TW8,1083.33
+St Johns Court Finchley Road,1950,1,1.0,Flat,NW3,1950.0
+Northolt,1695,2,1.0,Flat,UB5,847.5
+Kingston upon Thames,1750,1,1.0,Apartment,KT1,1750.0
+Wandsworth Road,3235,1,1.0,Flat,SW8,3235.0
+EC2A 2FE – 2 Bedrooms Flat,5499,2,2.0,Flat,EC2A,2749.5
+Greenford,2317,2,2.0,Apartment,UB6,1158.5
+Wembley,875,1,,Unknown,HA9,875.0
+Wandsworth Road,3399,2,2.0,Flat,SW8,1699.5
+Palmers Green,1900,2,1.0,Flat,N13,950.0
+Chorleywood,3500,4,2.0,Detached,UNKNOWN,875.0
+Cornelia House,2700,1,1.0,Apartment,UNKNOWN,2700.0
+1 Thrawl Street,3300,2,2.0,Flat,E1,1650.0
+Park Road,2300,1,1.0,Apartment,NW1,2300.0
+Belgravia,9512,2,2.0,Apartment,SW1X,4756.0
+Egerton Place,3445,1,1.0,Apartment,SW3,3445.0
+Roundwood Road London NW10 9TU,1925,2,2.0,Flat,NW10,962.5
+Hackney,1850,1,1.0,Apartment,E5,1850.0
+Belgravia,11050,4,3.0,Terraced,SW1W,2762.5
+Hounslow,1600,1,1.0,Flat,TW3,1600.0
+Slough,1450,1,1.0,Apartment,SL1,1450.0
+Hayes,1750,1,1.0,Apartment,UB3,1750.0
+Wandsworth Road,3499,2,2.0,Flat,SW8,1749.5
+Acton,3500,4,2.0,Semi-Detached,W3,875.0
+Chandos Road,2250,2,1.0,Flat,NW2,1125.0
+Islington,2000,1,1.0,Apartment,N7,2000.0
+Hayes,2400,3,2.0,Semi-Detached,UB4,800.0
+Marsham Street,2817,2,1.0,Apartment,SW1P,1408.5
+Sunbury,2500,3,1.0,Detached Bungalow,TW15,833.33
+Lye Lane,850,1,1.0,Flat,UNKNOWN,850.0
+Holloway,4000,4,2.0,Apartment,N7,1000.0
+Kilburn,2700,2,1.0,Flat,NW2,1350.0
+Edgware,2300,3,2.0,Flat,HA8,766.67
+Bell Lane,1100,1,1.0,Flat,NW4,1100.0
+Adelaide Road London NW3,3650,4,2.0,Flat,NW3,912.5
+Spring Street,2492,1,,Flat,W2,2492.0
+Deerhurst Road,1582,1,1.0,Ground Flat,NW2,1582.0
+Wandsworth Road,3649,2,2.0,Flat,SW8,1824.5
+Twickenham,2250,3,2.0,End of Terrace,UNKNOWN,750.0
+Lensbury Avenue,3012,2,2.0,Apartment,SW6,1506.0
+Hammersmith W6,1700,1,1.0,Apartment,W6,1700.0
+Harrow,2300,3,1.0,Semi-Detached,HA2,766.67
+Islington,2750,2,2.0,Apartment,N7,1375.0
+Southall,2000,2,1.0,Flat,UNKNOWN,1000.0
+Wycombe Square,7367,2,2.0,Apartment,W8,3683.5
+Hillside Road,1350,1,1.0,Flat,N15,1350.0
+Hammersmith and Fulham,3501,2,2.0,Apartment,SW6,1750.5
+Pinner,2100,3,1.0,Semi-Detached,UNKNOWN,700.0
+Westminster,5482,2,2.0,Detached,UNKNOWN,2741.0
+Farringdon Road London EC1M,2950,2,2.0,Apartment,EC1M,1475.0
+Islington,2500,2,1.0,Apartment,N7,1250.0
+Camden Road,1825,1,1.0,Apartment,N7,1825.0
+Kentish Town,2145,2,1.0,Maisonette,NW5,1072.5
+Elephant & Castle SE17,3467,2,2.0,Apartment,SE17,1733.5
+Nine Elms,3012,1,1.0,Flat,SW11,3012.0
+Elsham Road Kensington W14,2100,2,1.0,Apartment,W14,1050.0
+W1K 5HJ,5090,2,1.0,Apartment,W1K,2545.0
+Wembley,1845,1,1.0,Flat,UNKNOWN,1845.0
+A Paul Street,1775,1,1.0,Flat,EC2A,1775.0
+London Bridge,5599,2,2.0,Flat,UNKNOWN,2799.5
+Slough,1950,4,2.0,Terraced,SL3,487.5
+Albion Buildings,3800,2,2.0,Flat,N1,1900.0
+Camden,4550,3,2.0,Flat,NW1,1516.67
+Phipps House,850,1,2.0,Flat Share,W12,850.0
+Camrose Avenue,2000,3,2.0,Terraced,TW13,666.67
+Wembley,2450,3,1.0,Semi-Detached,HA9,816.67
+Brondesbury,5975,3,2.0,Apartment,NW2,1991.67
+Clapham Common South Side,3250,2,1.0,Flat,SW4,1625.0
+Grosvenor Waterside,6050,3,2.0,Apartment,UNKNOWN,2016.67
+Waldo Road,4996,4,2.0,Terraced,NW10,1249.0
+Central London,5480,2,2.0,Apartment,UNKNOWN,2740.0
+16 Minories,4498,2,2.0,Apartment,EC3N,2249.0
+Embassy Garden,4000,2,2.0,Apartment,SW11,2000.0
+Earls Court,3298,2,1.0,Flat,SW5,1649.0
+Finchley Central,1700,1,1.0,Apartment,UNKNOWN,1700.0
+Finchley,1900,2,1.0,Apartment,N3,950.0
+Islington N7,1550,1,1.0,Flat,N7,1550.0
+Prince of Wales Drive,3900,2,2.0,Apartment,UNKNOWN,1950.0
+Newington Causeway SE1,2600,2,2.0,Apartment,SE1,1300.0
+UB8 2RD,1900,4,1.0,Terraced,UB8,475.0
+Merton Road,3650,4,2.0,Semi-Detached,SW18,912.5
+Slough,1700,2,,Flat,UNKNOWN,850.0
+Dollis Hill Lane,4000,4,2.0,Flat,NW2,1000.0
+Hampstead,3432,1,1.0,Apartment,NW3,3432.0
+Melton Court,8450,3,2.0,Flat,SW7,2816.67
+Minories London EC3N,4500,2,2.0,Flat,EC3N,2250.0
+16 Minories,4500,2,2.0,Apartment,UNKNOWN,2250.0
+Villiers Street WC2N,1842,1,1.0,Apartment,WC2N,1842.0
+Hayes,1700,4,2.0,Semi-Detached,UB4,425.0
+Hayes,2700,4,,Terraced,UB3,675.0
+Park Road,7410,5,3.0,Flat,NW8,1482.0
+Camden NW1,3467,3,1.0,Flat,NW1,1155.67
+Chiltern Court,8558,4,4.0,Flat,UNKNOWN,2139.5
+Carlton Road,4700,3,2.0,Apartment,W5,1566.67
+Hendon,1450,1,1.0,Flat,UNKNOWN,1450.0
+Hayes,2000,3,,Terraced,UB3,666.67
+Haverstock Hill,3000,2,1.0,Apartment,NW3,1500.0
+Wood Street,3750,2,2.0,Flat,EC2Y,1875.0
+Shoreditch,2000,1,1.0,Apartment,E2,2000.0
+Holloway,1750,1,1.0,Apartment,N7,1750.0
+Park Road,2300,1,1.0,Detached,NW1,2300.0
+Praed Street Paddington W2,2383,1,1.0,Apartment,W2,2383.0
+Uxbridge,1700,2,,Apartment,UB10,850.0
+Uxbridge,1550,2,,Maisonette,UB8,775.0
+Park Road,10010,4,3.0,Flat,NW8,2502.5
+West Drayton,1600,2,,Apartment,UB7,800.0
+Blackfriars Circus,3700,2,2.0,Apartment,SE1,1850.0
+SLOUGH,1950,3,,House,UNKNOWN,650.0
+Holloway,2500,2,1.0,Apartment,N7,1250.0
+N7 - Energy Rating B,3445,3,2.0,Flat,N7,1148.33
+Cedars Road,1993,2,1.0,Maisonette,SW4,996.5
+Holloway,1750,1,,Apartment,N7,1750.0
+Hertsmere,12500,6,6.0,Detached,WD25,2083.33
+Watford,1175,1,1.0,Flat,WD25,1175.0
+Berkshire,1950,3,1.0,Terraced,SL3,650.0
+Battersea Park Road,2149,1,1.0,Apartment,SW11,2149.0
+Richmond,2650,2,1.0,Apartment,TW10,1325.0
+135 York Way,2297,1,1.0,Apartment,N7,2297.0
+Hayes,1200,1,,Ground Flat,UB3,1200.0
+Westminster,2578,1,1.0,Apartment,UNKNOWN,2578.0
+Shoreditch,3500,2,2.0,Apartment,EC2A,1750.0
+Uxbridge,1200,1,,Apartment,UB8,1200.0
+Muswell Hill,1400,1,1.0,Apartment,N10,1400.0
+Macklin Street,2300,1,1.0,Apartment,WC2B,2300.0
+Hayes,1100,1,,Apartment,UB3,1100.0
+Belsize Road,2058,1,1.0,Flat,UNKNOWN,2058.0
+Belsize Park,3792,3,2.0,Flat,NW3,1264.0
+Hackney,2700,3,1.0,Flat,E8,900.0
+Chiswick W4,2300,2,1.0,Flat,W4,1150.0
+Chelsea Creek,4200,2,2.0,Apartment,SW6,2100.0
+Aldwych,4767,1,1.0,Flat,WC2R,4767.0
+Enfield,1600,2,1.0,Apartment,EN2,800.0
+Arundel Street,7150,2,2.0,Apartment,UNKNOWN,3575.0
+Charing Cross Road,2700,1,1.0,Apartment,WC2H,2700.0
+348 Queenstown Road,3250,2,2.0,Apartment,SW11,1625.0
+Whitchurch Lane,1650,2,1.0,Flat,HA8,825.0
+South Kensington,2817,1,1.0,Flat,UNKNOWN,2817.0
+Soho,9997,4,4.0,Semi-Detached,W1F,2499.25
+Hertfordshire,3000,4,,Detached,UNKNOWN,750.0
+Covent Garden,3467,1,1.0,Apartment,WC2H,3467.0
+The Northern Quarter,2100,2,2.0,Flat,NW9,1050.0
+Camden / Euston NW1,4498,4,2.0,Flat,NW1,1124.5
+Wandsworth,4000,2,2.0,Apartment,SW8,2000.0
+City Road,2375,1,1.0,Flat,UNKNOWN,2375.0
+Regents Park - Camden NW1,4498,4,2.0,Flat,NW1,1124.5
+Mysore Road,2750,3,1.0,Apartment,SW11,916.67
+Battersea Park Road,1895,1,1.0,Apartment,SW11,1895.0
+2 bedroom 2nd Floor and Above Flat in Stafford Court,4333,2,2.0,Flat,UNKNOWN,2166.5
+Park Central West,3999,3,3.0,Apartment,UNKNOWN,1333.0
+Kingston Upon Thames,3195,4,2.0,House,UNKNOWN,798.75
+East End Road,3350,3,3.0,Flat,UNKNOWN,1116.67
+Imperial Wharf,3501,2,2.0,Apartment,UNKNOWN,1750.5
+London Bridge,3298,2,2.0,Flat,UNKNOWN,1649.0
+Borough High Street,2817,1,1.0,Flat,UNKNOWN,2817.0
+Westminster,2747,2,2.0,Apartment,SW1P,1373.5
+Slough,2700,4,2.0,Town House,SL2,675.0
+Richmond,2496,1,1.0,Flat,UNKNOWN,2496.0
+Hyde Park,3467,1,1.0,Flat,UNKNOWN,3467.0
+Hounslow TW3 2PY,2200,3,1.0,Semi-Detached,TW3,733.33
+Eton College Road,2200,1,1.0,Block of Apartments,NW3,2200.0
+East End Road,2750,2,2.0,Flat,UNKNOWN,1375.0
+York Way,7615,3,3.0,Apartment,N1,2538.33
+Golders Green Road,2350,2,1.0,Apartment,NW11,1175.0
+1 Lambeth High Street,2400,1,1.0,Apartment,SE1,2400.0
+Ashford,1950,3,2.0,Semi-Detached,UNKNOWN,650.0
+Lensbury Avenue,3077,2,2.0,Apartment,SW6,1538.5
+Park Road,14083,4,3.0,Apartment,NW8,3520.75
+Airlie Gardens,2492,1,,Flat,W8,2492.0
+Gaitliff Road,4199,2,2.0,Apartment,UNKNOWN,2099.5
+119 Newington Causeway,2097,2,2.0,Apartment,SE1,1048.5
+High Street,1950,2,1.0,Flat,N14,975.0
+Firs Park Avenue,2200,3,1.0,Semi-Detached,N21,733.33
+Slough,1350,1,1.0,Apartment,UNKNOWN,1350.0
+Greenford,2977,3,2.0,Apartment,UB6,992.33
+Euston NW1,3900,3,,Flat,NW1,1300.0
+London NW1,3770,3,,Flat,NW1,1256.67
+Iver,2800,4,2.0,Detached,IVER,700.0
+Shearwater Drive,2200,2,2.0,Flat,UNKNOWN,1100.0
+Macaulay Road,1668,1,1.0,Flat,SW4,1668.0
+Belsize Park NW3,2100,1,1.0,Apartment,NW3,2100.0
+Teddington,2800,4,2.0,Flat,UNKNOWN,700.0
+St. Johns Wood,2250,1,1.0,Apartment,NW1,2250.0
+Gloucester Terrace Bayswater W2,2500,1,1.0,Apartment,W2,2500.0
+Holloway,1798,1,1.0,Flat,N7,1798.0
+Mill Hill,2800,3,2.0,Semi-Detached,NW7,933.33
+Casson Square,4500,2,2.0,Apartment,SE1,2250.0
+Wembley,3500,6,3.0,Semi-Detached,UNKNOWN,583.33
+Hertfordshire,950,1,,House of Multiple Occupation,AL1,950.0
+Royal Drive,3800,2,2.0,Apartment,N11,1900.0
+Colindale,1850,1,1.0,Flat,NW9,1850.0
+Shepherd's Bush,3500,2,1.0,Flat,W12,1750.0
+Primrose Hill,3250,2,1.0,Flat,NW1,1625.0
+Caledonian Road,1820,1,,Apartment,N1,1820.0
+Hendon,2500,2,2.0,Flat,NW9,1250.0
+Colindale,1900,1,,Flat,NW9,1900.0
+Chelsea,5300,3,2.0,Apartment,UNKNOWN,1766.67
+South Kensington,4009,3,2.0,Flat,SW7,1336.33
+Claverton Street,3250,2,2.0,Apartment,SW1V,1625.0
+Wembley,2600,2,2.0,Flat,HA9,1300.0
+Hammersmith,2340,1,1.0,Flat,W14,2340.0
+Navigation Point,2600,2,2.0,Apartment,N17,1300.0
+Shepherd's Bush,2300,2,1.0,Flat,W6,1150.0
+Harrow,1600,1,1.0,Apartment,HA8,1600.0
+Enfield,1650,2,2.0,Flat,EN2,825.0
+Silverworks Close,2800,3,2.0,Terraced,UNKNOWN,933.33
+Bayswater,6067,4,2.0,House,W2,1516.75
+Mayfair,16683,3,2.0,Apartment,W1K,5561.0
+Kilburn High Road,1595,1,1.0,Flat,UNKNOWN,1595.0
+Kensington,3095,2,2.0,Flat,W14,1547.5
+Isleworth,900,1,1.0,House Share,UNKNOWN,900.0
+Teddington,4000,4,2.0,Terraced,UNKNOWN,1000.0
+Manor Vale,1647,2,1.0,Flat,TW8,823.5
+Hazellville Road,2100,3,1.0,Flat,N19,700.0
+Marylebone,2210,1,1.0,Apartment,W1G,2210.0
+Marylebone,13000,5,3.0,Flat,W1U,2600.0
+Palmers Green,1450,1,1.0,Flat,UNKNOWN,1450.0
+Bayswater,2579,1,1.0,Flat,W2,2579.0
+Albert Embankment,4333,2,2.0,Apartment,SE1,2166.5
+Fulham,2700,3,1.0,Apartment,SW6,900.0
+Lower Sloane Street London SW1W,6500,2,2.0,Apartment,SW1W,3250.0
+Abbey Road,6500,2,2.0,Flat,NW8,3250.0
+Harrow on the Hill,2000,2,2.0,Flat,UNKNOWN,1000.0
+Watford,1495,1,1.0,Apartment,WD18,1495.0
+Gatliff Road,2665,1,1.0,Flat,SW1W,2665.0
+Hayes,1600,2,2.0,Apartment,UNKNOWN,800.0
+Hayes,1740,1,1.0,Apartment,UB3,1740.0
+N1 7GN,4380,2,2.0,Apartment,N1,2190.0
+Clayton Field,1733,3,,End of Terrace,NW9,577.67
+Fulham Broadway,1500,1,1.0,Flat,SW6,1500.0
+Fulham Broadway,2449,1,1.0,Flat,SW6,2449.0
+Southbank Place SE1,7421,2,2.0,Apartment,SE1,3710.5
+Fulham,12000,5,6.0,House,UNKNOWN,2400.0
+Buckinghamshire,2400,5,2.0,House,UNKNOWN,480.0
+W2.,12783,5,3.0,Apartment,W2,2556.6
+Bollinder Place London EC1V,4000,2,2.0,Apartment,EC1V,2000.0
+Finborough Road,2492,1,1.0,Apartment,SW10,2492.0
+Ealing,3250,2,1.0,Semi-Detached,W5,1625.0
+Acton,2000,1,1.0,Apartment,W3,2000.0
+Chiswick,2450,2,2.0,Flat,W3,1225.0
+Queen's Gate Terrace,2150,1,1.0,Flat,SW7,2150.0
+Kings Cross,2747,2,1.0,Maisonette,UNKNOWN,1373.5
+Little Venice,10833,3,3.0,Apartment,W9,3611.0
+West Hampstead,2275,2,1.0,Flat,NW6,1137.5
+East Acton Lane,2500,2,2.0,Flat,W3,1250.0
+Courtlands,2350,2,1.0,Flat,UNKNOWN,1175.0
+Marylebone,10400,3,2.0,Apartment,W1W,3466.67
+Florence Street,1350,1,1.0,Flat,NW4,1350.0
+Blenheim Court,1995,2,2.0,Flat,NW4,997.5
+Stanlake Road,1850,2,1.0,Flat,W12,925.0
+Wilton House,2550,3,2.0,Maisonette,W13,850.0
+Dalston Square,3350,3,2.0,Flat,E8,1116.67
+Gloucester Terrace,2492,1,1.0,Apartment,W2,2492.0
+Cornwall Gardens,5499,3,2.0,Apartment,SW7,1833.0
+27 Albert Embankment,5200,2,2.0,Apartment,SE1,2600.0
+4 York Road,3485,1,1.0,Apartment,SE1,3485.0
+Clapton,1800,1,1.0,Flat,UNKNOWN,1800.0
+Priory Road,2000,2,1.0,Flat,NW6,1000.0
+Southbank Tower,3958,1,1.0,Apartment,SE1,3958.0
+Holloway,2000,2,1.0,Flat,UNKNOWN,1000.0
+Westminster,3098,2,2.0,Flat,UNKNOWN,1549.0
+Lynette Avenue Clapham SW4,2500,2,1.0,Apartment,SW4,1250.0
+W4 2DD,9500,5,5.0,End of Terrace,W4,1900.0
+SL1 2DA,1400,1,1.0,Flat,SL1,1400.0
+Gordon Road,1900,2,1.0,Ground Flat,N3,950.0
+Vauxhall,2500,1,1.0,Apartment,SW8,2500.0
+Sotheby Road,2500,2,1.0,Apartment,N5,1250.0
+Segrave Walk,3100,1,1.0,Apartment,W2,3100.0
+Poppins Court EC4,2500,1,1.0,Flat,EC4,2500.0
+Hammersmith,1875,1,1.0,Flat,W6,1875.0
+Maida Vale,2700,2,1.0,Apartment,UNKNOWN,1350.0
+Tottenham,1450,1,1.0,Flat,UNKNOWN,1450.0
+Milespit Hill,2500,3,1.0,Semi-Detached,NW7,833.33
+Slough,1250,2,1.0,Flat,SL3,625.0
+Harwood Terrace,4800,4,2.0,Terraced,SW6,1200.0
+HA6 3AA,3500,4,1.0,Detached,HA6,875.0
+20 Palace Street,5200,3,2.0,Flat,UNKNOWN,1733.33
+Richmond,1895,2,2.0,Apartment,UNKNOWN,947.5
+Kensington Gardens Square,5980,3,3.0,Flat,W2,1993.33
+Covent Garden,3250,1,1.0,Flat,WC2R,3250.0
+Wallingford Avenue,10833,4,3.0,Terraced,W10,2708.25
+Harrow,2250,3,1.0,Semi-Detached,UNKNOWN,750.0
+London NW8 7JY,3250,2,2.0,Apartment,NW8,1625.0
+Kensington Gardens Square,5620,2,2.0,Flat,W2,2810.0
+Hayes,4500,6,3.0,House,UNKNOWN,750.0
+Finchley,1900,2,1.0,Apartment,N3,950.0
+Kingsmill Terrace London NW8,2492,1,1.0,Flat,NW8,2492.0
+Postmark,4600,2,2.0,Apartment,WC1X,2300.0
+Hampstead,4498,2,2.0,Flat,NW3,2249.0
+Bondway,12497,3,3.0,Apartment,SW8,4165.67
+Richmond,2350,2,1.0,Flat,UNKNOWN,1175.0
+Charing Cross,5200,1,1.0,Flat,WC2N,5200.0
+Haverstock Hill,2250,1,1.0,Flat,NW3,2250.0
+Kensington,6500,2,2.0,Apartment,W8,3250.0
+Amersham,1700,2,1.0,Maisonette,HP6,850.0
+Harrow,1850,2,1.0,Flat,HA2,925.0
+NW10,1200,1,1.0,House Share,NW10,1200.0
+Hertfordshire,1750,2,1.0,Flat,UNKNOWN,875.0
+Dara House,1500,1,1.0,Flat,NW9,1500.0
+Electric Boulevard,2650,1,1.0,Flat,SW11,2650.0
+Empire Square,2500,1,1.0,Flat,SE1,2500.0
+Battersea,2300,2,1.0,Unknown,SW8,1150.0
+Haggerston,2500,2,1.0,Apartment,E2,1250.0
+North Road,5000,4,2.0,Maisonette,N7,1250.0
+Stamford Grove West,1725,1,1.0,Flat,N16,1725.0
+Double En-Suite,1450,1,20.0,House Share,N4,1450.0
+East Acton Lane,2100,1,1.0,Flat,W3,2100.0
+Cunningham Court,2340,1,1.0,Flat,W9,2340.0
+Borough SE1,3098,3,,Flat,SE1,1032.67
+Westminster,3198,1,1.0,Flat,UNKNOWN,3198.0
+Willesden Lane,1595,1,1.0,Flat,UNKNOWN,1595.0
+SW1H 0BH,3450,1,1.0,Apartment,SW1H,3450.0
+Kensington Gardens Square,5503,2,2.0,Flat,W2,2751.5
+London N22,2643,4,2.0,Flat,N22,660.75
+Nine Elms Point,2925,1,1.0,Apartment,SW8,2925.0
+Penywern Road,1500,1,1.0,Flat,SW5,1500.0
+Marylebone,5417,3,2.0,Flat,W1H,1805.67
+Philbeach Gardens,4000,3,2.0,Penthouse,SW5,1333.33
+Golders Green,1250,1,1.0,Apartment,NW11,1250.0
+Gatliff Road,6197,3,2.0,Apartment,SW1W,2065.67
+Clapham South,2297,2,1.0,Flat,SW12,1148.5
+Portal Way,2350,1,1.0,Flat,W3,2350.0
+Pattison House,2100,2,1.0,Flat,SE1,1050.0
+Hampton,2700,3,3.0,Terraced,TW12,900.0
+Battersea,5000,2,2.0,Apartment,UNKNOWN,2500.0
+Maida Vale,2496,2,1.0,Apartment,UNKNOWN,1248.0
+Hester Road,8667,3,3.0,Apartment,SW11,2889.0
+Willesden Lane London NW6,1600,1,1.0,Flat,NW6,1600.0
+Kensington Gardens Square,3354,1,1.0,Flat,W2,3354.0
+Brewhouse Yard,2950,1,1.0,Apartment,EC1V,2950.0
+Gray Street,3250,3,2.0,Apartment,SE1,1083.33
+Brondesbury Park,3000,3,2.0,Apartment,UNKNOWN,1000.0
+Harrow,2750,2,2.0,Penthouse,HA2,1375.0
+Hertfordshire,1650,2,1.0,Terraced,WD19,825.0
+Barnes,3650,2,2.0,Apartment,SW13,1825.0
+Chelsea,4199,2,2.0,Flat,SW1W,2099.5
+Kensington,4732,4,1.0,Flat,UNKNOWN,1183.0
+Barnsbury Park,2750,2,,Apartment,N1,1375.0
+Brentford,1998,2,2.0,Flat,UNKNOWN,999.0
+Islington,5200,2,2.0,Flat,N1,2600.0
+Wembley,2095,1,,Flat,HA9,2095.0
+Hampstead NW3,3900,3,2.0,Flat,NW3,1300.0
+Clapham Common,2500,2,2.0,Flat,SW4,1250.0
+Lampton Parkside,1950,2,2.0,Unknown,TW3,975.0
+Wembley Park HA9,2275,3,3.0,Flat,HA9,758.33
+Vauxhall,3120,1,1.0,Apartment,SW8,3120.0
+Battersea,4900,2,2.0,Apartment,UNKNOWN,2450.0
+Old Brompton Road,2250,1,1.0,Flat,SW5,2250.0
+West Brompton,9533,3,2.0,Apartment,UNKNOWN,3177.67
+Kensington,2925,1,,Flat,UNKNOWN,2925.0
+Wembley HA9,3033,4,4.0,Flat,HA9,758.25
+Hampstead,2850,2,1.0,End of Terrace,NW3,1425.0
+Mayfair,2925,1,1.0,Flat,W1K,2925.0
+Hayes,1900,2,2.0,Apartment,UB3,950.0
+Chamberlayne Road,2200,2,1.0,Apartment,NW10,1100.0
+Westminster,3200,1,1.0,Apartment,SW1P,3200.0
+Bassein Park Road W12,2817,2,1.0,Flat,W12,1408.5
+WD4 8HH,1150,1,1.0,Ground Maisonette,WD4,1150.0
+Watford,1250,1,1.0,Flat,UNKNOWN,1250.0
+Kingston Upon Thames,2995,2,2.0,Apartment,KT1,1497.5
+Hampstead,2850,2,2.0,Apartment,NW3,1425.0
+Hanwell,2799,3,1.0,House,UNKNOWN,933.0
+Staines Road West,1450,1,1.0,Flat,UNKNOWN,1450.0
+Kensington and Chelsea,16900,4,2.0,Flat,UNKNOWN,4225.0
+Holly Lodge,2150,1,1.0,Apartment,N6,2150.0
+Eden Grove,2750,2,1.0,Apartment,N7,1375.0
+Kings Cross,3358,2,1.0,Duplex,WC1X,1679.0
+Cowdenbeath Path,3550,4,1.0,Unknown,N1,887.5
+North End Road,3000,3,1.0,Flat,NW11,1000.0
+SLOUGH,1750,2,1.0,Apartment,SL3,875.0
+Willesden Green NW10,1894,2,1.0,Flat,NW10,947.0
+Uxbridge,850,1,1.0,Unknown,UB8,850.0
+The Boulevard,5997,3,3.0,Flat,SW6,1999.0
+Gatliff Road,5300,3,2.0,Apartment,UNKNOWN,1766.67
+Greenford,1275,1,1.0,Apartment,UNKNOWN,1275.0
+Monck Street London SW1P,5850,3,3.0,Apartment,SW1P,1950.0
+South Kensington,3683,2,2.0,Flat,SW7,1841.5
+Covent Garden WC2,2232,1,1.0,Apartment,WC2,2232.0
+Twickenham,3850,4,2.0,Terraced,UNKNOWN,962.5
+Slough,1450,2,2.0,Flat,UNKNOWN,725.0
+Pimlico London SW1P,1800,1,1.0,Apartment,SW1P,1800.0
+Harp Island Close,1300,1,1.0,Apartment,UNKNOWN,1300.0
+Kingston Upon Thames,4000,2,2.0,Apartment,KT2,2000.0
+Newcastle Place,4800,2,2.0,Apartment,W2,2400.0
+Laycock Street,2600,2,2.0,Duplex,N1,1300.0
+Lorne Gardens,2375,2,1.0,Apartment,UNKNOWN,1187.5
+Hendon Way,2000,1,1.0,Apartment,NW2,2000.0
+Purchese Street,4350,4,1.0,Apartment,NW1,1087.5
+London borough of Westminster,2773,2,1.0,Flat,W2,1386.5
+Islington N7,2817,2,2.0,Flat,N7,1408.5
+Ullswater Crescent,5000,5,,House,UNKNOWN,1000.0
+Bowness Crescent,4000,3,2.0,House,SW15,1333.33
+New North Street,3250,2,1.0,Apartment,WC1N,1625.0
+Crooked Billet,3750,2,1.0,House,SW19,1875.0
+Beaufort Park London NW11,2000,3,1.0,Flat,NW11,666.67
+Homefield Road,3000,2,1.0,Flat,SW19,1500.0
+High Street Rickmansworth WD3,1250,1,1.0,Flat,WD3,1250.0
+Harrow,1300,1,1.0,Apartment,UNKNOWN,1300.0
+Tallow Road,2350,2,2.0,Apartment,TW8,1175.0
+Acton,800,1,1.0,House Share,W3,800.0
+Grosvenor Waterside,3225,1,1.0,Apartment,UNKNOWN,3225.0
+Shepherd's Bush W12,2800,2,2.0,Penthouse,W12,1400.0
+Bevenden Street,2102,2,1.0,Flat,N1,1051.0
+St. Johns Wood High Street,2747,2,2.0,Flat,NW8,1373.5
+South Kensington,2999,2,1.0,Flat,SW7,1499.5
+N5 1NT,2000,1,1.0,Apartment,N5,2000.0
+Kew Road,2300,2,1.0,Flat,TW9,1150.0
+Heritage Lane,3467,2,2.0,Flat,UNKNOWN,1733.5
+Pinner,1995,2,1.0,Flat,UNKNOWN,997.5
+Swiss Cottage,1750,1,1.0,Apartment,NW3,1750.0
+Wembley,1995,1,1.0,Flat,HA9,1995.0
+Redchurch Street,3000,2,1.0,Flat,E2,1500.0
+Crookham Road,2050,2,1.0,Apartment,SW6,1025.0
+Fitzjames Avenue,6300,3,3.0,Flat,W14,2100.0
+Devonshire Street,2500,2,2.0,Flat,W4,1250.0
+Earls Court,3445,2,1.0,Flat,UNKNOWN,1722.5
+East Sheen,4500,3,3.0,Flat,SW14,1500.0
+Belgravia SW1W,5958,2,2.0,Apartment,SW1W,2979.0
+Chatfield Road London SW11,1800,1,1.0,Flat,SW11,1800.0
+Caledonian Road N7,2492,2,2.0,Flat,N7,1246.0
+Euston Road,2700,1,1.0,Apartment,NW1,2700.0
+West Kensington,2100,2,1.0,Flat,W14,1050.0
+Earls Court,3965,2,2.0,Flat,SW5,1982.5
+N1 7GF,3450,2,2.0,Apartment,N1,1725.0
+Willesden Green,1625,1,1.0,Flat,NW2,1625.0
+W3 9EZ,1150,1,1.0,Flat,W3,1150.0
+Wembley,1895,1,,Flat,HA9,1895.0
+Hanwell,2799,3,1.0,Flat,UNKNOWN,933.0
+Golders Green,1500,1,1.0,Flat,UNKNOWN,1500.0
+Wembley,2045,1,,Flat,HA9,2045.0
+Fulham Road,4550,2,1.0,Flat,SW3,2275.0
+Fulham Road,2600,2,1.0,Flat,UNKNOWN,1300.0
+Victoria SW1V,5417,4,,Flat,SW1V,1354.25
+Wincanton Road,13000,3,2.0,Terraced,SW18,4333.33
+Harrow Road,1995,2,1.0,Flat,UNKNOWN,997.5
+Wembley,2045,1,,Flat,HA9,2045.0
+Notting Hill,4117,1,1.0,Flat,W2,4117.0
+Hounslow,1500,1,1.0,Apartment,TW3,1500.0
+60 Lodge Lane,2300,3,2.0,Maisonette,N12,766.67
+Southall,2200,2,2.0,Apartment,UB1,1100.0
+Nine Elms,3000,2,2.0,Apartment,SW11,1500.0
+Gray's Inn Road,2995,2,1.0,Flat,WC1X,1497.5
+Antill Road,3300,3,1.0,Terraced,N15,1100.0
+Shepherds Bush,3000,3,2.0,Flat,UNKNOWN,1000.0
+Archway Road,3500,2,1.0,Flat,N6,1750.0
+Slough,2100,3,2.0,End of Terrace,SL3,700.0
+Kensington Olympia,2097,2,1.0,Flat,W14,1048.5
+Top Floor - Great Views!,1850,2,2.0,Flat,UNKNOWN,925.0
+Master En-Suite A,1675,1,20.0,House Share,N4,1675.0
+Hamilton Road,2500,2,2.0,Flat,W5,1250.0
+Cavendish Buildings,2817,1,1.0,Flat,W1K,2817.0
+Richmond,2300,2,1.0,Flat,TW10,1150.0
+Barnet,625,1,2.0,House Share,EN5,625.0
+Compton Road,1500,1,1.0,Flat,N21,1500.0
+Wembley,1845,1,1.0,Flat,HA9,1845.0
+Kingston Upon Thames,4000,2,2.0,Flat,KT2,2000.0
+Clarendon Court,3800,5,2.0,Flat,NW2,760.0
+Calthorpe Street,2000,1,1.0,Flat,WC1X,2000.0
+Bedwell Road,2300,3,1.0,Flat,N17,766.67
+Lots Road,6500,2,2.0,Apartment,SW10,3250.0
+City Road,2200,1,1.0,Flat,EC1V,2200.0
+18 Portugal Street,6500,2,2.0,Apartment,WC2A,3250.0
+Heston,2200,3,2.0,Semi-Detached,TW5,733.33
+Earls Court Road,3748,3,,Apartment,UNKNOWN,1249.33
+Fulham,2100,2,1.0,Flat,UNKNOWN,1050.0
+W1G 7BD,5000,2,1.0,Apartment,W1G,2500.0
+HA9 8SR,1950,2,2.0,Flat,HA9,975.0
+City Road,3900,2,2.0,Flat,EC1V,1950.0
+Islington,2375,1,1.0,Apartment,EC1V,2375.0
+Wembley Park,1984,1,1.0,Apartment,HA9,1984.0
+Palace Wharf W6,4312,2,2.0,Apartment,W6,2156.0
+Palace Wharf W6,6153,2,2.0,Apartment,W6,3076.5
+Palace Wharf W6,8428,3,3.0,Apartment,W6,2809.33
+Luke Street,2200,1,,Apartment,EC2A,2200.0
+Pinner,3200,4,2.0,Detached,UNKNOWN,800.0
+Uxbridge,2100,4,1.0,House,UNKNOWN,525.0
+Chelsea SW10,2058,1,1.0,Flat,SW10,2058.0
+EPC C,2100,1,1.0,Apartment,W5,2100.0
+Eccleston Road,880,1,,House Share,W13,880.0
+Richmond,1950,1,1.0,House,TW9,1950.0
+Merchant Square East,3120,1,1.0,Apartment,W2,3120.0
+Twickenham,1150,1,1.0,Flat,UNKNOWN,1150.0
+Amberley Road,1785,1,1.0,Flat,W9,1785.0
+Hampton Wick,2875,3,2.0,Flat,UNKNOWN,958.33
+Cornwallis House,3200,2,2.0,Flat,W12,1600.0
+Dalling Road,1733,1,,Apartment,UNKNOWN,1733.0
+W12 8LQ,3730,1,1.0,Apartment,W12,3730.0
+Beaufort Close Putney Heath SW15,6250,4,2.0,House,SW15,1562.5
+Watford,1295,1,1.0,Flat,WD17,1295.0
+Watford,2400,2,1.0,Flat,WD17,1200.0
+Kings Cross Working Construction Training Centre,3350,1,1.0,Flat,N1C,3350.0
+Southall,725,1,2.0,House Share,UB1,725.0
+Cottenham House,725,1,1.0,Flat Share,N19,725.0
+Mornington Crescent,1750,1,1.0,Flat,NW1,1750.0
+City Road,2747,1,1.0,Apartment,EC1V,2747.0
+Watford,1200,1,1.0,Flat,WD25,1200.0
+Hatfield,1600,4,1.0,Semi-Detached,AL10,400.0
+Prospect Way,5500,2,2.0,Apartment,UNKNOWN,2750.0
+Lyly House,2643,3,1.0,Flat,UNKNOWN,881.0
+Cadogan Place,4767,1,1.0,Apartment,UNKNOWN,4767.0
+Ruislip,1600,2,1.0,Apartment,UNKNOWN,800.0
+Cleveland Street,2817,1,1.0,Apartment,W1T,2817.0
+Alma Sqaure,2492,1,1.0,Flat,NW8,2492.0
+161 Fulham Road,3900,2,1.0,Flat,SW3,1950.0
+W9 2NS,3410,2,2.0,Apartment,W9,1705.0
+Tierney Lane,3033,1,1.0,Apartment,W6,3033.0
+South Kensington,2999,2,1.0,Flat,UNKNOWN,1499.5
+Royal Crescent,4333,2,1.0,Apartment,W11,2166.5
+New Union Square,5200,2,2.0,Flat,SW11,2600.0
+Hackney,3000,2,1.0,Apartment,N1,1500.0
+Wandsworth,2771,2,2.0,Apartment,SW18,1385.5
+Carnwath Road,2200,1,1.0,Apartment,SW6,2200.0
+163-169 Brompton Road,6500,2,2.0,Flat,SW3,3250.0
+St Johns Wood,3150,2,2.0,Apartment,UNKNOWN,1575.0
+Fulham,1950,1,1.0,Flat,UNKNOWN,1950.0
+Nine Elms,5200,2,2.0,Apartment,SW8,2600.0
+6 Malthouse Road,3250,2,2.0,Flat,UNKNOWN,1625.0
+Hammersmith,3000,3,2.0,Flat,UNKNOWN,1000.0
+East Sheen,1599,1,1.0,Flat,SW14,1599.0
+Chiswick,2197,2,1.0,Flat,UNKNOWN,1098.5
+Farnham Common,1195,2,1.0,Apartment,UNKNOWN,597.5
+Compass House,3500,2,2.0,Apartment,SW6,1750.0
+Memorial Ave,1450,1,1.0,Apartment,SL1,1450.0
+Silverworks Close,2150,2,1.0,Apartment,UNKNOWN,1075.0
+Blenheim Crescent,2817,2,1.0,Flat,UNKNOWN,1408.5
+Epirus Road,4996,3,3.0,Flat,UNKNOWN,1665.33
+Wembley,2300,3,1.0,Apartment,HA0,766.67
+23 Albert Embankment,4602,2,2.0,Apartment,UNKNOWN,2301.0
+Holloway N7,1885,1,1.0,Flat,N7,1885.0
+Hoxton,2000,1,1.0,Apartment,N1,2000.0
+Sunbury on Thames,2300,3,2.0,House,UNKNOWN,766.67
+Ebury Street,4330,2,1.0,Flat,SW1W,2165.0
+Chelsea,5417,2,1.0,Flat,SW3,2708.5
+Harrow,2600,3,,Detached,HA1,866.67
+South Kensington SW7,4225,1,1.0,Apartment,SW7,4225.0
+Lisgar Terrace,2249,2,1.0,Flat,UNKNOWN,1124.5
+Kensington,5633,2,2.0,Flat,W8,2816.5
+Kensington,8667,2,2.0,Flat,W8,4333.5
+Old Brompton Road,3000,2,1.0,Flat,SW7,1500.0
+Chelsea,3748,3,2.0,Flat,SW10,1249.33
+Richmond,5500,2,2.0,Terraced,TW10,2750.0
+Finsbury Park,1750,2,1.0,Apartment,N4,875.0
+Melliss Avenue,3050,2,2.0,Apartment,TW9,1525.0
+HA1 4DR,2600,3,1.0,Maisonette,HA1,866.67
+Wimbledon Park Court,2000,2,1.0,Flat,SW19,1000.0
+Hendon,1600,2,1.0,Flat,NW4,800.0
+Islington,1595,1,1.0,Apartment,N7,1595.0
+Arcadian Gardens,1950,2,1.0,Flat,N22,975.0
+Portman Square,6500,2,1.0,End of Terrace,W1H,3250.0
+33 Maida Vale,3250,2,2.0,Flat,W9,1625.0
+Tamar House,2999,2,1.0,Flat,UNKNOWN,1499.5
+Villiers Street WC2N,1842,1,1.0,Apartment,WC2N,1842.0
+Warwick Court,4500,2,,Apartment,WC1R,2250.0
+1-16 Blackfriars Road,3250,1,1.0,Apartment,UNKNOWN,3250.0
+4B Merchant Square,7778,3,2.0,Flat,UNKNOWN,2592.67
+Chesterfield Gardens,2900,4,1.0,Terraced,UNKNOWN,725.0
+Wembley,1950,2,1.0,Flat,UNKNOWN,975.0
+259 City Road,2375,1,1.0,Apartment,EC1V,2375.0
+Marylebone W1H,1998,1,1.0,Flat,W1H,1998.0
+Colindale,2210,2,2.0,Flat,UNKNOWN,1105.0
+Gerrards Cross,4990,5,3.0,Detached,UNKNOWN,998.0
+Wood Green,2643,4,2.0,Flat,N22,660.75
+New Barnet,2750,3,1.0,Semi-Detached,EN5,916.67
+White City Living,9967,3,3.0,Apartment,W12,3322.33
+South Hill Park Gardens,3600,3,2.0,Flat,NW3,1200.0
+366 Queenstown Road,2578,1,1.0,Apartment,SW11,2578.0
+Pimlico SW1,3467,2,2.0,Apartment,SW1,1733.5
+Hayes,2200,3,1.0,Semi-Detached,UNKNOWN,733.33
+Chadwell Lane,2000,2,1.0,Apartment,N8,1000.0
+372 Queenstown Road,3033,2,2.0,Apartment,SW11,1516.5
+4 Merchant Square East London W2,4537,2,1.0,Apartment,W2,2268.5
+Holland Park Mews,6000,1,2.0,House,W11,6000.0
+W2.,5997,3,3.0,Flat,W2,1999.0
+Daneland Walk,2200,1,1.0,Apartment,N17,2200.0
+Hampstead,3467,2,1.0,Apartment,NW3,1733.5
+Battersea,4500,2,2.0,Apartment,UNKNOWN,2250.0
+Harrow,2350,3,2.0,Terraced,UNKNOWN,783.33
+51 The Bourne,1450,1,1.0,Flat,UNKNOWN,1450.0
+Nine Elms,2349,1,1.0,Flat,SW11,2349.0
+Fulham Road,1975,2,1.0,Flat,SW6,987.5
+Isleworth,1795,2,1.0,Apartment,TW7,897.5
+EC2Y 9AP,2600,1,1.0,Flat,EC2Y,2600.0
+BUSHEY,1600,2,,Maisonette,UNKNOWN,800.0
+Lamble Street,3200,4,1.0,House,NW5,800.0
+Gerrards Cross,1250,2,1.0,Apartment,UNKNOWN,625.0
+Wembley,3250,3,3.0,Penthouse,HA9,1083.33
+Belgrave Gardens,17117,4,3.0,Terraced,NW8,4279.25
+Camden,2300,1,1.0,Apartment,NW1,2300.0
+SW1P.,2747,1,1.0,Flat,SW1P,2747.0
+Chelsea SW10,3683,2,2.0,Ground Flat,SW10,1841.5
+Belgravia,4984,2,2.0,Flat,SW1W,2492.0
+Wood Green,3012,4,1.0,Flat,UNKNOWN,753.0
+Hertfordshire,1700,2,1.0,Terraced,WD6,850.0
+Hendon,1750,2,1.0,Apartment,NW4,875.0
+SW10 0UN,2362,1,1.0,Flat,SW10,2362.0
+Drayton Gardens,4983,3,3.0,Unknown,UNKNOWN,1661.0
+Greenford,2972,3,2.0,Apartment,UB6,990.67
+Willesden,1898,2,2.0,Flat,UNKNOWN,949.0
+Hounslow,1250,1,1.0,Flat,UNKNOWN,1250.0
+Pimlico,5000,4,3.0,House,SW1V,1250.0
+Wembley HA9,1625,2,1.0,Flat,HA9,812.5
+Balham,4500,2,2.0,Mews,SW12,2250.0
+Islington,1600,1,1.0,Flat,N7,1600.0
+West Green,3499,5,2.0,Terraced,UNKNOWN,699.8
+Garden House W2,5980,3,3.0,Apartment,W2,1993.33
+Redcliffe Gardens,3683,2,2.0,Flat,SW10,1841.5
+Edmonton,1400,2,1.0,Flat,N9,700.0
+Baker Street (PP) NW1 6BU,1525,1,1.0,Apartment,NW1,1525.0
+Monck Street,5490,3,3.0,Apartment,SW1P,1830.0
+Wembley,2250,2,1.0,Detached Bungalow,UNKNOWN,1125.0
+Southall,3115,3,2.0,Apartment,UB2,1038.33
+Great Cumberland Place Marble Arch W1H,3500,3,1.0,Flat,W1H,1166.67
+Upper Street,2495,2,,Flat,N1,1247.5
+White City W12,7995,3,3.0,Apartment,W12,2665.0
+Leonard Street,2145,1,1.0,Apartment,EC2A,2145.0
+Southall,1740,1,1.0,Apartment,UB2,1740.0
+Belvedere Road,3590,1,1.0,Apartment,SE1,3590.0
+Holloway Road,1600,1,1.0,Flat,N19,1600.0
+Earls Court,1993,1,1.0,Flat,UNKNOWN,1993.0
+Islington,2167,2,2.0,Flat,N1,1083.5
+Cheyne Place,27083,3,3.0,Flat,SW3,9027.67
+Southall,2300,2,2.0,Apartment,UB2,1150.0
+Balham,2400,2,1.0,Flat,UNKNOWN,1200.0
+Southall,2050,2,2.0,Apartment,UB2,1025.0
+2 Bedroom Apartment - SW3 - (721sq.ft) -£930 p/w,4030,2,2.0,Flat,SW3,2015.0
+Hounslow,1500,2,1.0,Terraced,UNKNOWN,750.0
+Westminster,3200,1,1.0,Flat,SW1P,3200.0
+Mulberry Walk,4333,2,2.0,Apartment,SW3,2166.5
+St Johns Wood,2150,1,1.0,Apartment,NW8,2150.0
+Camden,4600,4,2.0,Apartment,NW1,1150.0
+Ashford,1695,2,2.0,Flat,UNKNOWN,847.5
+Elsham Road London W14,2500,2,1.0,Apartment,W14,1250.0
+Acton,2000,1,1.0,Apartment,W3,2000.0
+Haggerston,3500,2,1.0,Flat,E8,1750.0
+Haggerston,5000,2,1.0,Flat,E8,2500.0
+Haggerston London E8,2500,2,1.0,Apartment,E8,1250.0
+Wembley,2200,2,1.0,Apartment,UNKNOWN,1100.0
+Kentish Town,3358,3,1.0,Apartment,NW5,1119.33
+Union Street London SE1,2300,2,1.0,Apartment,SE1,1150.0
+1 Bedroom flat - 2nd floor - Bulstrode Road,1300,1,1.0,Flat,UNKNOWN,1300.0
+Fulham Park Gardens London SW6,6000,4,3.0,Maisonette,SW6,1500.0
+Leighton Grove,1585,1,1.0,Flat,NW5,1585.0
+Parrs Way,3700,2,2.0,Flat,W6,1850.0
+Covent Garden,2232,1,1.0,Apartment,WC2B,2232.0
+Ormonde Terrace,3250,2,1.0,Apartment,NW8,1625.0
+Belsize Park,3878,2,2.0,Terraced,NW3,1939.0
+Middlesex UB8 1PJ,1450,1,1.0,Apartment,UB8,1450.0
+Campden Hill Road,5893,3,3.0,Apartment,W8,1964.33
+Campden Hill Road,5893,3,4.0,Apartment,W8,1964.33
+South Kensington,8212,3,3.0,Flat,SW7,2737.33
+Bloomsbury / Clarkenwell WC1X,1777,1,1.0,Flat,WC1X,1777.0
+Fulham,4500,3,2.0,House,SW6,1500.0
+St Johns Wood,2500,2,2.0,Flat,UNKNOWN,1250.0
+Feltham,1500,2,2.0,Apartment,UNKNOWN,750.0
+Harrow,2684,2,2.0,Apartment,HA1,1342.0
+The Boulevard,6000,3,3.0,Apartment,SW6,2000.0
+Berkshire,2100,2,2.0,Apartment,SL1,1050.0
+Twickenham,4750,2,,Flat,TW1,2375.0
+Chelsea SW10,2999,2,1.0,Flat,SW10,1499.5
+Rainham Close,3142,3,1.0,House,SW11,1047.33
+Duke Street,28166,3,3.0,Apartment,W1K,9388.67
+281 Kennington Lane,3200,2,2.0,Apartment,UNKNOWN,1600.0
+Harrow,1775,2,1.0,Flat,UNKNOWN,887.5
+South Kensington,3250,2,2.0,Flat,SW7,1625.0
+Durnsford Road,2250,2,1.0,Apartment,SW19,1125.0
+3 Victoria Road,2400,2,2.0,Flat,W3,1200.0
+Northwood,1600,2,1.0,Maisonette,HA6,800.0
+Finchley,1800,2,1.0,Apartment,N3,900.0
+Isleworth,900,1,,House Share,UNKNOWN,900.0
+Chiswick,2297,2,2.0,Flat,UNKNOWN,1148.5
+Philbeach Gardens,4350,2,2.0,Flat,SW5,2175.0
+Kensington,3000,1,1.0,Apartment,W8,3000.0
+Westminster,2795,1,1.0,Flat,SW1H,2795.0
+Hampstead,2150,1,1.0,Apartment,NW3,2150.0
+Frithville Gardens,2000,1,1.0,Flat,W12,2000.0
+London SW11,2201,1,1.0,Apartment,SW11,2201.0
+Teddington,4015,3,2.0,Apartment,TW11,1338.33
+London SW11,3358,2,1.0,Apartment,SW11,1679.0
+Kensington Gate,16445,5,5.0,Mews,SW7,3289.0
+Drayton Court,1990,2,2.0,Flat,NW4,995.0
+WC1X 8PF,4280,1,1.0,Apartment,WC1X,4280.0
+Hamond Square,2500,2,,Flat,N1,1250.0
+Eastfields Avenue,2700,2,2.0,Apartment,SW18,1350.0
+Haggerston,3250,2,1.0,Duplex,E8,1625.0
+Old Court Place,5980,4,2.0,Apartment,W8,1495.0
+Holloway Road Islington N7,2680,2,2.0,Apartment,N7,1340.0
+Bedford Road,2450,2,1.0,Flat,UNKNOWN,1225.0
+Harrow,1850,2,2.0,Apartment,HA1,925.0
+Charles Clowes Walk,4324,2,2.0,Apartment,UNKNOWN,2162.0
+Ruislip,1300,1,1.0,End of Terrace,HA4,1300.0
+Camden,2500,2,1.0,Apartment,NW1,1250.0
+Charles Clowes Walk,4400,2,2.0,Apartment,UNKNOWN,2200.0
+Marylebone,6500,2,1.0,Apartment,W1H,3250.0
+West Gate,1700,1,1.0,Apartment,W5,1700.0
+Yiewsley,1550,2,2.0,Apartment,UNKNOWN,775.0
+Middx,1975,2,2.0,Apartment,HA8,987.5
+Catherine Street  WC2B,2232,1,1.0,Flat,WC2B,2232.0
+Acacia Gardens,11245,6,5.0,House,UNKNOWN,1874.17
+Angel,3000,2,1.0,Apartment,N1,1500.0
+Wandsworth Common,1650,1,1.0,Flat,UNKNOWN,1650.0
+NW9 4GB – 1 Bedroom Flat,2115,1,1.0,Flat,NW9,2115.0
+St John's Wood,12000,4,3.0,Detached,NW8,3000.0
+Fulham,1900,1,1.0,Flat,SW6,1900.0
+Beckton,800,1,1.0,House Share,E6,800.0
+Manuka Heights,2800,2,2.0,Apartment,UNKNOWN,1400.0
+Bermondsey,2197,1,1.0,Flat,UNKNOWN,2197.0
+Wapping,2999,3,1.0,Flat,UNKNOWN,999.67
+Canary Wharf,3400,2,2.0,Apartment,E14,1700.0
+Rotherhithe New Road,3150,3,2.0,Apartment,UNKNOWN,1050.0
+Peckham,2300,2,2.0,Flat,SE15,1150.0
+Canary Wharf,1900,1,1.0,Apartment,E14,1900.0
+Mount Adon Park,1950,2,1.0,Flat,SE22,975.0
+Landmark West Tower E14,2249,1,1.0,Flat,E14,2249.0
+Comet Street,4250,4,2.0,Town House,SE8,1062.5
+King Frederick Ninth Tower,1950,1,1.0,Flat,SE16,1950.0
+Rotherhithe Street,2000,2,1.0,Semi-Detached,UNKNOWN,1000.0
+Mile End Bow,3500,4,1.0,Apartment,UNKNOWN,875.0
+SE23 2RJ,3000,5,2.0,Semi-Detached,SE23,600.0
+Telegraph Place,1746,2,,Detached,UNKNOWN,873.0
+St. Pauls Cray Road Chislehurst BR7,1850,2,1.0,Apartment,BR7,925.0
+Canary Wharf,2300,1,1.0,Apartment,E14,2300.0
+Old Kent Road Bermondsey SE1,1500,1,1.0,Flat,SE1,1500.0
+Landmark East Tower,2200,1,1.0,Apartment,E14,2200.0
+SE8 4BQ,1400,1,1.0,Flat,SE8,1400.0
+Providence Close (off of Wetherell road E9),2000,2,1.0,Apartment,E9,1000.0
+19 Atherton Mews,2500,3,2.0,Flat,UNKNOWN,833.33
+St. Davids Square,2100,2,1.0,Apartment,E14,1050.0
+Worgan Street,2499,2,,Flat,UNKNOWN,1249.5
+Canary Wharf,2934,2,2.0,Apartment,E14,1467.0
+Isle of Dogs,1625,1,1.0,Apartment,E14,1625.0
+E1 6LT,4790,2,2.0,Apartment,E1,2395.0
+E1 1LN,4190,2,1.0,Apartment,E1,2095.0
+E14 9RP,2750,1,1.0,Apartment,E14,2750.0
+E1 8JP,3450,2,2.0,Apartment,E1,1725.0
+Headlam Street,2850,3,1.0,Apartment,E1,950.0
+E1 2FR,3240,2,2.0,Apartment,E1,1620.0
+E1 2FR,2430,1,1.0,Apartment,E1,2430.0
+E1 2FR,2540,1,1.0,Apartment,E1,2540.0
+SE1 5WS,2990,2,2.0,Apartment,SE1,1495.0
+E1 7AS,4540,3,2.0,Apartment,E1,1513.33
+E14 9XP,4390,2,2.0,Apartment,E14,2195.0
+E14 9RE,4060,2,2.0,Apartment,E14,2030.0
+Stratford,2750,2,1.0,Apartment,E20,1375.0
+Canary Wharf,4397,2,1.0,Flat,E14,2198.5
+Canary Wharf,2903,1,1.0,Flat,E14,2903.0
+Canary Wharf,3250,1,1.0,Flat,E14,3250.0
+Barking,2800,4,2.0,Terraced,IG11,700.0
+Canary Wharf,2860,1,1.0,Flat,E14,2860.0
+Canary Wharf,4052,2,1.0,Flat,E14,2026.0
+Canary Wharf,4000,1,1.0,Flat,E14,4000.0
+Canary Wharf,3500,1,1.0,Flat,E14,3500.0
+Stratford,3300,3,2.0,Apartment,E20,1100.0
+Canary Wharf,7390,3,2.0,Flat,E14,2463.33
+Poplar,2200,2,1.0,Flat,E14,1100.0
+Rotherhithe Street,2000,2,2.0,Apartment,SE16,1000.0
+Belvedere,2150,3,1.0,Terraced,DA17,716.67
+East Dulwich,2700,2,1.0,Flat,SE22,1350.0
+Westferry Circus,4182,2,2.0,Apartment,UNKNOWN,2091.0
+Westferry Circus,4247,2,2.0,Apartment,UNKNOWN,2123.5
+E14 9RT,3140,2,2.0,Apartment,E14,1570.0
+E3 3ZD,2270,1,1.0,Apartment,E3,2270.0
+Pan Peninsula Square,3400,2,2.0,Flat,E14,1700.0
+Thunderer Street,1250,1,2.0,Flat Share,E13,1250.0
+Jubilee Court,1850,1,1.0,Flat,SE10,1850.0
+SE1 2LT,3240,2,2.0,Apartment,SE1,1620.0
+Meath Crescent,2500,2,2.0,Apartment,E2,1250.0
+London SE16,4000,4,2.0,Town House,SE16,1000.0
+Thamesmead,1725,2,1.0,Terraced,SE28,862.5
+London SE16,1300,1,1.0,Flat Share,SE16,1300.0
+London SE16,950,1,1.0,Flat Share,SE16,950.0
+Chancellor House,3200,3,2.0,Flat,SE16,1066.67
+Lee High Road,1850,2,1.0,Maisonette,SE12,925.0
+Leven Road,2200,2,2.0,Flat,E14,1100.0
+Strone Road,2500,4,1.0,Terraced,E7,625.0
+Dagenham,1725,2,1.0,Terraced,RM9,862.5
+Lewisham,2000,2,2.0,Apartment,SE13,1000.0
+Maine Tower,3400,2,2.0,Apartment,E14,1700.0
+E3 3ZD,2260,1,1.0,Apartment,E3,2260.0
+Tranquil Vale,2150,2,1.0,Flat,SE3,1075.0
+Mayesbrook Road,1950,2,1.0,Flat,IG3,975.0
+Shooters Hill,1800,2,2.0,Flat,SE18,900.0
+Charlton,2200,2,1.0,Terraced,SE7,1100.0
+Friern Road Dulwich SE22,4750,5,2.0,Terraced,SE22,950.0
+Fish Island,2100,1,1.0,Flat,E3,2100.0
+Pan Peninsula Square,2300,1,1.0,Flat,E14,2300.0
+Overcliff Road,4000,5,3.0,Terraced,SE13,800.0
+Limes Grove,1500,1,1.0,Flat,SE13,1500.0
+Stratford,2250,2,1.0,House,E15,1125.0
+Mile End,5700,6,3.0,Terraced,E1,950.0
+Bethnal Green,2600,2,2.0,Flat,E2,1300.0
+Spitalfields,2650,1,1.0,Flat,E1,2650.0
+Bermondsey,2900,2,1.0,Flat,SE1,1450.0
+London E14,4030,2,2.0,Flat,E14,2015.0
+Deptford,2350,2,2.0,Flat,SE8,1175.0
+Barking,1200,1,1.0,Flat,UNKNOWN,1200.0
+Narrow Street,2995,2,2.0,Apartment,E14,1497.5
+East Dulwich,3500,3,2.0,House,UNKNOWN,1166.67
+E14 (947sq.ft) £920 P/W,3987,2,2.0,Flat,E14,1993.5
+Deals Gateway,1500,1,,Flat,SE13,1500.0
+Homerton Road,2700,1,1.0,Flat,E9,2700.0
+Greenwich,2300,3,1.0,Terraced,SE10,766.67
+Brockley,1600,1,1.0,Apartment,SE4,1600.0
+East Ferry Road,950,1,3.0,House Share,E14,950.0
+St. Albans Court,1800,2,1.0,Flat,E11,900.0
+E6,1750,2,1.0,Maisonette,E6,875.0
+Aurora Point,2050,1,1.0,Flat,SE8,2050.0
+Minories,4333,2,2.0,Apartment,EC3N,2166.5
+Wickham Road London SE4,2400,2,1.0,Apartment,SE4,1200.0
+Shoreditch,3000,2,2.0,Flat,E1,1500.0
+Ilford,1700,2,1.0,Apartment,IG1,850.0
+Farrow Lane,1350,1,1.0,Apartment,SE14,1350.0
+SE13 7SF,1500,1,1.0,Flat,SE13,1500.0
+Whitechapel E1,2817,3,1.0,Flat,E1,939.0
+Mimosa House,2520,2,2.0,Apartment,UNKNOWN,1260.0
+Merle Mansions,2120,1,1.0,Apartment,UNKNOWN,2120.0
+3 South Quay Square,2200,1,1.0,Flat,E14,2200.0
+Insignia Point,2820,2,2.0,Apartment,UNKNOWN,1410.0
+Hightail Point,2930,2,2.0,Apartment,UNKNOWN,1465.0
+Hightail Point,2440,1,1.0,Apartment,UNKNOWN,2440.0
+Stratford,2150,1,1.0,Apartment,E15,2150.0
+131 Adenmore Road,1450,1,1.0,Apartment,UNKNOWN,1450.0
+Cliffe House,795,1,1.0,Flat Share,SE10,795.0
+E14,2450,3,2.0,Terraced,E14,816.67
+Sydenham,1950,2,2.0,Apartment,SE26,975.0
+Catford,2250,3,1.0,Terraced,SE6,750.0
+Thames Road,1850,1,1.0,Flat,E16,1850.0
+New Eltham,2750,4,2.0,Semi-Detached,UNKNOWN,687.5
+IG11 8SW – 1 Bedroom Flat,1798,1,1.0,Flat,IG11,1798.0
+Thames Road,1875,1,1.0,Flat,E16,1875.0
+Langdon Park,2097,2,1.0,Flat,UNKNOWN,1048.5
+Goodall Road,2899,3,1.0,Terraced,E11,966.33
+Eaglesfield Road,2500,4,2.0,Detached,SE18,625.0
+7 Seagull Lane,2450,2,2.0,Apartment,E16,1225.0
+Chapel Close,1400,2,1.0,Maisonette,DA1,700.0
+Sidcup,2200,3,1.0,End of Terrace,DA15,733.33
+St. Marks Road Bromley BR2,2200,2,2.0,Flat,BR2,1100.0
+Greenwich,4250,4,2.0,End of Terrace,SE10,1062.5
+Canary Wharf,2000,1,1.0,Apartment,E14,2000.0
+E1 7AS,3390,1,1.0,Apartment,E1,3390.0
+Asher Way,1993,1,1.0,Flat,E1W,1993.0
+7 Byron Street,1800,1,1.0,Flat,E14,1800.0
+Aldgate East,2600,2,1.0,Flat,E1,1300.0
+Ross Way,2500,3,2.0,Apartment,E14,833.33
+Bow Common Lane,1850,1,1.0,Apartment,E3,1850.0
+Lee,1300,1,1.0,Flat,SE12,1300.0
+Laurel Point,2370,1,1.0,Apartment,UNKNOWN,2370.0
+Abbey Wood,1650,3,1.0,Bungalow,UNKNOWN,550.0
+Royal Victoria,2450,2,2.0,Apartment,E16,1225.0
+West Ham E15,2100,3,1.0,Flat,E15,700.0
+East India Dock,1599,1,,Flat,E14,1599.0
+75 Marsh Wall,3850,2,2.0,Apartment,E14,1925.0
+Canary Wharf,2050,1,1.0,Flat,UNKNOWN,2050.0
+Woolwich,1700,2,2.0,Flat,SE18,850.0
+East India,2475,2,2.0,Flat,UNKNOWN,1237.5
+Makers Yard,1800,1,,Flat,E3,1800.0
+Wernbrook Street London SE18,1500,1,1.0,Flat,SE18,1500.0
+Lee,2400,3,2.0,Apartment,SE12,800.0
+Bonnet Street,2195,1,1.0,Apartment,E16,2195.0
+Thrawl Street London E1,2920,2,1.0,Flat,E1,1460.0
+Kingfisher Heights,2050,2,2.0,Flat,E16,1025.0
+Rowan Court,1750,2,1.0,Flat,E13,875.0
+3 Shipwright Street,1825,1,1.0,Apartment,E16,1825.0
+London E14,2899,1,1.0,Flat,E14,2899.0
+Barking,1535,1,1.0,Apartment,IG11,1535.0
+Maud Street,1950,1,,Apartment,E16,1950.0
+Stratford Village,2100,2,1.0,Flat,E15,1050.0
+Frobisher Street,1750,2,1.0,Flat,SE10,875.0
+Calderwood Street,2375,3,3.0,Apartment,SE18,791.67
+Wapping,2817,1,1.0,Apartment,E1W,2817.0
+Cutter Lane,2050,1,1.0,Flat,SE10,2050.0
+London E14,2730,1,1.0,Flat,E14,2730.0
+21 Atlantis Avenue,2800,3,2.0,Apartment,E16,933.33
+Station Road,1750,2,1.0,Semi-Detached,E7,875.0
+Bow,2300,2,2.0,Flat,E3,1150.0
+Forest Gate E7,2495,3,1.0,Flat,E7,831.67
+E1W.,4498,3,3.0,Flat,E1W,1499.33
+New Capital Quay,2350,2,2.0,Apartment,SE10,1175.0
+10th Floor   Harcourt Tower,3900,2,2.0,Apartment,UNKNOWN,1950.0
+London E2,1750,1,1.0,Flat,E2,1750.0
+Commercial Street,2600,1,1.0,Flat,E1,2600.0
+Little Heath Road Bexleyheath DA7,3350,4,2.0,Semi-Detached,DA7,837.5
+Riverscape,2999,2,2.0,Apartment,E16,1499.5
+Cassilis Road,1898,1,1.0,Flat,UNKNOWN,1898.0
+E1W.,3900,2,2.0,Flat,E1W,1950.0
+Marsh Wall,4000,2,1.0,Apartment,E14,2000.0
+Leytonstone,1400,1,1.0,Flat,E11,1400.0
+Marsh Wall,4000,2,2.0,Unknown,E14,2000.0
+RM8 2SH,1950,3,1.0,Terraced,RM8,650.0
+Woolwich,1850,1,1.0,Flat,SE18,1850.0
+Marsh Wall,2500,1,1.0,Apartment,E14,2500.0
+The Haydon,3200,1,1.0,Apartment,EC3N,3200.0
+Woolwich,2250,2,2.0,Flat,SE18,1125.0
+Commercial Road,1500,1,,Apartment,E14,1500.0
+Stratford,1500,1,1.0,Flat,E15,1500.0
+Lewisham,2700,3,1.0,House,UNKNOWN,900.0
+60 Millennium Place,2249,2,2.0,Flat,UNKNOWN,1124.5
+Point Hill,800,1,1.0,House Share,SE10,800.0
+Bow,1900,1,1.0,Flat,E3,1900.0
+Bethnal Green,1950,1,,Flat,E2,1950.0
+Bow,3500,1,1.0,Flat,E3,3500.0
+Bethnal Green,3800,3,2.0,Flat,E2,1266.67
+Bethnal Green,5000,3,2.0,Flat,E2,1666.67
+Dorset Road,1500,2,2.0,Maisonette,SE9,750.0
+River Heights | Stratford | E15,1875,1,1.0,Apartment,E15,1875.0
+Canary Wharf,2400,1,1.0,Apartment,E14,2400.0
+Aldgate,4950,2,2.0,Flat,E1,2475.0
+Aldgate,3500,2,2.0,Flat,E1,1750.0
+Aldgate,2400,1,1.0,Flat,E1,2400.0
+Townsend Road Kidbrooke Village London SE3,2700,3,3.0,Terraced,SE3,900.0
+Kidbrooke Village,1750,1,1.0,Apartment,SE3,1750.0
+Silvertown Way,2650,2,2.0,Apartment,E16,1325.0
+SE8 5EJ,1900,1,1.0,Flat,SE8,1900.0
+Canary Wharf,2500,2,2.0,Apartment,E14,1250.0
+Ability Place,2500,2,2.0,Apartment,E14,1250.0
+Ilford,1950,2,1.0,Flat,IG2,975.0
+Seagull Lane,1650,1,1.0,Apartment,E16,1650.0
+Isle Of Dogs,2200,1,1.0,Flat,E14,2200.0
+Pan Peninsula Square,3750,2,2.0,Flat,E14,1875.0
+Barking,1250,1,1.0,Flat,UNKNOWN,1250.0
+Ashley Court,1650,1,1.0,Flat,E3,1650.0
+Bracken House,1550,1,1.0,Flat,E3,1550.0
+Royal Arsenal,2097,1,1.0,Apartment,SE18,2097.0
+Canary Wharf,1972,1,1.0,Flat,E14,1972.0
+1 bedroom property in London,1835,1,1.0,Flat,UNKNOWN,1835.0
+Blackheath,1950,2,2.0,Flat,SE3,975.0
+DA6 8DB,1750,2,1.0,Apartment,DA6,875.0
+E3 3ZF,2445,1,1.0,Apartment,E3,2445.0
+South Quay Plaza,2652,1,1.0,Apartment,E14,2652.0
+West India Quay,3200,2,1.0,Apartment,E14,1600.0
+Silvertown Way,3285,3,2.0,Apartment,E16,1095.0
+Sidcup,1200,1,1.0,Flat,DA15,1200.0
+2 bedroom property in London,2550,2,1.0,Flat,UNKNOWN,1275.0
+3 bedroom property in London,2865,3,1.0,Flat,UNKNOWN,955.0
+Tower Bridge,900,1,1.0,Flat Share,E1,900.0
+Canary Wharf,3600,2,2.0,Apartment,E14,1800.0
+Millharbour,1846,1,1.0,Flat,E14,1846.0
+Goodman's Field,2773,1,1.0,Apartment,E1,2773.0
+Bettons Park,880,1,,House,UNKNOWN,880.0
+Western Gateway,1950,1,1.0,Apartment,E16,1950.0
+Landmark Pinnacle,2750,1,1.0,Apartment,E14,2750.0
+East Dulwich London SE22,1800,1,1.0,Apartment,SE22,1800.0
+Dagenham,2250,3,2.0,Semi-Detached,UNKNOWN,750.0
+14 Western Gateway,2100,2,2.0,Apartment,UNKNOWN,1050.0
+Canary Wharf,2650,1,1.0,Apartment,E14,2650.0
+Plaistow Lane Bromley BR1,1750,2,2.0,Apartment,BR1,875.0
+Tapestry Way,3000,2,2.0,Apartment,E1,1500.0
+E3 3ZD,2815,2,2.0,Apartment,E3,1407.5
+Orchard Wharf,2250,2,1.0,Apartment,E14,1125.0
+Leman Street,2750,1,1.0,Apartment,E1,2750.0
+Melbourne Grove,2250,2,2.0,Flat,SE22,1125.0
+Tarves Way,2200,2,2.0,Apartment,SE10,1100.0
+Tomlins Grove,1599,1,,Flat,E3,1599.0
+Conington Road,2000,1,1.0,Apartment,SE13,2000.0
+Ravenscroft Crescent London SE9,1450,1,1.0,Maisonette,SE9,1450.0
+Westferry Road,2500,2,2.0,Flat,E14,1250.0
+Commercial Road,2000,1,1.0,Apartment,E1,2000.0
+New Cross Road,1400,1,1.0,Flat,SE14,1400.0
+Vetro Court,3650,2,2.0,Apartment,E14,1825.0
+Burrells Wharf,2149,2,1.0,Flat,E14,1074.5
+Cornmill Lane,1700,1,1.0,Flat,SE13,1700.0
+12 Dock Street,3100,2,2.0,Apartment,E1,1550.0
+E1 8QB,4983,2,2.0,Apartment,E1,2491.5
+SE28 8QR,2400,4,3.0,Town House,SE28,600.0
+Reed Avenue,2830,2,2.0,Flat,E3,1415.0
+Reed Avenue,2270,1,1.0,Flat,E3,2270.0
+White Post Lane,2900,2,2.0,Apartment,E9,1450.0
+Piazza Walk,4500,2,2.0,Apartment,E1,2250.0
+Naomi Street,2000,1,1.0,Flat,UNKNOWN,2000.0
+Furley Road,2350,3,1.0,Terraced,SE15,783.33
+Chicksand Street,2200,2,1.0,Flat,UNKNOWN,1100.0
+11 Bollinder Place,3950,2,3.0,Apartment,EC1V,1975.0
+Friary Road,1700,2,1.0,Apartment,SE15,850.0
+Hertsmere Road,7000,2,1.0,Flat,E14,3500.0
+Canary Wharf,2000,2,1.0,Flat,SE14,1000.0
+London. SE10,3120,2,1.0,Apartment,SE10,1560.0
+Brigadier Walk,2500,2,2.0,Apartment,SE18,1250.0
+Biscayne Avenue,2383,1,1.0,Apartment,E14,2383.0
+3 Limeharbour,2300,1,1.0,Apartment,E14,2300.0
+The Haydon 16 Minories,4333,2,2.0,Apartment,EC3N,2166.5
+Tredegar Road,1700,1,1.0,Flat,UNKNOWN,1700.0
+Cranmer Road,3350,5,2.0,End of Terrace,E7,670.0
+Camberwell,1075,1,4.0,House Share,SE5,1075.0
+Seagull Lane London E16,1695,1,1.0,Apartment,E16,1695.0
+Royal Wharf,2496,2,2.0,Apartment,E16,1248.0
+Lewisham,1500,1,1.0,Flat,SE13,1500.0
+Quebec Way Surrey Quays SE16,3500,3,2.0,Apartment,SE16,1166.67
+Polar Riverside,1750,1,1.0,Apartment,E14,1750.0
+Riverscape,3300,3,2.0,Apartment,E16,1100.0
+Riverscape,3500,3,2.0,Apartment,E16,1166.67
+Shad Thames,2297,2,1.0,Flat,SE1,1148.5
+Riverscape,3500,3,2.0,Apartment,E16,1166.67
+Stainsby Road London E14,2100,2,1.0,Apartment,E14,1050.0
+Woolwich,1350,1,1.0,Flat,SE18,1350.0
+Borough,1898,1,1.0,Flat,UNKNOWN,1898.0
+No 1 Street,2450,2,2.0,Apartment,SE18,1225.0
+Bromley,1650,2,2.0,Apartment,UNKNOWN,825.0
+Beckenham,2500,3,2.0,End of Terrace,UNKNOWN,833.33
+The Sphere,1725,1,1.0,Flat,E16,1725.0
+Erith,1650,2,1.0,Terraced,DA8,825.0
+Canary Wharf,2600,1,1.0,Apartment,E14,2600.0
+55 Great Eastern Road,2200,1,1.0,Apartment,E15,2200.0
+Romford Road,2500,3,,Apartment,E7,833.33
+Canary Wharf,2650,1,1.0,Apartment,E14,2650.0
+Cendal Crescent London E1,2665,1,1.0,Apartment,E1,2665.0
+Spa Road,1950,1,1.0,Apartment,SE16,1950.0
+Hendre Road,1703,2,1.0,Duplex,SE1,851.5
+Pontoon Dock,2200,2,1.0,Apartment,E16,1100.0
+Byford Close - Stratford - E15,1850,2,1.0,Flat,E15,925.0
+Duchess Walk,7200,3,3.0,Apartment,SE1,2400.0
+Tollgate Road,1350,1,1.0,Flat,E6,1350.0
+Glasshouse Gardens,2925,2,2.0,Flat,E20,1462.5
+Hooks Close,1100,1,1.0,Flat Share,SE15,1100.0
+E1 1GU,3100,3,2.0,Apartment,E1,1033.33
+Aldgate,2600,1,1.0,Flat,UNKNOWN,2600.0
+Ratcliffe Cross Street London E1,1950,1,1.0,Flat,E1,1950.0
+E1 1GU,2950,3,2.0,Apartment,E1,983.33
+Whitechapel,2400,2,2.0,Apartment,E1,1200.0
+Palmers Road,2400,2,1.0,Flat,UNKNOWN,1200.0
+Copperworks Wharf Sugar House Island E15,2050,1,1.0,Ground Flat,E15,2050.0
+Canada Water,2167,1,1.0,Apartment,SE16,2167.0
+E1 8HX,2708,3,1.0,Maisonette,E1,902.67
+SE10 0NN,2350,1,1.0,Apartment,SE10,2350.0
+E15 2PZ,1950,2,1.0,Flat,E15,975.0
+Back Church Lane,4400,4,3.0,Flat,E1,1100.0
+Canary Wharf,2700,1,1.0,Apartment,E14,2700.0
+North Greenwich,2700,2,2.0,Apartment,SE10,1350.0
+Abbey Street London SE16,2100,1,1.0,Flat,SE16,2100.0
+Chislehurst,5950,4,3.0,Detached,BR7,1487.5
+Beaconsfield Close London SE3,1800,2,1.0,Flat,SE3,900.0
+Welling,1700,2,1.0,Flat,DA16,850.0
+Romford Road | Stratford | E7,2500,3,1.0,Flat,E7,833.33
+Bow,1750,2,1.0,Flat,E3,875.0
+Canary Wharf,2687,1,1.0,Flat,E14,2687.0
+Leman Street,3141,1,1.0,Flat,E1,3141.0
+Bromley,1400,1,1.0,Apartment,BR1,1400.0
+London City Island,3200,3,2.0,Flat,E14,1066.67
+Stratford,1550,1,1.0,Flat,E15,1550.0
+Royal Wharf,2600,2,2.0,Apartment,E16,1300.0
+Lewisham SE13,1560,1,1.0,Apartment,SE13,1560.0
+Batavia Road,2740,3,2.0,Apartment,SE14,913.33
+Batavia Road,2197,2,2.0,Apartment,SE14,1098.5
+E1 3AE,910,1,2.0,Flat Share,E1,910.0
+45 New Cross Road,2170,2,2.0,Apartment,SE14,1085.0
+Canary Wharf,4008,2,,Flat,E14,2004.0
+Batavia Road,1998,1,1.0,Apartment,SE14,1998.0
+45 New Cross Road,1865,1,1.0,Apartment,SE14,1865.0
+Barnet Grove,2150,1,1.0,Flat,E2,2150.0
+75 Leman Street,2800,1,1.0,Flat,E1,2800.0
+Greenwich,2496,1,1.0,Apartment,SE10,2496.0
+E14 8SR,3003,4,1.0,Flat,E14,750.75
+Aldgate,6000,3,3.0,Flat,E1,2000.0
+Bow,2100,2,,Apartment,E3,1050.0
+Canary Wharf,4680,2,2.0,Flat,E14,2340.0
+Canary Wharf,3016,1,1.0,Flat,E14,3016.0
+Plaistow E13,2275,3,2.0,House,E13,758.33
+Canary Wharf,4000,2,2.0,Flat,E14,2000.0
+Brookbank Road Lewisham SE13,2300,2,2.0,Flat,SE13,1150.0
+Canary Wharf,3792,2,,Flat,E14,1896.0
+Canary Wharf,3618,2,2.0,Flat,E14,1809.0
+Wapping,2097,1,1.0,Flat,UNKNOWN,2097.0
+Masterman Road,1850,2,1.0,House,E6,925.0
+New Village Avenue,2350,2,1.0,Apartment,E14,1175.0
+Canary Wharf,2817,1,1.0,Flat,E14,2817.0
+Parnell Road,3250,3,,House,UNKNOWN,1083.33
+Candy Street,730,1,,House,UNKNOWN,730.0
+Stepney Green,1750,1,1.0,Apartment,E1,1750.0
+Canary Wharf,2600,1,1.0,Flat,E14,2600.0
+Brigadier Walk,2492,2,2.0,Apartment,SE18,1246.0
+Narrow Street,4442,2,2.0,Flat,UNKNOWN,2221.0
+Westferry Circus,4030,2,,House,UNKNOWN,2015.0
+Bonnet Street,1950,1,1.0,Ground Flat,E16,1950.0
+Canary Wharf,4312,2,,Flat,E14,2156.0
+Canary Wharf,3792,2,1.0,Flat,E14,1896.0
+East London,3495,4,1.0,Maisonette,E3,873.75
+Aldgate East,1798,1,,House,UNKNOWN,1798.0
+Stour Road,1798,1,,House,UNKNOWN,1798.0
+Hermitage Close,2500,2,,House,UNKNOWN,1250.0
+Canary Wharf,6906,3,1.0,Flat,E14,2302.0
+Stratford,2550,2,1.0,Apartment,E20,1275.0
+Pontoon Dock,2400,2,2.0,Apartment,E16,1200.0
+Westferry Circus,4117,2,,House,UNKNOWN,2058.5
+Westferry Circus,4073,2,,House,UNKNOWN,2036.5
+Bromley,1800,2,1.0,Apartment,UNKNOWN,900.0
+E14 3SF,1907,1,1.0,Flat,E14,1907.0
+Canary Wharf,4312,2,2.0,Flat,E14,2156.0
+Stratford,3400,3,2.0,Apartment,E20,1133.33
+Fairclough Street,850,3,1.0,House Share,UNKNOWN,283.33
+Canary Wharf,4450,2,2.0,Flat,E14,2225.0
+Fairclough Street,800,3,1.0,House Share,UNKNOWN,266.67
+Ellery Street Peckham SE15,1400,1,1.0,Flat,SE15,1400.0
+22 Marsh Wall,2800,2,2.0,Apartment,E14,1400.0
+Fairclough Street,750,3,1.0,House Share,UNKNOWN,250.0
+Royal Docks,2100,2,2.0,Apartment,UNKNOWN,1050.0
+Royal Wharf,2500,2,2.0,Flat,E16,1250.0
+Canada Street,2450,2,2.0,Apartment,SE16,1225.0
+Friary Road,2500,3,1.0,End of Terrace,UNKNOWN,833.33
+Tynemouth Road,2000,3,1.0,Semi-Detached,SE18,666.67
+Royal Wharf,2575,2,2.0,Apartment,E16,1287.5
+Waldram Park Road London SE23,1400,1,1.0,Flat,SE23,1400.0
+Newham,4300,6,4.0,Detached,E6,716.67
+Blackwall Way,2100,2,1.0,Apartment,UNKNOWN,1050.0
+26 Hertsmere Road,3600,1,2.0,Duplex,E14,3600.0
+London E14,2752,2,2.0,Flat,E14,1376.0
+Evelyn St,4475,4,2.0,Apartment,SE8,1118.75
+Evelyn St,3325,3,2.0,Apartment,SE8,1108.33
+Canary Wharf,2990,1,1.0,Apartment,E14,2990.0
+2 Jude Street,2000,2,2.0,Apartment,E16,1000.0
+Marsh Wall,2383,1,1.0,Apartment,E14,2383.0
+Duchess Walk,3683,1,1.0,Apartment,SE1,3683.0
+Tapestry Way,2210,1,1.0,Apartment,E1,2210.0
+Canary Wharf,4290,2,2.0,Apartment,E14,2145.0
+Tower Hamlets,3500,2,2.0,Apartment,E14,1750.0
+Cadmus Court,2250,2,2.0,Flat,SE16,1125.0
+Calderon Road,1600,1,1.0,Flat,E11,1600.0
+Peckham,1550,1,1.0,Flat,UNKNOWN,1550.0
+Langdon Park,1575,1,1.0,Flat,E14,1575.0
+Royal Wharf,2350,2,2.0,Flat,E16,1175.0
+5 Lakenham Place,1749,1,1.0,Apartment,E3,1749.0
+Connaught Heights,2099,2,1.0,Flat,E16,1049.5
+Stanstead Road,1300,1,1.0,Flat,SE23,1300.0
+10 Westfield Avenue,3595,2,,Apartment,E20,1797.5
+Ashley Court - Bromley by Bow- E3,1650,1,1.0,Flat,E3,1650.0
+Montfichet Road,3645,3,2.0,Apartment,E20,1215.0
+Canning Town London E16,2560,2,2.0,Apartment,E16,1280.0
+Norman Road,1500,2,1.0,Flat,E6,750.0
+Plate House,1900,1,1.0,Flat,E14,1900.0
+Cherry Park Lane,2785,1,1.0,Apartment,E20,2785.0
+10 Westfield Avenue,2688,1,1.0,Apartment,E20,2688.0
+Eastney Street,2100,2,1.0,Terraced,SE10,1050.0
+Westfield Avenue,2495,1,1.0,Apartment,E20,2495.0
+Grove Park,1500,2,1.0,Flat,UNKNOWN,750.0
+John Williams Close,1375,1,1.0,Flat,SE14,1375.0
+Lakedale Road London SE18,1550,2,1.0,Flat,SE18,775.0
+Bromley,1850,3,1.0,Semi-Detached,BR2,616.67
+Mayfly Close,1899,1,1.0,Flat,E3,1899.0
+Canary Wharf,1998,1,1.0,Flat,UNKNOWN,1998.0
+Peckham Rye,2500,3,2.0,Flat,SE15,833.33
+Canary Wharf,3000,1,1.0,Apartment,UNKNOWN,3000.0
+Docklands,1650,1,1.0,Flat,E14,1650.0
+60 Westferry Road,1798,1,1.0,Flat,E14,1798.0
+Mill Street,2250,2,2.0,Apartment,SE1,1125.0
+London borough of Southwark,8697,3,3.0,Flat,SE1,2899.0
+Canary Wharf,2648,2,2.0,Flat,UNKNOWN,1324.0
+Isle of dogs,2050,2,1.0,Terraced,E14,1025.0
+Gallions Reach,1800,1,1.0,Apartment,E16,1800.0
+Greenwich,1833,1,1.0,Flat,UNKNOWN,1833.0
+1 Silvocea Way,1800,1,,Apartment,E14,1800.0
+Royal Arsenal SE18,1550,1,1.0,Apartment,SE18,1550.0
+Burnt Ash Hill London SE12,2000,2,1.0,Apartment,SE12,1000.0
+Bermondsey,2097,1,1.0,Flat,UNKNOWN,2097.0
+Bromley,1450,1,1.0,Flat,BR1,1450.0
+Wapping,3597,2,2.0,Flat,UNKNOWN,1798.5
+West Beckton,2500,3,1.0,Terraced,E16,833.33
+22 Marsh Wall,2200,1,1.0,Flat,E14,2200.0
+E14 3BG,2500,2,2.0,Terraced,E14,1250.0
+Westferry Circus,4030,2,2.0,Flat,E14,2015.0
+Isle of Dogs,3400,1,1.0,Apartment,E14,3400.0
+Royal Arsenal SE18,1750,1,1.0,Apartment,SE18,1750.0
+Manningtree Street,1550,1,1.0,Apartment,E1,1550.0
+Lewisham SE13,1700,1,1.0,Flat,SE13,1700.0
+Orchard Wharf,2600,2,3.0,Apartment,E14,1300.0
+Stratford,2200,2,,Flat,E15,1100.0
+Silvertown,2350,2,2.0,Flat,E16,1175.0
+Aldgate,2600,2,1.0,Flat,E1,1300.0
+Vestry Road SE5,1700,1,1.0,Flat,SE5,1700.0
+Britannia Village,1998,2,1.0,Apartment,E16,999.0
+Stratford,1600,1,1.0,Flat,E15,1600.0
+Camberwell,1700,1,1.0,Flat,SE5,1700.0
+Barking,1300,1,1.0,Flat,IG11,1300.0
+Church Manorway,1399,1,1.0,Apartment,SE2,1399.0
+Wapping,2496,2,1.0,Flat,UNKNOWN,1248.0
+Peckham,1900,2,2.0,Flat,SE15,950.0
+New Cross,1950,2,1.0,Flat,UNKNOWN,975.0
+E14 8,2903,1,1.0,Apartment,E14,2903.0
+Whitechapel,2100,2,2.0,Apartment,UNKNOWN,1050.0
+Westferry Circus,2903,1,1.0,Flat,E14,2903.0
+Laban Walk,2450,2,2.0,Apartment,SE8,1225.0
+The Highway,2600,3,1.0,Apartment,E1W,866.67
+Dartmouth Road,2000,2,1.0,Flat,SE26,1000.0
+E14 9EG,2401,1,1.0,Apartment,E14,2401.0
+Oban Street,4500,6,5.0,Terraced,E14,750.0
+Lee,2500,3,1.0,Semi-Detached,SE12,833.33
+Jamaica Road,2700,3,1.0,Flat,UNKNOWN,900.0
+Bouchon Point,2600,1,1.0,Flat,E1,2600.0
+E14 4EG,4117,2,2.0,Flat,E14,2058.5
+E14 4EG,6933,3,3.0,Flat,E14,2311.0
+E14 9EB,3467,2,2.0,Flat,E14,1733.5
+Erebus Drive,1495,1,1.0,Flat,SE28,1495.0
+Riverscape,3397,3,2.0,Apartment,E16,1132.33
+Wapping,2500,2,1.0,Duplex,UNKNOWN,1250.0
+Stratford,3500,5,4.0,House,UNKNOWN,700.0
+Goodluck Hope Walk,3000,2,2.0,Apartment,E14,1500.0
+75 Marsh Wall,2700,1,1.0,Apartment,E14,2700.0
+Southwark,3467,4,2.0,Detached,SE1,866.75
+Canary Wharf,2197,2,1.0,Terraced,UNKNOWN,1098.5
+Canary Wharf,2400,2,2.0,Terraced,SE13,1200.0
+Pages Walk,2350,2,1.0,Apartment,SE1,1175.0
+Bramwell Way,1825,1,1.0,Flat,E16,1825.0
+Corelli Road,3600,3,2.0,Flat,SE3,1200.0
+Corelli Road,2800,2,1.0,Flat,SE3,1400.0
+Corelli Road,3000,2,1.0,Maisonette,SE3,1500.0
+Hampton Tower,3990,2,2.0,Flat,E14,1995.0
+Dowding Drive,2350,3,2.0,Flat,SE9,783.33
+Wapping,3250,3,2.0,Flat,UNKNOWN,1083.33
+London E14,2492,2,2.0,Apartment,E14,1246.0
+Stratford,2000,2,2.0,Apartment,E15,1000.0
+Hutchings Street,1950,1,1.0,Apartment,E14,1950.0
+Forest Hill,1800,2,1.0,Ground Maisonette,SE23,900.0
+Erith,1300,1,1.0,Flat,DA18,1300.0
+Barking,1750,2,1.0,Apartment,IG11,875.0
+St. Leonards Road,3000,3,2.0,Apartment,E14,1000.0
+Rowcross Street,3250,3,2.0,Apartment,SE1,1083.33
+E1W.,3250,3,2.0,Flat,E1W,1083.33
+Bermondsey,4299,3,2.0,Flat,UNKNOWN,1433.0
+St. Saviours Estate,11700,3,1.0,Flat,UNKNOWN,3900.0
+Rowcross Street,2847,3,1.0,Flat,UNKNOWN,949.0
+Marsh Wall,3900,2,2.0,Apartment,UNKNOWN,1950.0
+57 Cudworth Street,2400,2,1.0,Flat,E1,1200.0
+Artichoke Hill,3250,3,2.0,Apartment,E1W,1083.33
+Bethnal Green,1800,2,1.0,Apartment,E2,900.0
+Artichoke Hill,3250,3,2.0,Apartment,E1W,1083.33
+Eastney Street,2000,2,1.0,Terraced,SE10,1000.0
+Lyall House,2995,3,1.0,Apartment,UNKNOWN,998.33
+Dickens Estate,2999,3,1.0,Flat,UNKNOWN,999.67
+23 Gauging Square,4700,2,2.0,Apartment,E1W,2350.0
+Blackheath,2100,2,1.0,Apartment,SE3,1050.0
+29 Prestons Road,2100,2,2.0,Flat,E14,1050.0
+Love Lane,1895,2,1.0,Flat,UNKNOWN,947.5
+11 Odessa Street,1798,2,1.0,Maisonette,SE16,899.0
+E14 (973sq.ft) £950 P/W,4117,2,2.0,Flat,E14,2058.5
+Canary Wharf,2650,1,1.0,Apartment,E14,2650.0
+E3 3ZF,2370,1,1.0,Apartment,E3,2370.0
+Barking IG11,1900,2,1.0,Apartment,IG11,950.0
+Lewisham,4500,6,3.0,Semi-Detached,SE13,750.0
+Camelot Close,1750,2,1.0,Terraced,SE28,875.0
+Canary Wharf,3597,2,1.0,Flat,UNKNOWN,1798.5
+Edward Square,1600,1,1.0,Apartment,UNKNOWN,1600.0
+Bow,2000,2,1.0,Flat,UNKNOWN,1000.0
+Settles Street,2600,3,2.0,Flat,UNKNOWN,866.67
+Hither Green,1500,1,1.0,Flat,SE13,1500.0
+Eric Street,1700,1,1.0,Apartment,UNKNOWN,1700.0
+12 High Street,2375,2,2.0,Apartment,E15,1187.5
+1 Tidal Basin Road,2450,2,2.0,Apartment,E16,1225.0
+E3 3TF,2850,3,,Flat,E3,950.0
+Stratford,2500,2,2.0,Apartment,E15,1250.0
+Northover Bromley BR1,1950,3,1.0,Terraced,BR1,650.0
+Newark Street,1700,1,1.0,Apartment,E1,1700.0
+SE13 7FY,1900,2,,Flat,SE13,950.0
+Rookwood Way,2500,2,1.0,Apartment,UNKNOWN,1250.0
+E14 (947sq.ft) £945 P/W,4095,2,2.0,Apartment,E14,2047.5
+Alscot Way,1650,1,1.0,Maisonette,SE1,1650.0
+Arthur Deakin House,3300,3,1.0,Flat,E1,1100.0
+Circus Apartments E14,4073,2,2.0,Apartment,E14,2036.5
+Hepscott Road,2250,1,1.0,Apartment,E9,2250.0
+Surrey Quays Road Surrey Quays SE16,2100,1,1.0,Apartment,SE16,2100.0
+Dagenham,2300,3,1.0,End of Terrace,RM9,766.67
+Bermondsey,2500,2,2.0,Apartment,SE16,1250.0
+Argyle Road,1650,1,1.0,Flat,E1,1650.0
+Talisman Tower,4000,1,1.0,Flat,E14,4000.0
+Nutfield Road,2300,2,1.0,Flat,E15,1150.0
+Wilson Tower,2500,2,2.0,Flat,E1,1250.0
+Endwell Road,1800,2,1.0,Flat,SE4,900.0
+Genesta Road,850,1,4.0,House Share,SE18,850.0
+High Street London E15,3500,3,2.0,Flat,E15,1166.67
+Bromley High Street,1650,2,1.0,Flat,E3,825.0
+Greenwich,2999,3,2.0,Flat,UNKNOWN,999.67
+Baquba Building,1650,1,1.0,Flat,SE13,1650.0
+Burnett House,656,1,1.0,Flat Share,SE13,656.0
+Barking,1900,2,2.0,Apartment,IG11,950.0
+Crimscott Street,4333,3,2.0,Flat,SE1,1444.33
+Dagenham,2300,3,1.0,Semi-Detached,RM9,766.67
+Shooters Hill Road,1900,2,1.0,Flat,SE3,950.0
+Dellow Close,1250,1,1.0,Flat,IG2,1250.0
+River Rise Close,2000,1,1.0,Flat,SE8,2000.0
+Catford Hill,1250,1,1.0,Flat,SE6,1250.0
+SE13 7FA,1900,2,,Flat,SE13,950.0
+Isle of Dogs,2097,1,1.0,Apartment,E14,2097.0
+Jerrard Street,1500,1,1.0,Flat,SE13,1500.0
+E6 3LU,2600,5,2.0,Terraced,E6,520.0
+Greenwich Peninsula,2800,2,2.0,Apartment,SE10,1400.0
+Greenwich Peninsula,3000,2,2.0,Apartment,SE10,1500.0
+Bermondsey,2700,2,2.0,Flat,UNKNOWN,1350.0
+Canary Wharf,1898,2,1.0,Flat,UNKNOWN,949.0
+Ground Floor Allegro at Endura House in Beam Park,1795,2,2.0,Apartment,UNKNOWN,897.5
+E14 (966sq.ft) £940 P/W,4073,2,2.0,Apartment,E14,2036.5
+Royal Docks,2200,2,1.0,Apartment,E16,1100.0
+Ilderton Road,2800,3,2.0,Flat,UNKNOWN,933.33
+Chrisp Street,2000,2,2.0,Flat,E14,1000.0
+Pages Walk,2350,1,1.0,Apartment,SE1,2350.0
+Nunhead,1400,1,1.0,Flat,SE15,1400.0
+Orchard Wharf,2280,2,1.0,Apartment,E14,1140.0
+Woolwich,1750,2,1.0,Flat,SE18,875.0
+SE8 4PH,1550,1,1.0,Flat,SE8,1550.0
+Radley Court,1950,2,1.0,Terraced,SE16,975.0
+New Cross Road London SE14,2500,2,1.0,Apartment,SE14,1250.0
+Ilford,1400,1,1.0,Flat,IG1,1400.0
+Navigation Road,2000,2,,Apartment,E3,1000.0
+11 Branch Road,1890,1,1.0,Flat,E14,1890.0
+Millharbour,2150,2,1.0,Apartment,E14,1075.0
+Stratford,1500,1,1.0,Flat,E15,1500.0
+Canary Wharf,2400,2,2.0,Apartment,E14,1200.0
+Rolfe Terrace,1600,1,1.0,Flat,SE18,1600.0
+Isle of Dogs,4983,5,5.0,Town House,E14,996.6
+SE1 3TX,2800,2,2.0,Apartment,SE1,1400.0
+Canary Wharf,2249,1,1.0,Apartment,E14,2249.0
+Kidbrooke,1450,1,,Apartment,SE3,1450.0
+Royal Wharf,2970,3,2.0,Apartment,E16,990.0
+Waterline Way,1800,1,1.0,Apartment,SE8,1800.0
+Orchard Wharf,1720,1,1.0,Apartment,E14,1720.0
+Homerton,2700,1,1.0,Flat,E9,2700.0
+Royal Arsenal SE18,2000,2,2.0,Apartment,SE18,1000.0
+West Parkside,1650,1,1.0,Apartment,SE10,1650.0
+Forest Gate,2995,4,2.0,Semi-Detached,E7,748.75
+2 South Quay Square,2495,2,2.0,Apartment,E14,1247.5
+Lime House,3200,3,2.0,Apartment,E14,1066.67
+28 Western Gateway,1800,1,1.0,Apartment,E16,1800.0
+Silvertown,2167,1,1.0,Flat,E16,2167.0
+Bow Common Lane,2800,3,2.0,Flat,UNKNOWN,933.33
+26 Hertsmere Road,3400,2,2.0,Apartment,E14,1700.0
+25 Crossharbour Plaza,4300,3,2.0,Apartment,E14,1433.33
+22 Marsh Wall,2400,1,1.0,Apartment,E14,2400.0
+Stepney Causeway,2648,4,2.0,Maisonette,E1,662.0
+E3 2PZ,1733,1,1.0,Flat,E3,1733.0
+St. Leonards Road,1850,1,1.0,Apartment,E14,1850.0
+75 Marsh Wall,3000,1,1.0,Flat,E14,3000.0
+East Dulwich,2250,2,1.0,Apartment,SE22,1125.0
+Forest Hill,1800,2,2.0,Apartment,SE23,900.0
+Fingal Street,1850,2,1.0,Apartment,SE10,925.0
+Cherry Park Lane,3302,2,,Apartment,E20,1651.0
+Canary Wharf E14,2708,2,2.0,Apartment,E14,1354.0
+E14 (973sq.ft) £930 P/W,4030,2,2.0,Apartment,E14,2015.0
+St. Leonards Road,3500,4,2.0,Apartment,E14,875.0
+Canning Town,2000,2,2.0,Flat,E16,1000.0
+Peckham,1650,2,,Apartment,SE15,825.0
+DAGENHAM,1850,2,1.0,House,UNKNOWN,925.0
+Peckham,1995,2,1.0,Apartment,SE15,997.5
+Heartwell Avenue,2500,2,2.0,Apartment,E16,1250.0
+Indescon Square Isle Of Dogs E14,2500,2,2.0,Apartment,E14,1250.0
+Green Street,1800,2,1.0,Apartment,E13,900.0
+Azure Building,2700,2,2.0,Apartment,E15,1350.0
+Royal Arsenal Riverside,2600,2,2.0,Apartment,SE18,1300.0
+E1 4QR,3467,4,2.0,Apartment,E1,866.75
+Bethnal Green E2,1800,2,1.0,Flat,E2,900.0
+Barking Road,1550,1,1.0,Flat,E13,1550.0
+Benson Street Barking IG11 0YY,3300,4,2.0,Town House,IG11,825.0
+Kidbrooke Village,2300,2,1.0,Apartment,SE3,1150.0
+Station Road,1861,1,1.0,Flat,SE13,1861.0
+The Highway,2500,3,1.0,Apartment,E1W,833.33
+Frobisher Street,1500,1,1.0,Flat,SE10,1500.0
+Canary Wharf,2650,2,2.0,Apartment,E14,1325.0
+Rothsay Street,2817,2,2.0,Flat,UNKNOWN,1408.5
+Jacob Street,2300,2,1.0,Flat,UNKNOWN,1150.0
+Deptford Church Street,1800,2,1.0,Flat,UNKNOWN,900.0
+Yeoman Street,1998,1,1.0,Flat,UNKNOWN,1998.0
+Commercial Street,2500,1,1.0,Flat,E1,2500.0
+Bow,1746,1,1.0,Flat,BOW,1746.0
+Basin Approach,2700,2,2.0,Flat,E14,1350.0
+Blondin Way,1950,1,1.0,Flat,SE16,1950.0
+Mount Adon Park,2000,2,1.0,Flat,SE22,1000.0
+Circus Apartments E14,4030,2,2.0,Apartment,E14,2015.0
+E14 7JR,2490,1,1.0,Apartment,E14,2490.0
+Westferry Road,1647,1,1.0,Flat,E14,1647.0
+Deals Gateway,1750,1,,Flat,SE13,1750.0
+Pontoon Dock London E16,1800,1,1.0,Apartment,E16,1800.0
+Sidcup,2800,5,2.0,Chalet,DA14,560.0
+Kidbrooke Park Road London SE3,2500,2,2.0,Flat,SE3,1250.0
+Marsh Wall,4000,2,2.0,Apartment,E14,2000.0
+Canada Water,2400,1,1.0,Apartment,SE16,2400.0
+Lee Conservation Area,3750,4,2.0,Terraced,UNKNOWN,937.5
+Tower Bridge,1000,1,1.0,Flat Share,E1,1000.0
+Hornblower Close London SE16,2750,2,2.0,Semi-Detached,SE16,1375.0
+Canary Wharf,2800,1,1.0,Apartment,E14,2800.0
+E3 3ZF,2905,2,2.0,Apartment,E3,1452.5
+Canary Wharf,2400,1,1.0,Apartment,E14,2400.0
+Greenwich,2200,2,2.0,Apartment,SE10,1100.0
+Freda Street,2000,1,1.0,Flat,UNKNOWN,2000.0
+Calico House,2625,2,2.0,Apartment,UNKNOWN,1312.5
+St. James Court Edison Road,1500,2,1.0,Flat,UNKNOWN,750.0
+Greenland Place,2200,2,2.0,Apartment,SE8,1100.0
+Barking,2100,3,1.0,End of Terrace,IG11,700.0
+Whitechapel,1750,1,1.0,Apartment,UNKNOWN,1750.0
+Bexleyheath,3350,4,2.0,Semi-Detached,DA7,837.5
+Goodman's Fields,3000,1,1.0,Apartment,E1,3000.0
+Cedars Road | E15,925,1,2.0,House Share,E15,925.0
+3 Tidal Basin Road,2500,2,2.0,Apartment,E16,1250.0
+The Q | Stratford High Street | E15,1600,1,1.0,Apartment,E15,1600.0
+Ilford,2050,2,2.0,Apartment,IG1,1025.0
+Altitude Point,6150,3,2.0,Penthouse,E1,2050.0
+Greenwich,2400,2,2.0,Apartment,SE10,1200.0
+Phoenix Heights East,2750,2,1.0,Apartment,E14,1375.0
+Ilford,2100,2,2.0,Apartment,IG1,1050.0
+Ilford,2050,2,2.0,Apartment,IG1,1025.0
+Ilford,1899,2,2.0,Apartment,IG1,949.5
+Canary Wharf,3650,2,2.0,Flat,E14,1825.0
+Lewisham,1550,1,1.0,Flat,UNKNOWN,1550.0
+Branch Road,2450,2,2.0,Apartment,E14,1225.0
+7 Cendal Crescent,3200,2,2.0,Flat,E1,1600.0
+Greenwich,1950,1,1.0,Apartment,SE10,1950.0
+Canary Wharf London,2990,3,1.0,Apartment,E14,996.67
+Canary Wharf,6110,6,8.0,Town House,E14,1018.33
+Hallings Wharf Studios,2700,3,2.0,Flat,E15,900.0
+E3 3ZD,2750,2,2.0,Apartment,E3,1375.0
+Rotherhithe,2448,2,2.0,Apartment,SE16,1224.0
+Canada Water,4117,3,3.0,Apartment,SE16,1372.33
+Canary Wharf,3640,3,2.0,Apartment,E14,1213.33
+Canary Wharf,3400,3,2.0,Apartment,E14,1133.33
+E1 0BL,3170,2,1.0,Apartment,E1,1585.0
+Duckett Street,1950,2,1.0,Flat,E1,975.0
+E14 9LH,1825,1,1.0,Flat,E14,1825.0
+Sunlight Square,2691,2,1.0,Apartment,E2,1345.5
+27 Bermondsey Wall West,3349,2,2.0,Flat,UNKNOWN,1674.5
+SE28 0NA,1550,2,2.0,Apartment,SE28,775.0
+Sailors House,1895,1,1.0,Flat,E14,1895.0
+Brockley Road,1600,2,1.0,Flat,SE4,800.0
+Blackheath,2800,3,2.0,Terraced,SE3,933.33
+1 Gullivers Walk,2200,2,2.0,Apartment,SE8,1100.0
+Canary Wharf,4983,5,4.0,Semi-Detached,E14,996.6
+St. Albans Avenue,2300,3,1.0,House,UNKNOWN,766.67
+Chaucer Drive,2750,3,1.0,Terraced,SE1,916.67
+Isle of dogs,4983,5,4.0,Terraced,E14,996.6
+E14 0JL,2150,2,2.0,Flat,E14,1075.0
+London Dock,2545,1,1.0,Apartment,E1W,2545.0
+Napoleon Lane,1600,1,1.0,House,UNKNOWN,1600.0
+Old Kent Road,2095,2,1.0,Flat,SE1,1047.5
+Old Church Road,2950,3,1.0,Maisonette,E1,983.33
+SE2 9RY,2400,3,2.0,Town House,SE2,800.0
+Millenium Close  Custom House E16,2150,2,1.0,Terraced,E16,1075.0
+Woolwich,2350,3,1.0,Semi-Detached,SE18,783.33
+Shadwell,1842,2,1.0,Flat,E1,921.0
+Bermondsey,3150,3,2.0,Flat,SE1,1050.0
+Haddo House,1850,2,1.0,Flat,SE10,925.0
+Isle Of Dogs,1842,1,1.0,Flat,E14,1842.0
+Canning Town,2400,1,,Flat,E16,2400.0
+Grove Park,2300,3,1.0,Semi-Detached,SE12,766.67
+Bromley,2500,3,1.0,House,BR1,833.33
+New Cross,2000,2,1.0,Flat,SE14,1000.0
+Godwin House,1500,1,,Apartment,SE18,1500.0
+Greenwich,2500,2,1.0,Apartment,SE10,1250.0
+Exeter Way,2195,2,1.0,End of Terrace,SE14,1097.5
+Moremead Road,1595,2,1.0,House,SE6,797.5
+E14 - £670 P/W,2903,1,1.0,Apartment,E14,2903.0
+London Bridge,2968,2,2.0,Flat,SE1,1484.0
+Royal Docks E16,2383,2,2.0,Apartment,E16,1191.5
+Voysey Square,1600,1,1.0,Apartment,E3,1600.0
+Royal Wharf,2300,2,2.0,Flat,E16,1150.0
+Mercia Grove,1395,1,1.0,Flat,SE13,1395.0
+Slippers Place,2200,3,1.0,Flat,SE16,733.33
+Wharfside Point South,1675,1,1.0,Flat,E14,1675.0
+Marsh Wall,2550,1,1.0,Flat,E14,2550.0
+Eltham,1850,3,1.0,Apartment,SE9,616.67
+Belfort Road London SE15,1550,1,1.0,Flat,SE15,1550.0
+3 Dancers Way,2400,2,2.0,Apartment,SE8,1200.0
+Forest Hill,1200,1,1.0,Unknown,UNKNOWN,1200.0
+Leyton,1505,1,1.0,Apartment,UNKNOWN,1505.0
+City of London,6000,2,2.0,Apartment,EC3N,3000.0
+Upton Park,2999,3,2.0,Flat,UNKNOWN,999.67
+Canary Wharf,3250,2,1.0,Apartment,E14,1625.0
+Highland Street E15,2000,1,1.0,Apartment,E15,2000.0
+Blackheath,1850,2,1.0,Flat,UNKNOWN,925.0
+Windsor Square,2850,2,3.0,House,SE18,1425.0
+Canary Wharf,2817,2,2.0,Flat,UNKNOWN,1408.5
+Canary Wharf,2249,2,2.0,Flat,UNKNOWN,1124.5
+Doggett Road London SE6,1850,2,2.0,Flat,SE6,925.0
+Nunhead,1550,1,1.0,Flat,SE15,1550.0
+Havering,2200,3,,Ground Flat,RM13,733.33
+Havering,1750,2,,Apartment,RM13,875.0
+Havering,2150,3,,Ground Flat,RM13,716.67
+Havering,2100,3,,Ground Flat,RM13,700.0
+Greater London. E14,1750,1,1.0,Flat,E14,1750.0
+E16 2Su,1950,1,1.0,Flat,E16,1950.0
+John Cabot House,1200,1,2.0,Flat Share,E16,1200.0
+Upper Brockley Road London SE4,2200,3,1.0,Apartment,SE4,733.33
+Canary Wharf,2450,2,2.0,Apartment,E14,1225.0
+Royal Arsenal Riverside,2050,1,1.0,Apartment,SE18,2050.0
+Limehouse,2149,2,2.0,Flat,UNKNOWN,1074.5
+Lee High Road,775,1,2.0,House Share,SE13,775.0
+36 Westferry Circus,3000,2,2.0,Flat,E14,1500.0
+Bermondsey Wall West Shad Thames SE16,4225,2,2.0,Apartment,SE16,2112.5
+Jenner Close Sidcup DA14,1750,2,1.0,Flat,DA14,875.0
+Stanstead Road,2000,2,2.0,Flat,SE23,1000.0
+Peckham Rye,2500,2,1.0,House,SE15,1250.0
+Queens Road,1450,1,1.0,Apartment,SE15,1450.0
+1 Tidal Basin Road,2500,2,2.0,Apartment,E16,1250.0
+Royal Crest Avenue,2650,2,2.0,Apartment,E16,1325.0
+Landmark Pinnacle,3683,2,2.0,Apartment,E14,1841.5
+Wesley Avenue,2100,2,1.0,Apartment,E16,1050.0
+SE15 4BY,2100,1,1.0,Apartment,SE15,2100.0
+Welling,2600,4,2.0,House,KENT,650.0
+The Silk District,3198,2,2.0,Apartment,E1,1599.0
+Brackley Road Beckenham BR3,1650,2,1.0,Flat,BR3,825.0
+Williamsburg Plaza London E14,2578,2,2.0,Flat,E14,1289.0
+Leyton,1700,2,1.0,Flat,UNKNOWN,850.0
+Priory Road,2250,2,2.0,Flat,E6,1125.0
+Hanover Avenue West Silvertown E16,1900,2,1.0,Terraced,E16,950.0
+Providence Square Tower Bridge London SE1 2EB,3500,2,2.0,Duplex,SE1,1750.0
+20 Lanterns Way,2000,1,1.0,Flat,E14,2000.0
+SE7 8PE,3200,3,3.0,Semi-Detached,SE7,1066.67
+Leytonstone,1500,1,,Apartment,UNKNOWN,1500.0
+Swanbridge Road,1999,4,1.0,Bungalow,DA7,499.75
+Barking,800,1,1.0,House Share,IG11,800.0
+Greater London. E14,1725,1,1.0,Flat,E14,1725.0
+Welling,1650,2,1.0,Semi-Detached,DA16,825.0
+DA7 4HN,1800,2,1.0,Semi-Detached,DA7,900.0
+Maple Quays SE16,2600,2,2.0,Apartment,SE16,1300.0
+Crofton Road,875,1,2.0,House Share,E13,875.0
+Landmark Pinnacle,3200,1,1.0,Flat,E14,3200.0
+E1 4BU,5500,6,2.0,House,E1,916.67
+Eaglesfield Road London SE18,1795,2,1.0,Flat,SE18,897.5
+Bethnal Green,3050,3,1.0,Maisonette,E2,1016.67
+Deauvile Close,1895,1,1.0,Flat,E14,1895.0
+Orange Grove,1600,1,1.0,Flat,E11,1600.0
+Landmark East Tower,2490,1,1.0,Flat,E14,2490.0
+Dagenham,2100,3,,Semi-Detached,RM9,700.0
+3 Merryweather Place,1750,1,1.0,Apartment,SE10,1750.0
+London E16,1733,1,1.0,Apartment,E16,1733.0
+Cable Walk London SE10,2600,2,2.0,Flat,SE10,1300.0
+Beckton,750,1,1.0,House Share,E6,750.0
+20 International Way,6800,2,3.0,Flat,UNKNOWN,3400.0
+E3 5DF,2800,3,2.0,Duplex,E3,933.33
+Blondin Way London SE16,2600,2,2.0,Flat,SE16,1300.0
+SE2 0NH,1850,3,1.0,Terraced,SE2,616.67
+Katharine Court,1850,2,2.0,Flat,E14,925.0
+Coral Apartments Salton Square E14,2297,3,1.0,Apartment,E14,765.67
+Leyton,2450,3,1.0,Unknown,E15,816.67
+Aldgate,3500,2,2.0,Flat,E1,1750.0
+Poplar,2250,1,1.0,Apartment,E14,2250.0
+Druid Street,1800,1,,Apartment,SE1,1800.0
+Nr Canary Wharf,2999,2,2.0,Flat,E14,1499.5
+1 Cephas Avenue,2100,2,1.0,Flat,UNKNOWN,1050.0
+Waterline Way Surrey Quays SE8,1800,1,1.0,Apartment,SE8,1800.0
+Woolwich,2000,1,1.0,Flat,SE18,2000.0
+Lamb Court Narrow Street E14,2197,2,2.0,Flat,E14,1098.5
+Forest Hill,2000,3,1.0,Flat,SE23,666.67
+Pepys Court 20 Love Lane,1850,2,1.0,Flat,UNKNOWN,925.0
+Barking,1800,2,,Flat,IG11,900.0
+E14 9GT,1850,1,,Flat,E14,1850.0
+Kidbrook Village,1700,1,1.0,Flat,SE3,1700.0
+Surrey Quays Road,2300,1,1.0,Apartment,SE16,2300.0
+Marsh Wall,3000,1,1.0,Unknown,E14,3000.0
+Creasey House,3467,4,1.0,Flat,UNKNOWN,866.75
+Barking IG11 0ZP,1625,2,2.0,Flat,IG11,812.5
+Breton house. St. Saviours Estate,1650,1,1.0,Apartment,SE1,1650.0
+Conington Road Lewisham SE13,1600,1,1.0,Flat,SE13,1600.0
+Stratford,2995,3,2.0,Apartment,UNKNOWN,998.33
+Stratford,3250,3,2.0,Apartment,UNKNOWN,1083.33
+7 Crews Street,2000,1,1.0,Apartment,UNKNOWN,2000.0
+Abbey Lane,1550,1,1.0,Apartment,E15,1550.0
+Aldgate,3700,2,2.0,Flat,E1,1850.0
+Stratford,2249,2,2.0,Flat,UNKNOWN,1124.5
+Royal Wharf,1998,1,1.0,Apartment,E16,1998.0
+Stable Walk,3850,2,,Apartment,E1,1925.0
+New Cross,2000,3,1.0,Maisonette,SE14,666.67
+Beckenham,1900,2,2.0,Flat,BR3,950.0
+Royal Wharf,2050,1,1.0,Apartment,E16,2050.0
+20 International Way,3200,1,1.0,Flat,UNKNOWN,3200.0
+Abbeville Apartments Barking IG11,1875,2,1.0,Apartment,IG11,937.5
+11 Makers Yard,2200,1,1.0,Apartment,E3,2200.0
+Bermondsey,1998,2,1.0,Flat,UNKNOWN,999.0
+Knox Road,3000,3,1.0,Ground Flat,E7,1000.0
+London City Island,2708,2,2.0,Apartment,E14,1354.0
+Ursula Gould Way,2250,2,1.0,Apartment,E14,1125.0
+150 High Street,2000,2,2.0,Apartment,E15,1000.0
+158 High Street,2325,2,2.0,Apartment,E15,1162.5
+Bexleyheath,3350,4,3.0,Semi-Detached,DA7,837.5
+London E14,2037,1,1.0,Flat,E14,2037.0
+Abbey Street,2100,1,1.0,Apartment,SE16,2100.0
+Nr Canary Wharf,2999,2,2.0,Flat,E14,1499.5
+Baltimore Wharf,1690,1,1.0,Apartment,E14,1690.0
+South Quay,2600,2,2.0,Flat,E14,1300.0
+Canary Wharf,2999,2,2.0,Apartment,UNKNOWN,1499.5
+Leman Street,5997,3,2.0,Apartment,E1,1999.0
+Palace View Bromley BR1,2250,3,1.0,End of Terrace,BR1,750.0
+Makers Yard,2200,1,1.0,Apartment,E3,2200.0
+Commercial Street,4350,2,2.0,Flat,E1,2175.0
+Woodstock Terrace,1650,1,1.0,Flat,E14,1650.0
+Hawstead Road,1500,1,1.0,Flat,SE6,1500.0
+Fordham Street,2250,2,2.0,Flat,E1,1125.0
+Madron Street,1750,1,1.0,Flat,SE17,1750.0
+Myers Lane,1500,1,1.0,Flat,SE14,1500.0
+Surrey Quays Road,2000,1,1.0,Apartment,SE16,2000.0
+20 International Way,2850,1,1.0,Flat,UNKNOWN,2850.0
+20 International Way,2850,1,1.0,Apartment,UNKNOWN,2850.0
+Mays Hill Road Shortlands BR2,1950,2,2.0,Flat,BR2,975.0
+Peckham,2250,2,2.0,Apartment,SE15,1125.0
+Peckham,1850,1,1.0,Apartment,SE15,1850.0
+Tanner Street London SE1,3200,2,2.0,Flat,SE1,1600.0
+Ottley Drive,1600,1,,Apartment,SE3,1600.0
+Lanterns Way,2200,1,1.0,Flat,E14,2200.0
+Booth Road,1650,1,1.0,Apartment,E16,1650.0
+Quebec Way,2500,2,2.0,Apartment,SE16,1250.0
+Bow,1600,1,,Apartment,E3,1600.0
+1 Cephas Avenue,3250,3,3.0,Flat,UNKNOWN,1083.33
+Longhill Road London SE6,2300,3,1.0,House,SE6,766.67
+Mortimer Road,2250,3,2.0,End of Terrace,E6,750.0
+Bethnal Green Road,1700,1,1.0,Apartment,UNKNOWN,1700.0
+City Island Way,2500,2,2.0,Apartment,E14,1250.0
+1 Fairmont Avenue London E14,1975,1,1.0,Apartment,E14,1975.0
+Three Waters,2197,1,1.0,Apartment,E14,2197.0
+Mile End,3700,4,1.0,Apartment,UNKNOWN,925.0
+Canary Wharf,2750,1,1.0,Apartment,E14,2750.0
+Canary Wharf,3649,2,2.0,Flat,UNKNOWN,1824.5
+Sydenham,2500,3,1.0,Semi-Detached,UNKNOWN,833.33
+East Ham,1850,2,1.0,House,E6,925.0
+Bromley Road,1575,1,1.0,Flat,SE6,1575.0
+Roman Road,2100,2,1.0,Flat,UNKNOWN,1050.0
+Canada Water,2600,2,1.0,Terraced,SE16,1300.0
+Royal Arsenal Riverside,3200,2,2.0,Apartment,SE18,1600.0
+Alie Street,2600,1,1.0,Apartment,E1,2600.0
+Marcia Road,3497,4,2.0,Detached,SE1,874.25
+Parking Space Apartment Vantage Building,95,1,1.0,Parking,UB3,95.0
+Wembley Park,2581,2,2.0,Apartment,HA9,1290.5
+The Other House,6829,1,1.0,Apartment,UNKNOWN,6829.0
+Stanhope Gardens Knightsbridge SW7,4736,1,1.0,Flat,SW7,4736.0
+Grenoble Gardens,449,1,1.0,House Share,N13,449.0
+Hornsey Park Road,499,1,1.0,House Share,N8,499.0
+Hounslow,500,1,2.0,Flat Share,TW4,500.0
+Morden,500,1,1.0,Mobile Home,SM4,500.0
+London SE18 5LL,550,1,1.0,Flat Share,SE18,550.0
+Kingston Upon Thames,550,1,1.0,House Share,UNKNOWN,550.0
+SE20 8JS,567,2,2.0,Flat,SE20,283.5
+Harrow,575,1,,Flat Share,HA1,575.0
+The Limes Avenue,575,1,2.0,House Share,N11,575.0
+Dunholme,590,1,2.0,House Share,N9,590.0
+Thornton Heath,595,1,,House Share,UNKNOWN,595.0
+Elizabeth Road,599,1,1.0,House Share,N15,599.0
+Hayes,600,1,1.0,Flat Share,UB4,600.0
+W1W 7QS,4290,1,1.0,Apartment,W1W,4290.0
+Tottenham,600,1,1.0,House Share,UNKNOWN,600.0
+NW4 2JT,600,5,1.0,Semi-Detached,NW4,120.0
+Taeping Street,600,1,,House,UNKNOWN,600.0
+Single Room In Sudbury Town,600,1,1.0,Flat,UNKNOWN,600.0
+Victoria Park E9,625,1,1.0,House Share,E9,625.0
+Wembley,625,1,1.0,House Share,HA0,625.0
+Gosterwood Street,645,1,1.0,House Share,SE8,645.0
+Blenheim Gardens,650,1,1.0,House Share,UNKNOWN,650.0
+Ealing,650,1,,House Share,W7,650.0
+N6,650,1,2.0,House Share,N6,650.0
+Whetstone,650,1,,Flat Share,N20,650.0
+Harrow,650,1,,House Share,HA1,650.0
+London SE6,650,1,1.0,House Share,SE6,650.0
+Wood Green N22,650,1,1.0,House Share,N22,650.0
+Montpelier Gardens,650,1,1.0,Unknown,UNKNOWN,650.0
+Twickenham,650,1,3.0,House Share,TW2,650.0
+Gosterwood Street,650,1,1.0,House Share,SE8,650.0
+9 Churchyard Row,2780,2,1.0,Apartment,SE11,1390.0
+The Broadway,669,1,2.0,Flat Share,N8,669.0
+Surbiton,675,1,,House Share,UNKNOWN,675.0
+Harrow,675,1,,Flat Share,HA1,675.0
+Robin Hood Way,675,1,3.0,House Share,SW15,675.0
+Carrol Close,675,1,,House,UNKNOWN,675.0
+Hounslow,675,1,,House Share,TW5,675.0
+Station Road,685,1,2.0,House Share,NW4,685.0
+Babington Road,693,5,5.0,Terraced,UNKNOWN,138.6
+Hounslow,695,1,1.0,House Share,TW3,695.0
+Greenford,695,1,4.0,House Share,UB6,695.0
+Harrow,699,1,3.0,House Share,HA3,699.0
+Candler Street,700,4,,House Share,UNKNOWN,175.0
+Tollington Way,700,1,2.0,House Share,N7,700.0
+Gardner Close,700,1,,House of Multiple Occupation,E11,700.0
+Hounslow,700,1,1.0,House Share,UNKNOWN,700.0
+Stratford,700,1,3.0,House Share,E15,700.0
+Byron Road,700,1,2.0,House Share,HA0,700.0
+Hundred Acre,700,1,1.0,Flat,NW9,700.0
+Island Gardens,700,1,1.0,Flat Share,E14,700.0
+Putney,2250,2,2.0,Flat,SW15,1125.0
+The Avenue,700,1,1.0,House Share,E4,700.0
+Croydon,700,1,1.0,House Share,CR0,700.0
+Feltham,700,1,1.0,House Share,UNKNOWN,700.0
+Risley Avenue,700,1,1.0,Flat Share,N17,700.0
+Mitcham,700,1,1.0,House Share,UNKNOWN,700.0
+Middx,700,1,,House Share,UNKNOWN,700.0
+Harrow,700,1,1.0,House Share,UNKNOWN,700.0
+Cavendish Road,710,1,2.0,Flat Share,N4,710.0
+Pigott Street,710,1,1.0,House Share,E14,710.0
+Jephson Road,720,1,1.0,House Share,E7,720.0
+Croydon,720,1,1.0,House Share,CR0,720.0
+Derby Road,720,1,1.0,House Share,EN3,720.0
+The Avenue,725,1,,House of Multiple Occupation,E4,725.0
+Hounslow,725,1,1.0,House Share,TW5,725.0
+Mitcham,725,1,3.0,House Share,CR4,725.0
+Waldeck Grove,730,1,2.0,House Share,SE27,730.0
+N1 7GN,3790,2,2.0,Apartment,N1,1895.0
+Harrow,735,1,,Flat Share,HA1,735.0
+Stepney Causeway,737,1,,Flat Share,UNKNOWN,737.0
+E3 3HS,737,1,,Flat Share,E3,737.0
+Perivale,745,1,1.0,House Share,UB6,745.0
+Elizabeth Road,749,1,1.0,House Share,N15,749.0
+Lordship Lane,749,1,2.0,House Share,N22,749.0
+Edgware,750,1,2.0,Flat Share,HA8,750.0
+Norbroke Street,750,1,2.0,House Share,W12,750.0
+Leyton,750,1,2.0,House Share,UNKNOWN,750.0
+HA9 7QW,750,1,1.0,House Share,HA9,750.0
+Northolt,750,1,5.0,House Share,UB5,750.0
+Double room to rent in shared house with bills included,750,1,1.0,House Share,UNKNOWN,750.0
+Cottage Street,750,4,1.0,House Share,UNKNOWN,187.5
+Carbery Avenue,750,1,1.0,House Share,W3,750.0
+Hayes,750,1,3.0,House Share,UB3,750.0
+Thornton Heath,750,1,1.0,House Share,CR7,750.0
+Northolt,750,1,2.0,House Share,UB5,750.0
+Forest Hill,750,1,2.0,House Share,SE23,750.0
+Highcliffe Drive,750,1,1.0,Flat Share,SW15,750.0
+Forest Gate E7,750,1,2.0,House Share,E7,750.0
+13 Russia Dock Road,750,1,,Unknown,SE16,750.0
+Croydon,750,1,1.0,Unknown,CR0,750.0
+Harrow,750,1,2.0,House Share,HA3,750.0
+Herbert Gardens,750,1,2.0,House Share,UNKNOWN,750.0
+TW10 6UB,750,1,,House of Multiple Occupation,TW10,750.0
+Pinchin Street,750,3,1.0,House Share,UNKNOWN,250.0
+Pasteur Gardens,750,1,1.0,House Share,N18,750.0
+Russia Dock Road,750,1,,House Share,SE16,750.0
+NW4 1PP,750,4,,Flat,NW4,187.5
+Geldeston Road,750,1,,House Share,E5,750.0
+Seven Sisters London N15,3300,3,2.0,Apartment,N15,1100.0
+NW4 4TR,750,7,4.0,Semi-Detached,NW4,107.14
+London N10 1AP,750,1,2.0,House Share,N10,750.0
+Greenwich,750,1,2.0,Flat Share,SE10,750.0
+Sutton,750,1,1.0,House Share,SM1,750.0
+Hospital Way,750,1,1.0,Semi-Detached,SE13,750.0
+Hendon,750,1,1.0,House Share,UNKNOWN,750.0
+Room @ Currey Road - Greenford,750,1,,House Share,UNKNOWN,750.0
+Graham Road,750,1,3.0,House Share,SW19,750.0
+E7 0EU,758,1,,House Share,E7,758.0
+Mitcham Road,760,1,2.0,Flat Share,SW17,760.0
+Gladstone Avenue,765,1,2.0,House Share,N22,765.0
+Northolt,775,1,1.0,House Share,UNKNOWN,775.0
+Edmonton,775,1,2.0,House Share,UNKNOWN,775.0
+Ealing,775,1,1.0,Flat Share,W5,775.0
+Lambeth,1950,2,1.0,Terraced,SW16,975.0
+Sidney Road,775,1,1.0,House Share,SE25,775.0
+Harrow Wealdstone,775,1,,House Share,UNKNOWN,775.0
+North Gardens,775,1,2.0,House Share,SW19,775.0
+Lawrence Close,776,1,,Flat Share,E3,776.0
+Bramcote Grove,777,1,2.0,House Share,SE16,777.0
+Ellesmere Road,780,1,3.0,House Share,W4,780.0
+E14 8HE,780,1,,Flat Share,E14,780.0
+Pigott Street,780,1,,House Share,E14,780.0
+Edgware,785,1,2.0,Flat Share,HA8,785.0
+Harrow,2200,2,2.0,Apartment,HA3,1100.0
+NW2,795,1,3.0,Flat Share,NW2,795.0
+Hounslow,795,1,3.0,House Share,TW3,795.0
+Downbarton House,795,1,1.0,Flat Share,SW9,795.0
+Montfort Place,795,1,1.0,Flat Share,SW19,795.0
+Duncombe Road,795,1,3.0,House Share,N19,795.0
+Liberty Avenue,799,1,3.0,House Share,SW19,799.0
+Ashcombe House,800,1,1.0,Flat Share,E3,800.0
+Catford Hill,800,1,1.0,House Share,SE6,800.0
+Burnt Ash Hill,800,1,1.0,House Share,SE12,800.0
+Wood Green N22,800,1,1.0,House Share,N22,800.0
+Harrow,800,1,1.0,House Share,HA3,800.0
+Southall,800,1,1.0,House Share,UNKNOWN,800.0
+Lea Bridge Road,800,1,2.0,House Share,E10,800.0
+Mitcham,800,1,5.0,Flat Share,CR4,800.0
+Brixton,800,1,1.0,House Share,UNKNOWN,800.0
+Stanhope Gardens,800,1,2.0,Unknown,N4,800.0
+Beckenham,800,1,1.0,House Share,BR3,800.0
+Cheltenham Road,800,1,2.0,House Share,SE15,800.0
+Carlton Terrace,800,1,2.0,House Share,SE26,800.0
+Claremont Road,800,1,1.0,House Share,NW2,800.0
+Harrow,800,2,1.0,Flat,HA2,400.0
+Morden,800,1,1.0,House Share,SM4,800.0
+London SE6,800,1,1.0,House Share,SE6,800.0
+Longland Court,800,1,1.0,Flat Share,SE1,800.0
+Gap Road,800,1,1.0,House Share,SW19,800.0
+Putney,7500,5,4.0,Detached,SW15,1500.0
+Clarendon Road,800,1,2.0,House Share,CR0,800.0
+Hanbury Street,800,1,,Flat Share,E1,800.0
+Croydon,800,1,1.0,House Share,UNKNOWN,800.0
+London N22,800,1,2.0,House Share,N22,800.0
+Northolt,800,1,1.0,Semi-Detached,UNKNOWN,800.0
+New Malden,800,1,2.0,House Share,KT3,800.0
+The Mall,800,1,,House,UNKNOWN,800.0
+Tanfield Avenue,800,1,1.0,Flat Share,NW2,800.0
+Green Lanes,800,1,,House of Multiple Occupation,N13,800.0
+Morden,800,1,1.0,Flat Share,SM4,800.0
+Streatham High Road,800,1,1.0,House Share,UNKNOWN,800.0
+SE13,800,1,4.0,House Share,SE13,800.0
+Edgware,800,1,1.0,House Share,HA8,800.0
+Wembley,800,1,,House Share,HA9,800.0
+Southall,800,1,1.0,House Share,UNKNOWN,800.0
+Near Acre,800,2,,Terraced,NW9,400.0
+Wapping,800,1,1.0,Flat Share,E1W,800.0
+Hounslow,800,1,3.0,House Share,TW3,800.0
+Virtual Viewings Only- Fernhill Street,801,1,,House,UNKNOWN,801.0
+Oxford Road,801,1,2.0,House Share,NW6,801.0
+Virtual Viewings Only-  Street,801,1,,House,UNKNOWN,801.0
+Scales Road,808,1,,House,UNKNOWN,808.0
+EDWY HSE KINGSMEAD EST,820,1,,House,UNKNOWN,820.0
+E14 0HZ,823,1,,Flat Share,E14,823.0
+Mitcham,825,1,3.0,House Share,CR4,825.0
+ALL BILLS INCLUDED,825,1,2.0,House Share,UNKNOWN,825.0
+Palmers Green,825,1,1.0,House Share,UNKNOWN,825.0
+E14 9NW – 2 Bedrooms Flat,3003,2,2.0,Flat,E14,1501.5
+Edgware,825,1,1.0,House Share,HA8,825.0
+Croydon,825,1,2.0,House Share,CR0,825.0
+Scala Street,825,1,1.0,House of Multiple Occupation,W1T,825.0
+Pattina Walk,825,1,1.0,House of Multiple Occupation,SE16,825.0
+Palmers Green,825,1,3.0,Flat,UNKNOWN,825.0
+Drayton Park,830,1,1.0,Flat Share,N5,830.0
+Taeping Street,830,1,,House,UNKNOWN,830.0
+Bunning Way,830,1,,House,UNKNOWN,830.0
+Lewisham,830,1,2.0,House Share,SE13,830.0
+Acton,840,1,,House Share,UNKNOWN,840.0
+Howard Road,845,1,6.0,House Share,NW2,845.0
+Palmers Green,845,1,3.0,House Share,UNKNOWN,845.0
+Fishermans Drive,845,1,1.0,Unknown,SE16,845.0
+Golders Green Road,845,1,2.0,Flat Share,NW11,845.0
+Kingston Upon Thames,846,1,1.0,House Share,KT2,846.0
+Hayes,1500,1,1.0,Apartment,UB3,1500.0
+Vauxhall / Kennington,849,1,1.0,Flat Share,SE11,849.0
+Lordship Lane,849,1,2.0,House Share,N22,849.0
+Stepney Causeway,849,1,,Flat Share,E1,849.0
+St. Kilda Road,850,1,2.0,House Share,W13,850.0
+Ruislip,850,1,1.0,House Share,HA4,850.0
+Croydon,850,1,3.0,Terraced,CR0,850.0
+Clarendon Road,850,1,2.0,House Share,CR0,850.0
+Chingford,850,1,1.0,House Share,UNKNOWN,850.0
+Glasford Street,850,1,2.0,House Share,SW17,850.0
+Carshalton,850,1,2.0,House Share,SM5,850.0
+Waterfall Road,850,1,1.0,Apartment,N11,850.0
+Fishponds Road,850,1,2.0,House Share,SW17,850.0
+Beaford Grove,850,1,1.0,House Share,UNKNOWN,850.0
+Lewisham,850,1,2.0,House Share,SE13,850.0
+Victor Road,850,1,2.0,House of Multiple Occupation,NW10,850.0
+Crowder Street,850,4,1.0,House Share,UNKNOWN,212.5
+Heart of Hale,2500,2,2.0,Apartment,N17,1250.0
+Nelson Road,850,1,,House Share,E4,850.0
+KT1,850,1,1.0,Flat Share,KT1,850.0
+Wembley,850,1,,House Share,HA9,850.0
+Wine Close,850,4,,End of Terrace,E1W,212.5
+NW4 4TR,850,7,4.0,Semi-Detached,NW4,121.43
+Mellish Street,850,5,,Unknown,E14,170.0
+West Lodge Avenue,850,1,1.0,House Share,UNKNOWN,850.0
+Fishponds Road,850,1,2.0,House Share,SW17,850.0
+Candy Street,850,1,,House,UNKNOWN,850.0
+Harrowdene Road,850,1,1.0,House Share,HA0,850.0
+Gosterwood Street,850,1,,House Share,SE8,850.0
+Double Room Church Street,850,1,1.0,House Share,UNKNOWN,850.0
+Campbell Road,850,1,,Flat Share,E3,850.0
+Fishermans Drive,850,1,1.0,Unknown,SE16,850.0
+College Park Close,850,1,1.0,House Share,SE13,850.0
+Sidney Street,850,1,1.0,House Share,E1,850.0
+Campbell Road,850,1,,Flat Share,E3,850.0
+Carshalton,850,1,2.0,House Share,SM5,850.0
+Marylebone,19933,4,4.0,Terraced,W1H,4983.25
+Arbus Crescent,850,1,4.0,House Share,HA2,850.0
+West Wimbledon,850,1,1.0,Flat Share,SW20,850.0
+High Street South,850,1,2.0,House Share,E6,850.0
+Devonport Road,850,1,1.0,House Share,W12,850.0
+Parkhurst Road,850,1,1.0,House Share,UNKNOWN,850.0
+Teddington,850,1,4.0,House Share,TW11,850.0
+Isambard Place,850,1,4.0,House Share,SE16,850.0
+Barnet,850,1,1.0,House Share,UNKNOWN,850.0
+Greenwich,850,1,2.0,Flat Share,SE10,850.0
+Hounslow,850,1,1.0,Flat Share,TW3,850.0
+Mitcham,850,1,3.0,House Share,CR4,850.0
+Sixth Avenue,850,1,1.0,Flat Share,E12,850.0
+Colindale,850,1,1.0,House Share,NW9,850.0
+Pinchin Street,850,3,1.0,House Share,UNKNOWN,283.33
+Edmonton,850,1,2.0,House Share,UNKNOWN,850.0
+(First Floor Back Room) 118 Robinson Road,850,1,1.0,House Share,UNKNOWN,850.0
+Wapping E1W,850,1,2.0,House Share,E1W,850.0
+Dean Road,855,1,2.0,House Share,NW2,855.0
+Fountain Road,860,1,1.0,House Share,SW17,860.0
+Scala Street,865,1,1.0,House of Multiple Occupation,W1T,865.0
+14 St. George Wharf,3100,2,2.0,Apartment,SW8,1550.0
+Morden,870,1,1.0,House Share,SM4,870.0
+Harrow,875,1,1.0,House Share,UNKNOWN,875.0
+St Katherines Way,875,1,1.0,Flat Share,E1W,875.0
+Queensberry Place,875,1,2.0,Flat Share,E12,875.0
+Northolt,875,1,6.0,House Share,UB5,875.0
+E14 7RA,875,1,1.0,House Share,E14,875.0
+Hayes,875,1,1.0,House Share,UB3,875.0
+SW16 5NP,875,1,1.0,Flat Share,SW16,875.0
+Maida Vale,875,1,2.0,Flat Share,W9,875.0
+Edgware,875,1,1.0,House Share,HA8,875.0
+Harrow,875,1,2.0,House Share,HA2,875.0
+Scales Road London,876,1,,House,UNKNOWN,876.0
+Lnyton Road,877,1,2.0,House Share,SE1,877.0
+Fountain Place,877,1,2.0,House Share,SW9,877.0
+Harrow,890,1,6.0,House Share,HA2,890.0
+Sedona House,3465,3,2.0,Apartment,UNKNOWN,1155.0
+Leigham Vale Streatham,890,1,2.0,House Share,SW16,890.0
+Isleworth,890,1,6.0,House Share,TW7,890.0
+E14 8HE,893,1,,Flat Share,E14,893.0
+Coleridge Road,895,1,1.0,House Share,N4,895.0
+Hounslow,895,1,1.0,House of Multiple Occupation,TW3,895.0
+Finsbury Park,895,1,1.0,Terraced,N4,895.0
+Morden,895,1,2.0,House Share,SM4,895.0
+Peckham,899,1,3.0,Flat Share,SE15,899.0
+Grange Park Road,900,1,,House of Multiple Occupation,E10,900.0
+Peckham Park Rd,900,1,2.0,House Share,SE15,900.0
+Hounslow,900,1,1.0,House Share,TW4,900.0
+10 Hospital Way,900,1,1.0,Semi-Detached,SE13,900.0
+SE13 6UF,900,1,1.0,Semi-Detached,SE13,900.0
+176 Brixton Hill,900,2,1.0,Flat Share,SW2,450.0
+Archway,900,1,1.0,Flat Share,N19,900.0
+Harrow Wealdstone,900,1,,House Share,UNKNOWN,900.0
+219 Baker Street,10375,4,1.0,Apartment,NW1,2593.75
+Double Room In Sudbury Town,900,1,1.0,Flat,UNKNOWN,900.0
+Sutton,900,1,1.0,House Share,SM1,900.0
+Stratford,900,1,1.0,Flat Share,E15,900.0
+Church Road,900,1,2.0,Flat Share,NW10,900.0
+Hounslow,900,1,1.0,House Share,TW5,900.0
+Wanstead,900,1,1.0,House Share,UNKNOWN,900.0
+Foxborough Gardens,900,1,,Flat Share,SE4,900.0
+West Lodge Avenue,900,1,1.0,House Share,UNKNOWN,900.0
+Green Lanes,900,1,,House of Multiple Occupation,N4,900.0
+Beaford Grove,900,1,1.0,House Share,UNKNOWN,900.0
+Shoreditch,900,1,1.0,House Share,EC1V,900.0
+Harford Mews,900,1,3.0,House Share,N19,900.0
+Park Road,900,1,2.0,House Share,SE25,900.0
+Greenford,900,1,1.0,House Share,UNKNOWN,900.0
+London SE8,900,1,2.0,Flat Share,SE8,900.0
+London SE11,900,1,,House Share,SE11,900.0
+Church Road,900,1,1.0,House Share,E10,900.0
+12 Hospital Way,900,6,6.0,Semi-Detached,SE13,150.0
+Walthamstow E17,900,1,2.0,House Share,E17,900.0
+Hounslow,900,1,1.0,House Share,TW3,900.0
+E14,900,1,2.0,House Share,E14,900.0
+Lewisham,900,1,1.0,Semi-Detached,SE13,900.0
+DOUBLE ROOM near Preston Road,900,1,1.0,Unknown,UNKNOWN,900.0
+Edmonton,900,1,,House Share,UNKNOWN,900.0
+Monkleigh Road,900,1,2.0,House Share,SM4,900.0
+Greenford,900,1,1.0,House Share,UNKNOWN,900.0
+Russia Dock Road,900,5,3.0,Unknown,SE16,180.0
+Avalon Road,900,1,1.0,House Share,W13,900.0
+Great Cambridge Road,900,1,4.0,House Share,N18,900.0
+Rose Bates Drive,900,1,1.0,House Share,NW9,900.0
+Croydon,900,1,1.0,House Share,CR0,900.0
+South Kensington,6478,2,2.0,Apartment,SW7,3239.0
+SW5,1100,1,2.0,House Share,SW5,1100.0
+Prince Of Wales Terrace,13867,2,2.0,Flat,W8,6933.5
+Gloucester Road,1387,1,1.0,Detached,UNKNOWN,1387.0
+Gloucester Road,1430,1,1.0,Detached,UNKNOWN,1430.0
+South Kensington,3250,1,1.0,Flat,SW7,3250.0
+West Cromwell Road,1516,1,,House,UNKNOWN,1516.0
+Penywern Road,1560,1,,House,UNKNOWN,1560.0
+West Cromwell Road,1560,1,,House,UNKNOWN,1560.0
+SW7 4XF,4250,1,1.0,Apartment,SW7,4250.0
+Palace Gate Kensington Kensington London,1582,1,1.0,Flat,UNKNOWN,1582.0
+Earls Court,1582,1,1.0,Flat,SW5,1582.0
+Penywern Road,1595,1,1.0,Block of Apartments,UNKNOWN,1595.0
+Gloucester Road,1600,1,1.0,Flat,UNKNOWN,1600.0
+West Cromwell Road,1625,1,,House,UNKNOWN,1625.0
+Earls Court,1625,1,1.0,Apartment,SW5,1625.0
+Trevor Square,11917,2,2.0,Apartment,SW7,5958.5
+West Cromwell Road,1668,1,,House,UNKNOWN,1668.0
+Holland Park,1673,1,1.0,Flat,UNKNOWN,1673.0
+Penywern Road,1712,1,,House,UNKNOWN,1712.0
+Knightsbridge SW7,10833,4,3.0,Terraced,SW7,2708.25
+West Cromwell Road,1712,1,,House,UNKNOWN,1712.0
+South Kensington,1712,1,1.0,Flat,UNKNOWN,1712.0
+Kensington,1712,1,1.0,Flat,SW5,1712.0
+Philbeach Gardens,1729,1,,Apartment,UNKNOWN,1729.0
+Elsham Road,1730,1,1.0,Flat,W14,1730.0
+West Cromwell Road,1733,1,,House,UNKNOWN,1733.0
+Earls Court Road,1733,1,1.0,Unknown,SW5,1733.0
+Earls Court,1746,1,1.0,Flat,UNKNOWN,1746.0
+Kensington,1746,1,1.0,Flat,UNKNOWN,1746.0
+Upper Addison Gardens,1750,1,1.0,Apartment,UNKNOWN,1750.0
+Holland Park,1798,1,1.0,Flat,UNKNOWN,1798.0
+Kensington,1798,1,1.0,Flat,W14,1798.0
+Kensington W8,8017,3,2.0,Apartment,W8,2672.33
+Earls Court,1799,1,1.0,Flat,SW5,1799.0
+Penywern Road,1820,1,,House,UNKNOWN,1820.0
+South Kensington,1820,1,1.0,Flat,SW7,1820.0
+High Street Kensington,1820,1,1.0,Flat,W8,1820.0
+South Kensington,1842,1,1.0,Flat,SW7,1842.0
+Penywern Road,1863,1,,House,UNKNOWN,1863.0
+Stanhope Gardens Knightsbridge SW7,5521,2,2.0,Flat,SW7,2760.5
+South Kensington,1863,1,1.0,Flat,SW7,1863.0
+Kensington,1900,1,1.0,Flat,W8,1900.0
+Earls Court,1950,1,1.0,Flat,SW5,1950.0
+Earls Court,1950,1,1.0,Flat,SW5,1950.0
+South Kensington,1950,1,1.0,Flat,UNKNOWN,1950.0
+Earls Court,1950,1,1.0,Flat,UNKNOWN,1950.0
+Cromwell Road,1950,1,1.0,Apartment,UNKNOWN,1950.0
+Cromwell Road Earls Court SW5,1950,1,1.0,Flat,SW5,1950.0
+Cromwell Road,1950,1,1.0,Apartment,SW5,1950.0
+Earls Court,1950,1,1.0,Flat,SW5,1950.0
+Earls Court,1950,1,1.0,Flat,SW5,1950.0
+Old Brompton Road Earls Court SW5,1950,1,1.0,Flat,SW5,1950.0
+W8 6EF,4030,2,1.0,Apartment,W8,2015.0
+Earls Court,1950,1,1.0,Flat,SW5,1950.0
+Earls Court,1950,1,1.0,Flat,SW5,1950.0
+Holland Road,1993,1,1.0,Apartment,W14,1993.0
+Earl`s Court,1993,1,1.0,Apartment,SW5,1993.0
+West Kensington,1993,1,1.0,Flat,UNKNOWN,1993.0
+Beckford Close,1993,1,1.0,Flat,W14,1993.0
+Cromwell Road,1993,1,1.0,Apartment,SW5,1993.0
+Kensington,1994,1,1.0,Flat,W8,1994.0
+216 Old Brompton Road,1995,1,1.0,Flat,SW5,1995.0
+Cromwell Road,1998,1,1.0,Flat,SW5,1998.0
+Chelsea,1998,1,,Apartment,SW5,1998.0
+Kensington,1998,1,1.0,Apartment,UNKNOWN,1998.0
+Vicarage Gate,1998,1,1.0,Apartment,W8,1998.0
+South Kensington,2000,1,1.0,Apartment,UNKNOWN,2000.0
+Hammersmith,2000,2,1.0,Flat,W14,1000.0
+South Kensington,2000,1,1.0,Apartment,UNKNOWN,2000.0
+Brompton Road Knightsbridge SW3,9317,2,2.0,Flat,SW3,4658.5
+Earls Court,2000,1,1.0,Flat,SW5,2000.0
+Earls Court,2002,1,1.0,Apartment,SW5,2002.0
+Earls Court,2058,1,1.0,Flat,UNKNOWN,2058.0
+Kensington Church Street,2058,2,1.0,Flat,W8,1029.0
+High Street Kensington,2059,1,1.0,Flat,W8,2059.0
+Earls Court,2059,1,1.0,Flat,SW5,2059.0
+South Kensington,2059,1,1.0,Flat,SW7,2059.0
+Earls Court,2059,2,1.0,Flat,SW5,1029.5
+Kensington Church Street,2080,1,1.0,Apartment,W8,2080.0
+Elsham Road,2097,2,1.0,Flat,W14,1048.5
+Warwick Road,2100,2,1.0,Flat,W14,1050.0
+Kensington,2100,1,1.0,Flat,W8,2100.0
+Airlie Gardens,2100,1,1.0,Flat,W8,2100.0
+Observatory Gardens,9945,3,3.0,Flat,W8,3315.0
+South Kensington,2102,1,1.0,Flat,SW7,2102.0
+Penywern Road,2123,1,,House,UNKNOWN,2123.0
+Earls Court,2145,1,1.0,Apartment,SW5,2145.0
+Kensignton,2145,1,1.0,Flat,UNKNOWN,2145.0
+Holland Road,2145,1,,Apartment,UNKNOWN,2145.0
+South Kensington,2145,1,1.0,Flat,UNKNOWN,2145.0
+Earls Court,2145,1,1.0,Apartment,UNKNOWN,2145.0
+Harrington Gardens,2145,1,1.0,Flat,UNKNOWN,2145.0
+Campden Hill Gardens,2145,1,1.0,Apartment,W8,2145.0
+Old Brompton Road,2150,1,1.0,Flat,SW5,2150.0
+South Kensington,2167,1,1.0,Flat,UNKNOWN,2167.0
+Earls Court,2167,1,1.0,Flat,SW5,2167.0
+Earls Court,2197,1,1.0,Flat,SW5,2197.0
+Earls Court,2197,1,1.0,Flat,UNKNOWN,2197.0
+Earls Court,2197,1,1.0,Flat,SW5,2197.0
+Earls Court,3965,2,2.0,Flat,SW5,1982.5
+Kensington,2200,1,1.0,Flat,W8,2200.0
+Earls Court,2210,1,1.0,Flat,UNKNOWN,2210.0
+Earls Court,2249,1,1.0,Apartment,UNKNOWN,2249.0
+SW5 9EB – 2 Bedrooms Flat,2249,2,1.0,Flat,SW5,1124.5
+Nevern Place London SW5,2250,1,1.0,Apartment,SW5,2250.0
+Lower Addison Gardens,2250,1,1.0,Flat,W14,2250.0
+Kensington,2250,1,1.0,Flat,W14,2250.0
+Elsham Road,2250,1,1.0,Flat,W14,2250.0
+Russell Gardens,2253,3,,Flat,W14,751.0
+Kensington High Street,2253,1,1.0,Apartment,W14,2253.0
+Olympia,2275,2,1.0,Flat,W14,1137.5
+West Cromwell Road,2275,1,,House,UNKNOWN,2275.0
+Earls Court,2275,1,1.0,Flat,SW5,2275.0
+West Kensington,2275,2,1.0,Flat,UNKNOWN,1137.5
+Earls Court,2275,1,1.0,Flat,SW5,2275.0
+Bladon Lodge,2275,1,1.0,Flat,SW5,2275.0
+Penywern Road,2275,1,,House,UNKNOWN,2275.0
+Barkston Gardens,2275,1,1.0,Apartment,SW5,2275.0
+Penywern Road,2275,1,1.0,Apartment,UNKNOWN,2275.0
+South Kensington,2275,1,1.0,Flat,SW7,2275.0
+HOLLAND ROAD,2297,2,1.0,Flat,W14,1148.5
+Holland Road,2297,1,1.0,Apartment,W14,2297.0
+Holland Park,2319,2,1.0,Flat,W14,1159.5
+Earls Court,2340,2,1.0,Apartment,SW5,1170.0
+Harrington Gardens,2349,1,1.0,Flat,SW7,2349.0
+Holland Street,2362,1,1.0,Apartment,W8,2362.0
+South Kensington,2383,1,1.0,Apartment,SW7,2383.0
+South Kensington,2383,1,1.0,Apartment,SW7,2383.0
+HOLLAND Road,2383,2,,Apartment,UNKNOWN,1191.5
+High Street Kensington,2383,1,1.0,Flat,W14,2383.0
+London W14,2383,1,1.0,Flat,W14,2383.0
+Holland Road,2383,1,1.0,Flat,UNKNOWN,2383.0
+Holland Park,2383,1,1.0,Flat,UNKNOWN,2383.0
+Holland Park,2383,1,1.0,Flat,UNKNOWN,2383.0
+Holland Road,2383,1,1.0,Apartment,W14,2383.0
+Earls Court,2384,1,1.0,Flat,SW5,2384.0
+South Kensington,2384,1,1.0,Flat,SW5,2384.0
+Holland Road,2390,1,1.0,Flat,W14,2390.0
+Kensington Mall,2400,2,1.0,Apartment,W8,1200.0
+Eardley Crescent,2470,1,1.0,Flat,SW5,2470.0
+Earls Court,2470,1,1.0,Flat,UNKNOWN,2470.0
+Kensington,2470,1,1.0,Apartment,SW5,2470.0
+Eardley Crescent,2470,1,1.0,Flat,SW5,2470.0
+Ashburn Gardens,2492,1,1.0,Apartment,UNKNOWN,2492.0
+South Kensington,2492,1,1.0,Flat,SW7,2492.0
+Courtfield Road,2492,1,,Flat,SW7,2492.0
+South Kensington SW7,2492,1,1.0,Flat,SW7,2492.0
+South Kensington,2492,1,1.0,Flat,SW5,2492.0
+South Kensington,2492,1,1.0,Flat,SW7,2492.0
+South Kensington,2492,1,1.0,Flat,SW7,2492.0
+Earls Court,2492,1,1.0,Flat,SW5,2492.0
+Philbeach Gardens London SW5,3500,3,2.0,Apartment,SW5,1166.67
+Longridge Road,2496,1,1.0,Apartment,SW5,2496.0
+Earls Court,2496,1,2.0,Flat,UNKNOWN,2496.0
+Holland Park,2499,2,1.0,Flat,UNKNOWN,1249.5
+Earls Court,2500,1,1.0,Flat,SW5,2500.0
+Kensington & Chelsea Borough,2500,2,1.0,Flat,SW5,1250.0
+Kensington,2500,1,1.0,Apartment,UNKNOWN,2500.0
+Elsham Road,2500,2,1.0,Flat,W14,1250.0
+Elsham Road,2500,2,1.0,Apartment,W14,1250.0
+West Kensington,2500,2,1.0,Flat,UNKNOWN,1250.0
+Holland Park,2500,2,1.0,Flat,UNKNOWN,1250.0
+South Kensington,2500,1,1.0,Flat,SW7,2500.0
+Elsham Road,2500,2,,Apartment,UNKNOWN,1250.0
+Airlie Gardens London W8,2578,1,1.0,Flat,W8,2578.0
+South Kensington,2578,1,1.0,Flat,UNKNOWN,2578.0
+SW7 1NH,3720,1,1.0,Apartment,SW7,3720.0
+London SW5,2578,1,1.0,Flat,SW5,2578.0
+Cornwall Gardens,2578,1,1.0,Apartment,SW7,2578.0
+South Kensington,2579,1,1.0,Flat,SW5,2579.0
+South Kensington,2600,1,1.0,Flat,SW5,2600.0
+Elsham Road,2600,2,1.0,Apartment,W14,1300.0
+Coleherne Road,2600,1,1.0,Flat,SW10,2600.0
+Pembroke Road,2600,1,1.0,Flat,W8,2600.0
+Pembroke Road,2600,1,1.0,Flat,W8,2600.0
+Kensington,2600,1,1.0,Flat,W8,2600.0
+Ashburn Gardens,2600,1,1.0,Apartment,UNKNOWN,2600.0
+South Kensington,2600,2,2.0,Flat,SW7,1300.0
+Pembroke Road London W8,2600,1,1.0,Flat,W8,2600.0
+South Kensington,2600,1,1.0,Flat,SW7,2600.0
+Kensington,2600,2,1.0,Flat,UNKNOWN,1300.0
+South Kensington SW5,2600,1,1.0,Apartment,SW5,2600.0
+Elsham Road,2600,2,1.0,Apartment,W14,1300.0
+Kempsford Gardens,2600,1,1.0,Flat,SW5,2600.0
+Kensington,2600,1,1.0,Apartment,UNKNOWN,2600.0
+South Kensington,2600,1,1.0,Flat,UNKNOWN,2600.0
+Holland Park,2600,2,1.0,Flat,UNKNOWN,1300.0
+Ennismore Gardens Knightsbridge SW7,5590,3,3.0,Duplex,SW7,1863.33
+Kensington,2600,2,2.0,Apartment,UNKNOWN,1300.0
+South Kensington,2600,1,1.0,Flat,SW7,2600.0
+Gloucester Road,2600,1,,Flat,SW7,2600.0
+Gloucester Walk,2600,2,1.0,Apartment,W8,1300.0
+South Kensington,2650,2,1.0,Flat,SW7,1325.0
+South Kensington,2665,1,1.0,Flat,SW7,2665.0
+SW5 9QQ,2670,1,1.0,Apartment,SW5,2670.0
+Holland Park,2700,2,2.0,Flat,UNKNOWN,1350.0
+Elsham Road London W14,2700,2,2.0,Apartment,W14,1350.0
+Earls Court,2700,2,1.0,Flat,SW5,1350.0
+Holland Park,2700,2,2.0,Flat,UNKNOWN,1350.0
+Russell Road,2700,2,2.0,Flat,UNKNOWN,1350.0
+Hornton Street,2700,2,1.0,Apartment,W8,1350.0
+Elsham Road,2700,2,1.0,Apartment,W14,1350.0
+Elsham Road,2700,2,2.0,Flat,UNKNOWN,1350.0
+West Kensington,2700,2,2.0,Flat,UNKNOWN,1350.0
+Earls Court,2700,2,1.0,Flat,SW5,1350.0
+South Kensington,2708,1,1.0,Apartment,SW7,2708.0
+Kempsford Gardens,2708,2,1.0,Apartment,SW5,1354.0
+2-4 Hyde Park Gate South Kensington SW7,10400,1,1.0,Flat,SW7,10400.0
+Earls Court,2708,1,1.0,Flat,UNKNOWN,2708.0
+Kensington Court Mews,2708,1,1.0,Maisonette,W8,2708.0
+South Kensington,2708,1,1.0,Flat,SW7,2708.0
+Kensington,2708,1,1.0,Flat,W8,2708.0
+Kensington,2709,2,2.0,Flat,W14,1354.5
+South Kensington,2709,1,1.0,Flat,SW7,2709.0
+Kensington,2709,1,1.0,Flat,W8,2709.0
+Notting Hill,2730,1,1.0,Apartment,W2,2730.0
+Campden Hill Gardens,2730,2,1.0,Flat,W8,1365.0
+Bramham Gardens,2747,2,1.0,Apartment,SW5,1373.5
+Campden Hill,2747,1,1.0,Terraced,W8,2747.0
+Kensington W14,2747,1,1.0,Apartment,W14,2747.0
+Kensington,2747,1,1.0,Flat,UNKNOWN,2747.0
+70 Russell Road,2750,2,2.0,Apartment,W14,1375.0
+Lexham Gardens W8 6JQ,2750,1,1.0,Flat,W8,2750.0
+Oakwood Court London W14,2750,1,1.0,Apartment,W14,2750.0
+Kensington High Street,2750,1,1.0,Apartment,W8,2750.0
+Oakwood Court,2750,1,1.0,Flat,W14,2750.0
+Elsham Road,2752,2,,Apartment,UNKNOWN,1376.0
+Kensington,2752,1,1.0,Flat,W8,2752.0
+Kensington,2795,1,1.0,Apartment,W14,2795.0
+Warwick Road,2795,2,2.0,Apartment,W14,1397.5
+Kensington,2800,2,1.0,Flat,W14,1400.0
+South Kensington,2817,2,1.0,Flat,UNKNOWN,1408.5
+Finborough Road,2817,2,1.0,Apartment,SW10,1408.5
+Kensington SW5,2817,1,1.0,Flat,SW5,2817.0
+Oakwood Court London W14,2817,1,1.0,Flat,W14,2817.0
+Coleherne Road London SW10,2817,2,1.0,Flat,SW10,1408.5
+High Street Kensington,2817,1,1.0,Flat,W8,2817.0
+Kensington,2817,1,1.0,Flat,UNKNOWN,2817.0
+Kensington,2817,1,1.0,Flat,W8,2817.0
+Chelsea,2817,2,2.0,Apartment,SW10,1408.5
+Earls Court,2817,2,1.0,House,SW5,1408.5
+Kensington Green,2817,1,1.0,Apartment,W8,2817.0
+South Kensington,2817,1,1.0,Flat,UNKNOWN,2817.0
+Kensington,2817,1,1.0,Apartment,W8,2817.0
+Point west,2817,2,1.0,Unknown,SW7,1408.5
+Kensington,2817,2,2.0,Flat,W14,1408.5
+Pembroke Road,2817,2,1.0,Flat,W8,1408.5
+Earls Court,2817,2,1.0,Apartment,SW5,1408.5
+Kensington,2817,2,1.0,Maisonette,W14,1408.5
+South Kensington,2817,1,1.0,Flat,SW7,2817.0
+London W8,2817,2,1.0,Apartment,W8,1408.5
+Point West,2817,2,1.0,Apartment,SW7,1408.5
+Earls Court,2817,2,2.0,Flat,SW5,1408.5
+Kensington,2817,1,1.0,Flat,W8,2817.0
+Holland Park,2817,2,2.0,Flat,W14,1408.5
+South Kensington,2817,1,1.0,Flat,SW5,2817.0
+Hamilton Court,2850,2,1.0,Flat,SW5,1425.0
+West Cromwell Road,2860,2,1.0,Flat,SW5,1430.0
+South Kensington,2860,2,1.0,Flat,SW5,1430.0
+Hogarth Road,2875,2,1.0,Flat,SW5,1437.5
+South Kensington,2882,1,1.0,Flat,SW7,2882.0
+Princes Gate,2882,1,1.0,Apartment,UNKNOWN,2882.0
+Heating & Hot Water Included,2900,1,1.0,Flat,W8,2900.0
+Kensington,2900,2,2.0,Unknown,UNKNOWN,1450.0
+Kensington,2900,2,2.0,Apartment,UNKNOWN,1450.0
+Kensington,2900,2,1.0,Apartment,W8,1450.0
+Kensington,2925,2,1.0,Apartment,W14,1462.5
+Queen's Gate,2925,1,1.0,Apartment,SW7,2925.0
+Earls Court,2925,2,2.0,Flat,UNKNOWN,1462.5
+South Kensington,2925,2,1.0,Flat,UNKNOWN,1462.5
+Stanhope Gardens,2925,2,1.0,Apartment,SW7,1462.5
+Lexham Gardens,2925,1,2.0,Apartment,W8,2925.0
+Kenway Road,2925,2,1.0,Apartment,SW5,1462.5
+Earl's Court,2925,2,2.0,Flat,UNKNOWN,1462.5
+Kensington,2925,2,2.0,Flat,SW5,1462.5
+South Kensington,2925,2,1.0,Flat,SW7,1462.5
+Knightsbridge SW3,2925,1,1.0,Flat,SW3,2925.0
+Elsham Road London W14,2925,2,2.0,Flat,W14,1462.5
+Trinity House 377 Kensington High Street Kensington W14,2925,1,1.0,Ground Flat,W14,2925.0
+Earl's Court Square,2925,2,2.0,Apartment,SW5,1462.5
+Palace Gate London W8,2925,1,1.0,Flat,W8,2925.0
+Earls Court,2925,2,2.0,Apartment,SW5,1462.5
+Earls Court,2925,2,2.0,Flat,SW5,1462.5
+Kensington,2925,2,2.0,Flat,W8,1462.5
+Campden Hill Road,2947,1,1.0,Apartment,W8,2947.0
+Earls Court,2947,2,2.0,Flat,UNKNOWN,1473.5
+Palace Gardens Terrace,2947,1,1.0,Apartment,W8,2947.0
+Cheval Place,2950,1,1.0,Apartment,SW7,2950.0
+Kensington,2968,1,1.0,Flat,W8,2968.0
+Kensington,2969,2,1.0,Flat,W14,1484.5
+Courtfield Gardens,2990,2,,Flat,SW5,1495.0
+GLOUCESTER ROAD,2990,2,1.0,Flat,SW7,1495.0
+Holland Road,2990,2,,Apartment,UNKNOWN,1495.0
+Pater Street,2990,2,,Flat,W8,1495.0
+Old Brompton Road,2990,1,,Flat,SW5,2990.0
+Kensington,2990,2,2.0,Flat,W14,1495.0
+Earls Court,2990,1,1.0,Terraced,SW10,2990.0
+Kensington,2999,2,1.0,Apartment,W8,1499.5
+Earls Court,2999,2,1.0,Flat,UNKNOWN,1499.5
+Chelsea,2999,2,1.0,Flat,SW5,1499.5
+Old Brompton Road,2999,2,1.0,Apartment,SW7,1499.5
+Earls Court,2999,2,1.0,Flat,UNKNOWN,1499.5
+Holland Road,3000,2,2.0,Flat,UNKNOWN,1500.0
+South Kensington,3000,2,1.0,Flat,SW7,1500.0
+Warwick Gaedens,3000,3,1.0,Apartment,W14,1000.0
+Longridge Road,3000,3,2.0,Flat,SW5,1000.0
+Beckford Close,3000,2,2.0,Flat,W14,1500.0
+Collingham Road,3000,1,,Flat,SW5,3000.0
+Kensington Church Street,3000,2,1.0,Apartment,W8,1500.0
+Warwick Gardens London W14,3000,2,1.0,Apartment,W14,1500.0
+5 Queensberry Place,3012,1,1.0,Flat,UNKNOWN,3012.0
+Kensington,3012,2,1.0,Flat,W8,1506.0
+Earls Court,3012,2,1.0,Apartment,SW5,1506.0
+Kensington,3012,1,1.0,Apartment,UNKNOWN,3012.0
+South Kensington,3012,1,1.0,Flat,SW7,3012.0
+Sovereign Court,3012,1,1.0,Flat,W8,3012.0
+Earls Court,3012,2,1.0,Flat,SW5,1506.0
+Earls Court,3012,2,2.0,Flat,SW5,1506.0
+Kensington High Street London W14,3012,1,1.0,Apartment,W14,3012.0
+Kensington High Street London W14,3012,1,1.0,Flat,W14,3012.0
+Radnor Terrace,3012,1,1.0,Apartment,W14,3012.0
+Beatrix House,3029,2,2.0,Flat,SW5,1514.5
+Radnor Terrace Kensington W14,3033,1,1.0,Flat,W14,3033.0
+South Kensington,3033,2,1.0,Flat,SW7,1516.5
+South Kensington,3033,2,1.0,Flat,SW7,1516.5
+Kensington,3033,2,1.0,Apartment,W14,1516.5
+South Kensington,3033,2,1.0,Flat,SW7,1516.5
+Kensington Green,3033,1,1.0,Unknown,W8,3033.0
+Huntsmore House,3033,1,1.0,Apartment,W8,3033.0
+South Kensington,3034,1,2.0,Flat,SW7,3034.0
+Cheniston Gardens,3250,2,1.0,Apartment,W8,1625.0
+Kensington,3034,2,1.0,Flat,W14,1517.0
+South Kensington,3034,2,1.0,Flat,SW7,1517.0
+South Kensington,3034,2,1.0,Flat,SW7,1517.0
+South Kensington,3034,2,2.0,Flat,SW7,1517.0
+Knightsbridge,3034,2,1.0,Flat,SW7,1517.0
+Grenville Place,3077,2,1.0,Flat,SW7,1538.5
+SW5 0BE,3090,1,1.0,Apartment,SW5,3090.0
+Pembroke Road,3098,2,1.0,Apartment,W8,1549.0
+Earls Court,3098,1,1.0,Apartment,SW5,3098.0
+Hogarth Road,3100,2,1.0,Flat,SW5,1550.0
+Trebovir Road Earls Court SW5,3100,2,2.0,Flat,SW5,1550.0
+Albert Hall Mansions,3100,1,1.0,Flat,SW7,3100.0
+Pembroke Road,3100,2,1.0,Flat,W8,1550.0
+Kensington,3100,2,1.0,Apartment,W8,1550.0
+Wrights Lane,3120,1,1.0,Flat,UNKNOWN,3120.0
+31 Wrights Lane,3120,1,1.0,Flat,W8,3120.0
+South Edwardes Square,3142,2,,Flat,W8,1571.0
+South Kensington,3142,2,2.0,Flat,UNKNOWN,1571.0
+Kensington,3142,2,2.0,Flat,W8,1571.0
+Lexham Gardens,3142,2,1.0,Apartment,UNKNOWN,1571.0
+South Kensington,3142,2,2.0,Flat,SW7,1571.0
+Collingham Road,3142,1,1.0,Flat,SW5,3142.0
+Queen's Gate,3150,1,1.0,Flat,SW7,3150.0
+Earls Court Gardens,3181,2,1.0,Town House,SW5,1590.5
+Kensington,3185,1,1.0,Flat,UNKNOWN,3185.0
+Kensington,3185,1,1.0,Apartment,W8,3185.0
+Vicarage Gate,3185,1,1.0,Apartment,W8,3185.0
+SW5 9AG,3200,1,1.0,Flat,SW5,3200.0
+Kensington Mall,3200,2,1.0,Flat,W8,1600.0
+Earls Court,3200,2,2.0,Flat,SW5,1600.0
+1 Radnor Terrace,3207,1,1.0,Apartment,W14,3207.0
+Radnor Terrace London W14,3207,1,1.0,Apartment,W14,3207.0
+Earls Court,3250,2,1.0,Flat,SW5,1625.0
+South Kensington,3250,2,1.0,Flat,SW7,1625.0
+Vicarage Gate,3250,2,1.0,Apartment,W8,1625.0
+South Kensington,3250,2,1.0,Flat,SW7,1625.0
+South Kensington,3250,2,1.0,Flat,SW7,1625.0
+South Kensington,3250,2,2.0,Flat,SW7,1625.0
+Kensington W14,3250,1,1.0,Apartment,W14,3250.0
+Hyde Park Gate South Kensington SW7,39000,3,4.0,Apartment,SW7,13000.0
+South Kensington SW7,3250,2,2.0,Flat,SW7,1625.0
+Earls Court,3250,2,2.0,Flat,SW5,1625.0
+Kensington Westside London W14,3250,2,2.0,Apartment,W14,1625.0
+Kensington,3250,1,1.0,Flat,W8,3250.0
+Royal Borough of Kensington and Chelsea,3250,1,1.0,Flat,W11,3250.0
+South Kensington,3250,2,1.0,Flat,UNKNOWN,1625.0
+Elvaston Place SW7,3250,1,1.0,Flat,SW7,3250.0
+Cresswell Gardens,3250,2,1.0,Flat,UNKNOWN,1625.0
+Kensington,3250,1,1.0,Flat,W8,3250.0
+Rutland Gate,3250,1,1.0,Flat,UNKNOWN,3250.0
+Earls Court,3250,2,1.0,Flat,SW5,1625.0
+1 Radnor Terrace London W14,3250,1,1.0,Apartment,W14,3250.0
+Beatrix House,3250,2,2.0,Flat,SW5,1625.0
+Kensington,3250,2,2.0,Maisonette,W8,1625.0
+South Kensington,3250,1,1.0,Flat,SW7,3250.0
+Rutland Street,3250,1,2.0,Terraced,SW7,3250.0
+Chelsea,3250,2,1.0,Flat,SW7,1625.0
+Knightsbridge,3250,2,2.0,Apartment,UNKNOWN,1625.0
+West Kensington,3250,2,2.0,Apartment,W14,1625.0
+Kensington,3250,2,2.0,Apartment,W8,1625.0
+South Kensington,3445,1,1.0,Apartment,SW7,3445.0
+Courtfield Gardens,3250,2,1.0,Apartment,SW5,1625.0
+Kensington,3250,2,2.0,Flat,UNKNOWN,1625.0
+Collingham Place,3250,2,1.0,Apartment,SW5,1625.0
+Kensington Mall,3250,1,1.0,Flat,W8,3250.0
+Lexham Gardens,3250,2,2.0,Flat,W8,1625.0
+South Kensington,3250,1,1.0,Flat,SW7,3250.0
+Wharfedale Street,3250,2,2.0,Flat,UNKNOWN,1625.0
+Earl's Court,3272,2,1.0,Apartment,SW5,1636.0
+SW5 9AN,3290,1,1.0,Apartment,SW5,3290.0
+Kensington High Street London W14,3293,1,1.0,Flat,W14,3293.0
+Kensington,3300,2,2.0,Flat,W8,1650.0
+Cromwell Road,3300,2,2.0,House,UNKNOWN,1650.0
+Kensington,3300,1,1.0,Flat,W14,3300.0
+Kensington,3315,1,1.0,Flat,W14,3315.0
+Warwick Road London W14,3358,2,2.0,Flat,W14,1679.0
+Notting Hill,3358,2,1.0,Flat,UNKNOWN,1679.0
+Kensington,3358,2,2.0,Flat,W14,1679.0
+135 Warwick Road,3358,2,1.0,Flat,W14,1679.0
+West Kensington,3358,2,1.0,Flat,UNKNOWN,1679.0
+Warwick Road London W14,3358,2,1.0,Apartment,W14,1679.0
+London W14,3358,1,1.0,Apartment,W14,3358.0
+Warwick Gardens,3358,2,1.0,Flat,W14,1679.0
+Kensington,3402,1,1.0,Apartment,W8,3402.0
+High Street Kensington,3445,1,1.0,Flat,W14,3445.0
+South Kens,3445,1,2.0,Flat,SW7,3445.0
+Earls Court,3445,2,1.0,Flat,SW5,1722.5
+Earls Court,3445,2,1.0,Flat,SW5,1722.5
+Holland Park Gardens,3445,2,2.0,Apartment,W14,1722.5
+Kensington High Street,3445,1,2.0,Flat,W14,3445.0
+Charles House 385 Kensington High Street W14,3445,1,1.0,Apartment,W14,3445.0
+South Kensington,3445,1,1.0,Flat,SW7,3445.0
+Kensington High Street,3445,1,2.0,Apartment,W8,3445.0
+Holland Park,3445,2,2.0,Flat,W14,1722.5
+Rosary Gardens,3450,2,1.0,Flat,SW7,1725.0
+Pembroke Road,3450,3,2.0,Flat,UNKNOWN,1150.0
+Kensington,3467,1,1.0,Apartment,W14,3467.0
+Earls Court,3467,1,1.0,Flat,SW5,3467.0
+Warwick Gardens,3467,1,2.0,Flat,W14,3467.0
+South Kensington,3467,2,1.0,Flat,SW7,1733.5
+Queen's Gate,3467,2,2.0,Apartment,SW7,1733.5
+High Street Kensington,3467,1,2.0,Flat,W14,3467.0
+Warwick Gardens,3467,1,1.0,Apartment,W14,3467.0
+Canning Place,3467,2,2.0,Mews,W8,1733.5
+South Kensington,3467,2,2.0,Apartment,SW7,1733.5
+Queen's Gate Mews,3467,2,1.0,Apartment,SW7,1733.5
+Kensington,3467,2,2.0,Flat,W8,1733.5
+SW5 0PJ,3490,1,1.0,Apartment,SW5,3490.0
+Cromwell Road,3497,2,2.0,Flat,SW7,1748.5
+Kensington,3497,1,1.0,Flat,UNKNOWN,3497.0
+Kensington,3497,3,2.0,Flat,UNKNOWN,1165.67
+Trebovir Road,3497,3,2.0,Apartment,SW5,1165.67
+Royal Borough of Kensington and Chelsea,3497,2,1.0,Flat,W11,1748.5
+Earls Court,3497,2,2.0,Terraced,SW5,1748.5
+Kensington,3497,2,1.0,Flat,UNKNOWN,1748.5
+3 Cluny Mews,3500,1,,Flat,SW5,3500.0
+25 Palace Gate,3500,1,1.0,Flat,W8,3500.0
+Cromwell Road,3500,1,1.0,Flat,SW7,3500.0
+South Kensington,3500,1,1.0,Flat,SW7,3500.0
+SW5 9AN,3500,2,1.0,Apartment,SW5,1750.0
+Sherrin House,3500,1,1.0,Flat,W14,3500.0
+South Kensington,3500,2,2.0,Flat,SW7,1750.0
+London SW7,3500,2,2.0,Flat,SW7,1750.0
+South Kensington,3500,1,1.0,Flat,SW7,3500.0
+South Kensington,6175,3,2.0,Flat,SW5,2058.33
+South Kensington,3532,2,2.0,Flat,SW7,1766.0
+5 Queensberry Place,3553,2,2.0,Flat,UNKNOWN,1776.5
+79-81 Lexham Gardens,3574,2,1.0,Apartment,UNKNOWN,1787.0
+Lexham Gardens,3575,2,2.0,Flat,W8,1787.5
+Lexham Gardens London W8,3575,2,2.0,Apartment,W8,1787.5
+Earls Court,3575,2,2.0,Flat,SW5,1787.5
+Kensington,3575,2,1.0,Apartment,W8,1787.5
+Lexham Gardens,3575,2,2.0,Apartment,W8,1787.5
+South Kensington,3575,2,2.0,Flat,UNKNOWN,1787.5
+Kensington & Chelsea,3575,2,2.0,Apartment,W8,1787.5
+Earls Court,3575,1,1.0,Flat,SW5,3575.0
+Sheffield Terrace,3597,2,1.0,Flat,UNKNOWN,1798.5
+Royal Warwick Sq,3600,2,2.0,Apartment,W14,1800.0
+Kensington Mansions,3600,2,2.0,Flat,SW5,1800.0
+SW5 9AN,3600,2,1.0,Apartment,SW5,1800.0
+Kensington,3600,2,1.0,Flat,W14,1800.0
+W8 6NX,3630,2,1.0,Apartment,W8,1815.0
+Kensington,3650,2,2.0,Apartment,W8,1825.0
+Cromwell Road,3662,2,2.0,Flat,SW7,1831.0
+Emperors Gate,3662,1,1.0,Flat,SW7,3662.0
+Trebovir Road,3679,2,2.0,Flat,SW5,1839.5
+Kensington,3683,1,1.0,Apartment,W8,3683.0
+Earl's Court Square,3683,2,2.0,Apartment,SW5,1841.5
+Knightsbridge,3683,1,1.0,Apartment,SW7,3683.0
+Kensington,9945,3,3.0,Apartment,W8,3315.0
+St Marys Place,3683,1,1.0,Flat,W8,3683.0
+116 Cromwell Road,3683,2,2.0,Flat,SW7,1841.5
+PALACE GATE,3683,2,2.0,Flat,W8,1841.5
+St. Marys Place London W8,3683,1,1.0,Apartment,W8,3683.0
+Cromwell Road,3683,2,2.0,Apartment,SW7,1841.5
+Kensington High Street,3683,2,1.0,Flat,W8,1841.5
+St. Marys Place,3683,1,1.0,Apartment,W8,3683.0
+Earl's Court Square,3683,2,2.0,Apartment,SW5,1841.5
+South Kensington,3683,2,1.0,Apartment,SW7,1841.5
+Kensington,3683,2,2.0,Apartment,W14,1841.5
+W8 7NP,3683,3,2.0,Flat,W8,1227.67
+Wrights Lane London,3683,2,2.0,Apartment,W8,1841.5
+79-81 Lexham Gardens,3683,2,1.0,Apartment,UNKNOWN,1841.5
+Kensington,3683,1,1.0,Flat,W8,3683.0
+Royal Borough of Kensington and Chelsea,3683,2,1.0,Flat,SW7,1841.5
+Trebovir Road,3683,1,1.0,Flat,SW5,3683.0
+Earls Court,3683,2,2.0,Flat,SW5,1841.5
+Kensington,3683,1,1.0,Flat,W8,3683.0
+Young Street,3683,1,2.0,Flat,W8,3683.0
+Kensington Square,3683,2,1.0,Flat,W8,1841.5
+St. Marys Place,3683,1,1.0,Apartment,W8,3683.0
+Earls Court,3684,1,1.0,Flat,W14,3684.0
+Brompton Road,7800,2,2.0,Penthouse,SW3,3900.0
+South Kensington,3684,2,1.0,Maisonette,SW7,1842.0
+South Kensington,3684,3,2.0,Flat,SW5,1228.0
+Kensington,3684,2,2.0,Flat,W14,1842.0
+South Kensington,3684,2,2.0,Flat,SW5,1842.0
+Kensington,3684,2,1.0,Flat,W14,1842.0
+W11 3LB,3693,1,1.0,Flat,W11,3693.0
+Kensington,3696,1,1.0,Flat,W8,3696.0
+Kensington,3696,1,1.0,Flat,W8,3696.0
+Kensington,3696,2,1.0,Flat,W8,1848.0
+South Kensington,3696,1,1.0,Flat,SW5,3696.0
+South Kensington,3696,1,1.0,Flat,SW5,3696.0
+London W8,3700,2,2.0,Flat,W8,1850.0
+William Cobbett House,3700,2,2.0,Flat,UNKNOWN,1850.0
+W14 8AZ,3720,1,1.0,Apartment,W14,3720.0
+Bolton Gardens,3727,2,2.0,Flat,UNKNOWN,1863.5
+Emperors Gate,3727,2,2.0,Flat,SW7,1863.5
+Parr's Wy.,3750,2,2.0,Apartment,W6,1875.0
+Kensington,3770,1,1.0,Flat,W14,3770.0
+SW7 5RB,3790,2,2.0,Apartment,SW7,1895.0
+W14 8AZ,3790,1,1.0,Apartment,W14,3790.0
+London W8,3791,2,1.0,Flat,W8,1895.5
+Kensington,3792,2,2.0,Apartment,W8,1896.0
+South Kensington,3792,3,2.0,Flat,SW7,1264.0
+Lexham Gardens,3792,2,1.0,Apartment,W8,1896.0
+Somerset Court W8,3792,2,1.0,Apartment,W8,1896.0
+South Kensington,3792,1,1.0,Flat,SW7,3792.0
+Two Bedroom Flat to Let - Kensington - W8 (588Sq. Ft) - £875 p/w,3792,2,1.0,Apartment,W8,1896.0
+South Kensington SW7,3792,2,2.0,Flat,SW7,1896.0
+375 High Street Kensington,3792,2,2.0,Apartment,UNKNOWN,1896.0
+Kensington,3792,2,1.0,Flat,W8,1896.0
+Somerset Court W8,3792,2,1.0,Apartment,W8,1896.0
+Lexham Gardens,3792,2,2.0,Flat,UNKNOWN,1896.0
+Earls Court,3792,2,1.0,Flat,UNKNOWN,1896.0
+Kensington,3792,1,1.0,Flat,W8,3792.0
+Kensington,3792,2,1.0,Flat,W8,1896.0
+Lexham Gardens,3792,2,1.0,Apartment,W8,1896.0
+Kensington,3792,2,1.0,House,W8,1896.0
+Lexham Gardens,3792,2,1.0,Flat,W8,1896.0
+Kenway Road,3792,3,2.0,Apartment,SW5,1264.0
+Kensington,3792,2,2.0,Apartment,W8,1896.0
+79-81 Lexham Gardens,3792,2,1.0,Flat,W8,1896.0
+Kensington,3792,2,1.0,Maisonette,W8,1896.0
+Kensington,3792,2,2.0,Apartment,W8,1896.0
+79-81 Lexham Gardens,3792,2,1.0,Flat,W8,1896.0
+Lexham Gardens,3792,2,1.0,Apartment,W8,1896.0
+Knightsbridge,13433,3,3.0,Apartment,UNKNOWN,4477.67
+London W8,3792,2,1.0,Flat,W8,1896.0
+W8 6,3792,2,1.0,Apartment,W8,1896.0
+Lexham Gardens,3792,2,1.0,Apartment,W8,1896.0
+Lexham Gardens,3792,2,2.0,Apartment,W8,1896.0
+Lexham Gardens,3792,2,1.0,Apartment,W8,1896.0
+Kensington,3792,2,1.0,Flat,UNKNOWN,1896.0
+Strathmore Gardens,3835,2,2.0,Flat,W8,1917.5
+Kensington,3848,2,1.0,Flat,W14,1924.0
+Palace Gardens Terrace,3861,2,2.0,Apartment,W8,1930.5
+Abbotsbury Close,3878,2,1.0,Terraced,W14,1939.0
+South Kensington,3879,2,1.0,Flat,SW7,1939.5
+South Kensington,3900,2,2.0,Flat,SW7,1950.0
+Royal Borough of Kensington and Chelsea,3900,1,1.0,Flat,SW7,3900.0
+LEXHAM GARDENS,3900,2,1.0,Flat,W8,1950.0
+South Kensington,3900,3,1.0,Flat,SW5,1300.0
+2 bedroom 1st Floor Flat in Stafford Court,3900,2,,Flat,UNKNOWN,1950.0
+South Kensington,3900,1,1.0,Flat,SW7,3900.0
+2 bedroom 2nd Floor and Above Flat in Stafford Court,3900,2,1.0,Flat,UNKNOWN,1950.0
+Kensington,3900,2,1.0,Apartment,W14,1950.0
+Lexham Gardens,3900,2,,Apartment,W8,1950.0
+Lexham Gardens London W8,3900,2,1.0,Flat,W8,1950.0
+Campden Hill Road,3900,2,2.0,Flat,W8,1950.0
+Kensington,3900,2,1.0,Flat,W8,1950.0
+Kensington,3900,2,1.0,Flat,SW5,1950.0
+Kensington,3900,2,1.0,Flat,UNKNOWN,1950.0
+Queens Gate,3900,2,2.0,Flat,SW7,1950.0
+London SW7 4JW,3900,1,1.0,Apartment,SW7,3900.0
+South Kensington,3900,1,1.0,Flat,UNKNOWN,3900.0
+Holland Park,3900,2,1.0,Apartment,W11,1950.0
+Kensington High Street London W8,3900,2,1.0,Apartment,W8,1950.0
+Knightsbridge,3900,3,2.0,Flat,SW7,1300.0
+South Kensington,3900,1,1.0,Flat,SW7,3900.0
+2 bedroom 2nd Floor Flat in Stafford Court,3900,2,1.0,Flat,UNKNOWN,1950.0
+Kensington,3900,2,1.0,Apartment,UNKNOWN,1950.0
+SW5 9PJ,3900,1,1.0,Flat,SW5,3900.0
+Kensington,3900,2,1.0,Apartment,W8,1950.0
+Lexham Gardens Kensington W8,3900,2,1.0,Apartment,W8,1950.0
+South Kensington,3900,1,1.0,Flat,SW7,3900.0
+Chelsea,3900,1,1.0,Flat,SW10,3900.0
+Lexham Gardens,3900,2,1.0,Apartment,W8,1950.0
+Kensington,3900,2,1.0,Apartment,W8,1950.0
+South Kensington,3900,2,1.0,Flat,SW5,1950.0
+Young Street,3900,1,1.0,Flat,W8,3900.0
+ROLAND GARDENS,3943,1,1.0,Flat,SW7,3943.0
+Earls Court,3995,3,2.0,Apartment,SW5,1331.67
+195 Warwick Road London W14,3995,1,1.0,Flat,W14,3995.0
+Warwick Lane,4000,2,2.0,Flat,UNKNOWN,2000.0
+Kensington,4000,2,2.0,Apartment,W14,2000.0
+SW5 9AG,4000,1,1.0,Flat,SW5,4000.0
+Wrights Lane,4000,1,1.0,Flat,W8,4000.0
+Knightsbridge SW7,4000,2,3.0,Flat,SW7,2000.0
+Warwick Lane,4000,2,2.0,Apartment,W14,2000.0
+Kensington,4000,3,2.0,Flat,UNKNOWN,1333.33
+South Kensington,4000,2,2.0,Flat,UNKNOWN,2000.0
+Warwick Road London W14,4000,2,1.0,Apartment,W14,2000.0
+South Kensington,4000,2,2.0,Apartment,SW5,2000.0
+Kensington,4000,2,2.0,Apartment,W8,2000.0
+135 Warwick Road,4000,2,1.0,Flat,W14,2000.0
+South Kensington,4008,2,2.0,Flat,SW7,2004.0
+Kensington,4008,1,1.0,Apartment,W14,4008.0
+Kensington,4009,2,1.0,Flat,W8,2004.5
+SW7 1PD,4020,1,1.0,Apartment,SW7,4020.0
+Manson Place,4025,2,2.0,Flat,SW7,2012.5
+Stanhope Gardens Knightsbridge SW7,4047,1,1.0,Flat,SW7,4047.0
+South Kensington,4047,1,1.0,Flat,SW7,4047.0
+Stanhope Gardens,4047,1,1.0,Apartment,SW7,4047.0
+SW7 5,4047,1,1.0,Apartment,SW7,4047.0
+South Kensington,4048,1,1.0,Flat,SW7,4048.0
+Kensington,4052,2,2.0,Apartment,SW7,2026.0
+South Kensington,4095,1,1.0,Flat,SW7,4095.0
+South Kensington,4095,1,,Terraced,SW7,4095.0
+South Kensington,4095,1,1.0,Apartment,SW7,4095.0
+South Kensington,4095,1,1.0,Apartment,SW7,4095.0
+Emperors Gate,4095,1,1.0,Flat,SW7,4095.0
+South Kensington,4095,1,1.0,Apartment,SW7,4095.0
+South Kensington,4095,1,1.0,Flat,SW7,4095.0
+Ennismore Gardens,28167,3,3.0,Apartment,SW7,9389.0
+2 bedroom 2nd Floor and Above Flat in Stafford Court,4116,2,2.0,Flat,UNKNOWN,2058.0
+Kensington,4116,2,1.0,Apartment,W8,2058.0
+Kensington,4117,1,2.0,Apartment,SW7,4117.0
+Somerset Court,4117,2,1.0,Apartment,UNKNOWN,2058.5
+Kensington,4117,2,1.0,Apartment,W8,2058.5
+South Kensington,4117,2,1.0,Flat,UNKNOWN,2058.5
+St. Marys Place,4117,1,1.0,Apartment,W8,4117.0
+Park Mansions,4117,2,2.0,Flat,SW1X,2058.5
+South Kensington,4117,3,3.0,Flat,SW5,1372.33
+Kensington,4117,2,1.0,Apartment,UNKNOWN,2058.5
+St. Marys Place,4117,1,1.0,Apartment,W8,4117.0
+Kensington,4117,1,1.0,Flat,W8,4117.0
+Kensington,4117,2,1.0,Apartment,W8,2058.5
+Lexham Gardens,4117,2,1.0,Flat,W8,2058.5
+Earls Court,4117,2,1.0,Flat,SW5,2058.5
+Lexham Gardens,4117,2,1.0,Apartment,UNKNOWN,2058.5
+South Kensington,4117,2,2.0,Apartment,SW7,2058.5
+South Kensington,4117,3,2.0,Flat,SW5,1372.33
+St. Marys Place London W8,4117,1,1.0,Apartment,W8,4117.0
+Earls Court,4117,2,2.0,Maisonette,SW5,2058.5
+South Kensington,4117,2,2.0,Flat,W8,2058.5
+79-81 LEXHAM GARDENS,4117,2,1.0,Flat,W8,2058.5
+Kensington,4117,2,1.0,Apartment,W8,2058.5
+Kensington,4117,2,1.0,Flat,W8,2058.5
+Lexham Gardens London W8,4117,2,1.0,Flat,W8,2058.5
+Lexham Gardens London W8,4117,2,1.0,Flat,W8,2058.5
+16-17 Manson Place,4117,2,2.0,Flat,SW7,2058.5
+Somerset Court,4117,2,1.0,Flat,W8,2058.5
+Kensington,4160,2,2.0,Flat,W8,2080.0
+- Lexham Gardens,4160,2,2.0,Apartment,UNKNOWN,2080.0
+Kensington,4160,2,2.0,Apartment,W8,2080.0
+Kensington,4160,2,1.0,Apartment,W8,2080.0
+Lexham Gardens,4160,2,2.0,Flat,W8,2080.0
+79-81 Lexham Gardens,4160,2,1.0,Flat,W8,2080.0
+Lexham Gardens,4160,2,2.0,Apartment,W8,2080.0
+Somerset Court,4160,2,1.0,Apartment,W8,2080.0
+79-81 Lexham Gardens,4160,2,1.0,Terraced,W8,2080.0
+South Kensington,4160,2,2.0,Apartment,W8,2080.0
+Lexham Gardens,4160,2,2.0,Flat,W8,2080.0
+Lexham Gardens,4160,2,2.0,Flat,W8,2080.0
+Kensington,4160,2,2.0,Flat,W8,2080.0
+W8 6,4160,2,2.0,Apartment,W8,2080.0
+South Kensington,4160,2,2.0,Flat,W8,2080.0
+Lexham Gardens,4160,2,2.0,Apartment,W8,2080.0
+Lexham Gardens London W8,4160,2,1.0,Flat,W8,2080.0
+Kensington,4160,2,2.0,Flat,W8,2080.0
+Lexham Gardens,4160,2,2.0,Apartment,W8,2080.0
+Lexham Gardens,4160,2,2.0,Flat,W8,2080.0
+Lexham Gardens,4160,2,1.0,Flat,UNKNOWN,2080.0
+Lexham Gardens,4160,2,1.0,Flat,W8,2080.0
+London W8,4160,2,1.0,Flat,W8,2080.0
+Two Bedroom Apartment Available to Let - Kensington - £960 P/W,4160,2,2.0,Flat,UNKNOWN,2080.0
+Somerset Court W8,4160,2,2.0,Apartment,W8,2080.0
+Lexham Gardens,4160,2,1.0,Apartment,W8,2080.0
+Lexham Gardens,4160,2,2.0,Apartment,W8,2080.0
+79-81 Lexham Gardens,4160,2,2.0,Apartment,W8,2080.0
+South Kensington,4199,2,2.0,Apartment,SW7,2099.5
+South Kensington,4200,2,2.0,Flat,SW7,2100.0
+South Kensington,4225,2,2.0,Flat,SW5,2112.5
+Royal Borough of Kensington and Chelsea,4225,1,1.0,Flat,SW7,4225.0
+Kensington High Street London W14,4225,2,2.0,Apartment,W14,2112.5
+South Kensington,4225,1,1.0,Flat,SW7,4225.0
+South Kensington,4225,1,1.0,Flat,SW7,4225.0
+Vicarage Gate,4225,2,1.0,Flat,W8,2112.5
+Knightsbridge,4225,1,1.0,Apartment,SW7,4225.0
+Kensington,4225,2,2.0,Flat,UNKNOWN,2112.5
+London SW7,4247,2,1.0,Flat,SW7,2123.5
+Ennismore Gardens Knightsbridge SW7,8000,2,2.0,Apartment,SW7,4000.0
+Cromwell Road,4250,2,2.0,Apartment,SW7,2125.0
+Earls Ct Square,4250,3,2.0,Flat,SW5,1416.67
+Kensington,4250,2,1.0,Apartment,SW7,2125.0
+Courtfield Road London SW7,4250,2,2.0,Flat,SW7,2125.0
+South Kensington,4250,3,1.0,Apartment,SW7,1416.67
+Courtfield Road,4251,2,2.0,Flat,SW7,2125.5
+Princes Gate,4275,2,2.0,Apartment,SW7,2137.5
+Queen's Gate Terrace,4299,3,2.0,Flat,SW7,1433.0
+Sherrin House,4299,2,2.0,Apartment,W14,2149.5
+Warwick Lane,4300,2,2.0,Apartment,W14,2150.0
+South Kensington,4300,3,3.0,Flat,SW7,1433.33
+Kensington High Street,4312,2,2.0,Apartment,W14,2156.0
+Kensington High Street,4312,2,2.0,Flat,W8,2156.0
+South Kensington,4312,1,1.0,Flat,SW7,4312.0
+Knightsbridge,4312,2,1.0,Apartment,SW3,2156.0
+South Kensington,4312,2,2.0,Flat,SW7,2156.0
+Earl's Court Square,4312,2,2.0,Flat,SW5,2156.0
+High Street Kensington,4312,2,2.0,Flat,W8,2156.0
+Kensington,4312,1,1.0,Flat,W8,4312.0
+South Kensington,4333,2,1.0,Apartment,W8,2166.5
+Kensington High Street,4333,2,2.0,Flat,W14,2166.5
+Lexham Gardens,4333,2,1.0,Flat,UNKNOWN,2166.5
+Warwick Gardens London W14,4333,1,1.0,Flat,W14,4333.0

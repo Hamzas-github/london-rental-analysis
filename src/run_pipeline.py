@@ -31,7 +31,7 @@ DB = DATA / "london_rentals.db"
 
 NAVY, TEAL, RED, GREEN, PURPLE, AMBER = (
     "#1f3a5f", "#2a9d8f", "#c1432f", "#2e7d4f", "#6a4c93", "#e9a23b")
-SOURCE = "Source: Kaggle — London Property Rental  ·  github.com/Hamzas-github"
+SOURCE = "Source: Kaggle, London Property Rental  |  github.com/Hamzas-github"
 MIN_LISTINGS = 5   # area-level charts only show neighborhoods with enough volume
 
 
@@ -179,7 +179,7 @@ def charts(df: pd.DataFrame) -> None:
     fig, ax = plt.subplots(figsize=(11, 8))
     b = ax.barh(val.index, val.values, color=NAVY, edgecolor="white")
     ax.bar_label(b, labels=[f"£{v:,.0f}" for v in val.values], padding=4, fontsize=9)
-    _style(ax, "Best Value Areas — Lowest Rent per Bedroom (>=5 listings)", "Average price per bedroom")
+    _style(ax, "Best Value Areas, Lowest Rent per Bedroom (>=5 listings)", "Average price per bedroom")
     _gbp(ax, "x"); _save(fig, "07_value_areas.png")
 
     pt = df.groupby("property_type")["price"].mean().sort_values(ascending=False)

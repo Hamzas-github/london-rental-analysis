@@ -1,8 +1,7 @@
 # London Rental Market Analysis
 
-An end to end data analytics project. it goes from a raw CSV, to a cleaned SQLite
-database, then SQL analysis, then proper Python charts, and finally a Power BI
-dashboard.
+An end-to-end analysis of London rental listings, from raw CSV data to a cleaned
+SQLite database, SQL analysis, Python visualizations, and a Power BI dashboard.
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)
@@ -12,18 +11,16 @@ dashboard.
 
 ## Overview
 
-A full analysis of London rental property prices using public Kaggle data. the project
-goes through a complete analytics workflow and is built to be reproducible from end to
-end, so every output is generated from the raw data by the notebooks (or by one single
-script).
+A reproducible analysis of London rental prices using public Kaggle data. Every output
+can be generated from the raw dataset through the notebooks or a single pipeline script.
 
-What i wanted to show with this project:
+The project demonstrates:
 
 - Data cleaning and validation (Python and pandas)
 - Defensive data engineering (schema agnostic column detection, currency parsing)
 - Writing SQL queries against a SQLite database
 - Statistical analysis and pulling out insights
-- Good looking charts (Matplotlib and Seaborn)
+- Clear visualizations with Matplotlib and Seaborn
 - Business intelligence dashboard in Power BI
 - Clear written communication and documentation
 
@@ -34,8 +31,8 @@ What i wanted to show with this project:
 - Geography: London (the sample skews toward prime central and west London, see [ANALYSIS.md](ANALYSIS.md#data-quality-notes))
 - Each row is one listing (location, price, bedrooms, bathrooms, property type, postcode)
 
-The raw CSV is not committed (Kaggle redistribution terms). see [`data/README.md`](data/README.md)
-for how to download it. the cleaned and derived files are committed so the analysis still
+The raw CSV is not committed because of Kaggle's redistribution terms. See
+[`data/README.md`](data/README.md) for download instructions. The cleaned and derived files are committed so the analysis still
 runs.
 
 ## Project structure
@@ -65,15 +62,15 @@ london-rental-analysis/
 
 ## Key findings
 
-1. Bedroom effect. rent scales strongly with bedroom count, 1,967 (1 bed), 3,102 (2 bed),
+1. Bedroom effect. Rent scales strongly with bedroom count: 1,967 (1 bed), 3,102 (2 beds),
    4,267 (3 bed), so roughly +1,150 per bedroom up to 3 beds.
-2. Geographic spread. among areas with 5 or more listings, the most expensive (Marylebone,
+2. Geographic spread. Among areas with 5 or more listings, the most expensive (Marylebone,
    7,148) is about 9x the cheapest (Morden, 773).
-3. Value areas. by rent per bedroom, outer London areas like Dagenham (769 per bed), Morden
+3. Value areas. By rent per bedroom, outer London areas like Dagenham (769 per bed), Morden
    and Mitcham give the best space for your money.
-4. Market shape. the distribution is right skewed, the median (2,500) sits below the mean
+4. Market shape. The distribution is right-skewed: the median (2,500) sits below the mean
    (2,825), and 52% of listings are over 2,500 a month.
-5. Property type. flats and apartments dominate supply (around 76% of listings), while low
+5. Property type. Flats and apartments dominate supply (around 76% of listings), while low
    volume mews and town houses carry the highest average rents.
 
 Full writeup with charts is in [ANALYSIS.md](ANALYSIS.md).
